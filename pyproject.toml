@@ -5,8 +5,3 @@ line-length = 100
 quote-style = "single"
 indent-style = "tab"
 docstring-code-format = true
-
-[dependency-groups]
-dev = [
-    "langchain[google-genai]>=1.4.3",
-]

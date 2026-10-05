@@ -1,7 +1,11 @@
+import logging
+
 from fastapi import FastAPI
 
 from app.api.v1.endpoints.foundation import router as foundation_router
 from app.core.config import get_settings
+
+logging.basicConfig(level=logging.DEBUG)
 
 
 def create_app() -> FastAPI:

@@ -1,28 +1,42 @@
+import json
+
 from openai import OpenAI
-from openai.types.chat import ChatCompletion, ChatCompletionMessageParam
+
+from app.core.config import Settings
+from app.schemas.book import BookClassifierRequest, BookClassifierResponse
 
 
 class OpenAIService:
-	def __init__(self, api_key: str):
-		self.client = OpenAI(api_key=api_key)
+	def __init__(self, settings: Settings):
+		self.client = OpenAI(api_key=settings.openai_api_key.get_secret_value())
+		self.settings = settings
 
-	def generate_chat_completion(
-		self,
-		messages: list[ChatCompletionMessageParam],
-		model: str,
-		max_tokens: int,
-		temperature: float | None = None,
-		top_p: float | None = None,
-	) -> ChatCompletion:
-		request_options: dict[str, object] = {
-			'model': model,
-			'messages': messages,
-			'max_tokens': max_tokens,
-		}
-		if temperature is not None:
-			request_options['temperature'] = temperature
-		if top_p is not None:
-			request_options['top_p'] = top_p
-		return self.client.chat.completions.create(
-			**request_options,
+	def classify_book(self, request: BookClassifierRequest) -> BookClassifierResponse:
+		book = request.model_dump(exclude={'provider'})
+
+		response = self.client.responses.parse(
+			model=self.settings.openai_model,
+			input=[
+				{
+					'role': 'system',
+					'content': [{'type': 'input_text', 'text': self.settings.system_prompt}],
+				},
+				{
+					'role': 'user',
+					'content': [
+						{
+							'type': 'input_text',
+							'text': f'Book metadata: {json.dumps(book, ensure_ascii=True)}',
+						}
+					],
+				},
+			],
+			max_tokens=self.settings.max_tokens,
+			top_p=self.settings.top_p,
+			top_k=self.settings.top_k,
+			temperature=self.settings.temperature,
+			tool_choice='none',
+			text_format=BookClassifierResponse,
 		)
+
+		return response
