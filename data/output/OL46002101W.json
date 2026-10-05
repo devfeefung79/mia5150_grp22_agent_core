@@ -1,0 +1,138 @@
+{
+  "work_id": "OL46002101W",
+  "title": "Spooky Party Kitchen - 80 Halloween Recipes for Festive Crowds",
+  "authors": [
+    {
+      "author_id": "OL16598027A",
+      "name": "Ryvix Vale"
+    }
+  ],
+  "genre_or_subjects": [
+    "Cooking"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "Vale, Ryvix"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16598027A",
+      "name": "Ryvix Vale",
+      "works": [
+        {
+          "work_id": "OL46002100W",
+          "title": "Allergy-Friendly Slow Cooker - Gluten-Free Dairy-Free Comfort Meals",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002102W",
+          "title": "Calm French Pastry - Éclairs, Tarts, Macarons, and Weekend Classics",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46001452W",
+          "title": "Calm Gallbladder Kitchen - Lower-Fat Recipes after Gallbladder Removal",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46001456W",
+          "title": "Flavor-First Lighter Meals - Everyday Recipes with Big Taste",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002094W",
+          "title": "Flexible Diabetes Table - 50 Flexible Recipes for Breakfast Lunch Dinner Snacks and Sauces",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002097W",
+          "title": "Fresh Dog Kitchen - 75 Everyday Toppers, Meals, Broths, and Treats",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002091W",
+          "title": "Nut Milk Kitchen - Homemade Milks, Butters, and Everyday Recipes",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002098W",
+          "title": "One Pot Meals for Blood Sugar Friendly Eating - Easy Dutch Oven Pressure Cooker Sheet Pan and Skillet Recipes",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002096W",
+          "title": "Reliable Chocolate Baking - Cakes, Cookies, Pastries, and Desserts",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46001453W",
+          "title": "Start Where You Are - Flexible Recipes for Everyday Meals",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46002093W",
+          "title": "Tonight's Keto Dinner - Fast Low-Carb Meals for Busy Weeknights",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Vale, Ryvix",
+      "authors": [
+        {
+          "author_id": "OL16598027A",
+          "author": "Ryvix Vale",
+          "number_of_books": 12
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

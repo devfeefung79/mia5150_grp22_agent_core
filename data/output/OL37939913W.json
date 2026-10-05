@@ -1,0 +1,623 @@
+{
+  "work_id": "OL37939913W",
+  "title": "Extreme Car Facts",
+  "authors": [
+    {
+      "author_id": "OL3568718A",
+      "name": "E. C. Andrews"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Roar Publishing"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL3568718A",
+      "name": "E. C. Andrews",
+      "works": [
+        {
+          "work_id": "OL9566662W",
+          "title": "50 New Devotional Programs",
+          "publication_years": [
+            1973
+          ],
+          "first_publication_year": 1973
+        },
+        {
+          "work_id": "OL37944496W",
+          "title": "Air Pollution",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37940330W",
+          "title": "At School",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37943305W",
+          "title": "Cicada",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941794W",
+          "title": "Cold",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42551718W",
+          "title": "Dairy",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944505W",
+          "title": "Deforestation",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42553243W",
+          "title": "Eggs",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42552710W",
+          "title": "Galaxies",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941056W",
+          "title": "Hot",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941804W",
+          "title": "How I Play",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37940317W",
+          "title": "In the Rainforest",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38674987W",
+          "title": "Insane, Wacky World! (Set)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39132735W",
+          "title": "King of Beans",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42552688W",
+          "title": "Meat and Fish",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37945077W",
+          "title": "Meditation",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944493W",
+          "title": "Mindfulness",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42551721W",
+          "title": "Nuts",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941054W",
+          "title": "On the Ice",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944494W",
+          "title": "On the Savanna",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39131654W",
+          "title": "Ooze Crew and the Gig of Doom",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37945086W",
+          "title": "Parasitoid Wasp",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42551720W",
+          "title": "Plants in the Desert",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42554303W",
+          "title": "Plants in the Marshlands",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42553249W",
+          "title": "Plants in the Ocean",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42551724W",
+          "title": "Plants in the Rainforest",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941840W",
+          "title": "Sea Levels and Ice Caps",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941063W",
+          "title": "Self-Care",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38676854W",
+          "title": "Shark Files (Set)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37940385W",
+          "title": "Surinam Toad",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37937073W",
+          "title": "Tiger Shark Files",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941793W",
+          "title": "Under the Water",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37943297W",
+          "title": "Water Pollution",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37940383W",
+          "title": "Wet",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37937077W",
+          "title": "Whale Shark Files",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941075W",
+          "title": "What I Eat",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42552674W",
+          "title": "Wheat",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941817W",
+          "title": "Where I Live",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37941816W",
+          "title": "Yoga",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL45151449W",
+          "title": "Be a Giraffe Expert",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45151517W",
+          "title": "Be an Ostrich Expert",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42547974W",
+          "title": "Black Rhino",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45150870W",
+          "title": "Blue Animals",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42545801W",
+          "title": "Blue Whale",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42547993W",
+          "title": "Chimpanzee",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42537525W",
+          "title": "Elephant",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42398561W",
+          "title": "Ezra and the Flute",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42410845W",
+          "title": "Freddy the Chef Cooks Soup",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42410822W",
+          "title": "Jug of Jam",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42402857W",
+          "title": "Kat the Cow",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42563392W",
+          "title": "Mars",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42567196W",
+          "title": "Neptune",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42419135W",
+          "title": "Out of Her Element",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42427626W",
+          "title": "Service Animals",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42424363W",
+          "title": "Support Animals",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42569866W",
+          "title": "Wheels",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42563345W",
+          "title": "When Someone Dies",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42563339W",
+          "title": "When Your Family Has a Baby",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45150868W",
+          "title": "Yellow Animals",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45920387W",
+          "title": "Ten Hair-Raising Haunts",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Roar Publishing",
+      "authors": [
+        {
+          "author_id": "OL7900162A",
+          "author": "Robin Twiddy",
+          "number_of_books": 20
+        },
+        {
+          "author_id": "OL13239333A",
+          "author": "Noah Leatherland",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL10471974A",
+          "author": "Charis Mather",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL11786967A",
+          "author": "Hermione Redshaw",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL3568718A",
+          "author": "E. C. Andrews",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL5282826A",
+          "author": "Alex Hall",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL13636963A",
+          "author": "John and Leatherland Wood",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL13636994A",
+          "author": "Mignonne and Mather Gunasekara",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2372144A",
+          "author": "Anthony, William",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL15002412A",
+          "author": "Charlie and Thompson Ogden",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL15052791A",
+          "author": "Eliza Nodes",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9557462A",
+          "author": "Rod Barkman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL369392A",
+          "author": "Tom Jackson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3059364A",
+          "author": "William Anthony",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL12996478A",
+          "author": "Celia Biscoe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13628349A",
+          "author": "expert files",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8072798A",
+          "author": "Five Mile Press Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7238388A",
+          "author": "Jonathan Litton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2802205A",
+          "author": "Steve Smallman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3615865A",
+          "author": "Varies",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}
