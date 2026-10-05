@@ -1,0 +1,563 @@
+{
+  "work_id": "OL45923156W",
+  "title": "No One Saw",
+  "authors": [
+    {
+      "author_id": "OL16462083A",
+      "name": "Brian Spiker"
+    }
+  ],
+  "genre_or_subjects": [
+    "Business",
+    "Self-help techniques"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "Apex Flow Labs LLC"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16462083A",
+      "name": "Brian Spiker",
+      "works": [
+        {
+          "work_id": "OL45925802W",
+          "title": "Anxiety Is Math",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45789747W",
+          "title": "Audit Day",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999955W",
+          "title": "Average Is Disease",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45622217W",
+          "title": "Boring Is Winning",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924691W",
+          "title": "Build The Floor",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921074W",
+          "title": "Build the Inside",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923922W",
+          "title": "Build the Offer",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923929W",
+          "title": "Buy What Builds",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627841W",
+          "title": "Calendar Doesnt Lie",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925800W",
+          "title": "Catch The Lie",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627844W",
+          "title": "Comfort Is Theft",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923152W",
+          "title": "Day Thirty Truth",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45621676W",
+          "title": "Discipline Blueprint",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45634199W",
+          "title": "Discipline Of Boring",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45622211W",
+          "title": "Discipline Pays Cash",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45790497W",
+          "title": "Discipline Versus Motivation",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627403W",
+          "title": "Drag The Wand",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925044W",
+          "title": "Earn Before Spend",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999957W",
+          "title": "Habit Architecture",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45625933W",
+          "title": "Hard Things First",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924938W",
+          "title": "Identity Edit",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45621678W",
+          "title": "Iron Routine",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925795W",
+          "title": "Kill The Loop",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921069W",
+          "title": "Mental Discipline Daily",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924943W",
+          "title": "Mental Discipline Daily",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45625923W",
+          "title": "Mid Month Recommit",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921081W",
+          "title": "Mind Under Pressure",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923932W",
+          "title": "Money Without Drama",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45622215W",
+          "title": "Mood Is Math",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45790498W",
+          "title": "Move Before Mood",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45622059W",
+          "title": "No Days Off",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923149W",
+          "title": "No Group Pity",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924689W",
+          "title": "No One Coming",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921086W",
+          "title": "Own The Frame",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924941W",
+          "title": "Permanent Reset",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921084W",
+          "title": "Pressure Tested Calm",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924937W",
+          "title": "Quiet The Engine",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923923W",
+          "title": "Quiet Wealth Stacking",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45622208W",
+          "title": "Receipt Drawer",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924942W",
+          "title": "Reclaim the Morning",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925799W",
+          "title": "Reframe the Frame",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627838W",
+          "title": "Reps Build Identity",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925798W",
+          "title": "Rewire The Story",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925791W",
+          "title": "Run The Mind",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924940W",
+          "title": "Sharp For Decades",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999962W",
+          "title": "Sharpen or Shelve",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45789746W",
+          "title": "Skip The Negotiation",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45621677W",
+          "title": "Standards Beat Goals",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999960W",
+          "title": "Standards over Goals",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45623946W",
+          "title": "Stop Performing Productivity",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925803W",
+          "title": "Stop the Replay",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627405W",
+          "title": "The 5AM Tax",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921078W",
+          "title": "The Clear Head",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924686W",
+          "title": "The Comeback Blueprint",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923160W",
+          "title": "The Comeback Standard",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923925W",
+          "title": "The Decade Outlook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45925789W",
+          "title": "The Decision Backlog",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923153W",
+          "title": "The Receipts Return",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923159W",
+          "title": "The Revenge Volume",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45629234W",
+          "title": "The Six AM",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999964W",
+          "title": "The Standard Lifted",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45625822W",
+          "title": "Train The Want",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924693W",
+          "title": "Two AM",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999958W",
+          "title": "Visible Compounding",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Apex Flow Labs LLC",
+      "authors": [
+        {
+          "author_id": "OL16462083A",
+          "author": "Brian Spiker",
+          "number_of_books": 65
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

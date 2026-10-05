@@ -1,0 +1,339 @@
+{
+  "work_id": "OL39216749W",
+  "title": "Certified Ethical Hacker",
+  "authors": [
+    {
+      "author_id": "OL13652137A",
+      "name": "Rob Botwright"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Sabi Shepherd Ltd."
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL13652137A",
+      "name": "Rob Botwright",
+      "works": [
+        {
+          "work_id": "OL37979683W",
+          "title": "Az-104",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37979693W",
+          "title": "Blue Team Operations",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL42566366W",
+          "title": "Cyber Auditing Unleashed",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37982569W",
+          "title": "IaaS Mastery",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37984058W",
+          "title": "JavaScript Bootcamp",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37979680W",
+          "title": "Malware Analysis",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37982564W",
+          "title": "Mastering Quickbooks Online",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37984056W",
+          "title": "OSINT 101 Handbook",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37982549W",
+          "title": "Python Automation Mastery",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37979688W",
+          "title": "Reconnaissance 101",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39206067W",
+          "title": "AJAX Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39212809W",
+          "title": "Android Studio Masterclass",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39208348W",
+          "title": "Azure Networking",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39210675W",
+          "title": "Ccsp",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39212816W",
+          "title": "CISM Exam Pass",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39212812W",
+          "title": "Cloud Migration Mastery",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39214830W",
+          "title": "Computer Networking Bootcamp",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39201103W",
+          "title": "CySA+ Study Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39201341W",
+          "title": "Delphi Pascal Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39214828W",
+          "title": "Desktop Support Crash Course",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39210671W",
+          "title": "Github Copilot for Developers",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206068W",
+          "title": "IT Helpdesk Training Best Practices",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39216744W",
+          "title": "IT Troubleshooting Skills Training",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39203676W",
+          "title": "Java Swing Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39201097W",
+          "title": "Network Engineer's Bible",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206072W",
+          "title": "Pentest+ Exam Pass",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39203678W",
+          "title": "Renewable Energy 101",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206070W",
+          "title": "RHCSA Exam Pass",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39203681W",
+          "title": "Security+ Exam Pass",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206069W",
+          "title": "Service Desk Analyst Bootcamp",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39212806W",
+          "title": "Service Desk Manager Bootcamp",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39214835W",
+          "title": "Solar Energy",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Sabi Shepherd Ltd.",
+      "authors": [
+        {
+          "author_id": "OL13071897A",
+          "author": "A. J. Kingston",
+          "number_of_books": 66
+        },
+        {
+          "author_id": "OL13652137A",
+          "author": "Rob Botwright",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL3387680A",
+          "author": "Samuel Shepherd",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL9348432A",
+          "author": "Carlos M Villalobos",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8593648A",
+          "author": "A. Kingston",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL713420A",
+          "author": "Jacquetta Hawkes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3277007A",
+          "author": "Paul Berger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7660640A",
+          "author": "Sabi Shepherd",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

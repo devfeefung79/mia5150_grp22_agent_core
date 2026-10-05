@@ -1,0 +1,485 @@
+{
+  "work_id": "OL41903756W",
+  "title": "Blockchain Beyond Bitcoin",
+  "authors": [
+    {
+      "author_id": "OL5664947A",
+      "name": "Edward Franklin"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Telephasic Workshop"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL5664947A",
+      "name": "Edward Franklin",
+      "works": [
+        {
+          "work_id": "OL16760497W",
+          "title": "The life and adventures of Obadiah Benjamin Franklin Bloomfield, M. D.",
+          "publication_years": [
+            1818
+          ],
+          "first_publication_year": 1818
+        },
+        {
+          "work_id": "OL12678242W",
+          "title": "It's cold in Pongo-Ni",
+          "publication_years": [
+            1966
+          ],
+          "first_publication_year": 1966
+        },
+        {
+          "work_id": "OL38231124W",
+          "title": "Edward e-Smuve Franklin the Journey",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40703450W",
+          "title": "Best Christmas Songbook for Easy Piano, Guitar and Vocal Lessons",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41115543W",
+          "title": "Brexit",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL40756716W",
+          "title": "Hillary Clinton and Donald Trump",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL40695697W",
+          "title": "Reading Guide of Amoris Laetitia",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL36813382W",
+          "title": "Crafting Novel AI",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36806730W",
+          "title": "Unleashing the Power of Data",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL41889417W",
+          "title": "Artificial Intelligence for Social Good",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882615W",
+          "title": "Cybersecurity for Everyone",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41895335W",
+          "title": "Cybersecurity for Everyone (Hardcover Edition)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41886351W",
+          "title": "Future of Work in the Age of Automation",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882611W",
+          "title": "History of Computing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41895496W",
+          "title": "How to Build a Quantum Computer",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41903742W",
+          "title": "Internet of Things for Smart Homes",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41903747W",
+          "title": "Machine Learning for Artists",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41892662W",
+          "title": "Mastering Quantum Computing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42564029W",
+          "title": "Quantum Computing SHA256",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Telephasic Workshop",
+      "authors": [
+        {
+          "author_id": "OL5664947A",
+          "author": "Edward Franklin",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL14725170A",
+          "author": "Black Hat Kathy",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL14723520A",
+          "author": "Jack Springler",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL14723507A",
+          "author": "Madison Matti Charlton",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL10385908A",
+          "author": "Megan Dennis",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL13588817A",
+          "author": "Herkimer Throckmorton",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL14723526A",
+          "author": "Hunter C. Johnson",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL14727694A",
+          "author": "Kuro Aksara",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL16043221A",
+          "author": "Abel Heartree",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14727681A",
+          "author": "Amon Bietritnau",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14726396A",
+          "author": "Brun A. Dark",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14728766A",
+          "author": "Günther Merrick",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14723514A",
+          "author": "Sarah Littleworth",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14727981A",
+          "author": "Stephanie Trail",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14729870A",
+          "author": "Wendy Yee",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL14730137A",
+          "author": "Adam Sebastian Upton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14728744A",
+          "author": "Alex Wolfcastle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16043256A",
+          "author": "Beau Radcliff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14728753A",
+          "author": "Bitchin' Indie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14727702A",
+          "author": "Carmen Sandrego",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16039401A",
+          "author": "Colt Shephard",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16044007A",
+          "author": "Dale Fremont",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16043997A",
+          "author": "Damien Cross",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16042405A",
+          "author": "Dan Laden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4897908A",
+          "author": "David A. Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14723913A",
+          "author": "Dean Aamond",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14727705A",
+          "author": "Dustin Grover",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16044658A",
+          "author": "Eli Banner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16039395A",
+          "author": "Felicia Hart",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14726377A",
+          "author": "Gnomykins A. Gnome",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730950A",
+          "author": "Gregor Prudence",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14728760A",
+          "author": "Hamish Hassand",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14728691A",
+          "author": "Hans Trailer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15064897A",
+          "author": "Hassan Levi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14727975A",
+          "author": "Jane Greatall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16043227A",
+          "author": "Jaxon Reeves",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11489785A",
+          "author": "Jessel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16044013A",
+          "author": "Kai Rosenthal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730140A",
+          "author": "Leia Hedonus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14729876A",
+          "author": "Lex Hubbard",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16044662A",
+          "author": "Liberty Wells",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730943A",
+          "author": "Lucas A. Small",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10779545A",
+          "author": "Luisa Rivera",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730900A",
+          "author": "Marjory Selvin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16041542A",
+          "author": "Mason Clay",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11110853A",
+          "author": "Matti Charlton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730905A",
+          "author": "Max Matilda",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16042411A",
+          "author": "Nia Patel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13789959A",
+          "author": "Penny Wise",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3396589A",
+          "author": "Peter Quint",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730949A",
+          "author": "Quentin A. Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14730892A",
+          "author": "Randall Wentworth",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16042407A",
+          "author": "Rhett Coulson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14728690A",
+          "author": "Snappy McDogg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9579613A",
+          "author": "Stacy Higgins",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3863675A",
+          "author": "Taylor Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15062642A",
+          "author": "Wei Patel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14726372A",
+          "author": "Yves Norton Schütten",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "work_id": "OL45998017W",
+  "title": "Guidance",
+  "authors": [
+    {
+      "author_id": "OL16523559A",
+      "name": "Kassem Ali"
+    }
+  ],
+  "genre_or_subjects": [
+    "Business",
+    "Children's nonfiction"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "Mukalla Trading LLC"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16523559A",
+      "name": "Kassem Ali",
+      "works": [
+        {
+          "work_id": "OL45790774W",
+          "title": "Accounting in the Age of AI How Artificial Intelligence Is Transforming the Accounting Professio",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924974W",
+          "title": "Center of 360° Surround Yourself with Positive People, Protect Your Mind from Toxicity, and Build Meaningful Friendships",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45998196W",
+          "title": "Economics Begins with You Mastering Personal Finance, Wealth, and Economic Thinking in Everyday Life",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45998160W",
+          "title": "GOSSIP TRAP How to Stop Talking Behind People's Backs and Build a Life of Integrity, Honesty, and Ethical Character",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45790387W",
+          "title": "Introduction to Articulation the 600 Milliseconds Between Thought and Speech Understanding How the Brain Transforms Ideas into Spoken Words",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923566W",
+          "title": "Modern Warfare in the Age of Artificial Intelligence Drones, Attrition, and the Transformation of Military Strategy",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924656W",
+          "title": "Public Work",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924976W",
+          "title": "Renaissance Project",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999054W",
+          "title": "Sound Perspective How to Think Clearly, Interpret Reality Wisely, and Make Better Decisions",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46000232W",
+          "title": "Think Differently",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45926520W",
+          "title": "Think Like an Engineer Solving Life's Problems with Logic and Creativity",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923445W",
+          "title": "Thoughts That Became Words How Your Mind Shapes Your Life",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Mukalla Trading LLC",
+      "authors": [
+        {
+          "author_id": "OL16523559A",
+          "author": "Kassem Ali",
+          "number_of_books": 13
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

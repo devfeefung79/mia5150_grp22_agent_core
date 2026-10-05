@@ -1,0 +1,2668 @@
+{
+  "work_id": "OL42397000W",
+  "title": "Beginning Python 3 with Grok-2",
+  "authors": [
+    {
+      "author_id": "OL3098144A",
+      "name": "Oswald Campesato"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024,
+    2025
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Mercury Learning & Information"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL3098144A",
+      "name": "Oswald Campesato",
+      "works": [
+        {
+          "work_id": "OL8947694W",
+          "title": "Java Graphics Programming Library",
+          "publication_years": [
+            2002
+          ],
+          "first_publication_year": 2002
+        },
+        {
+          "work_id": "OL8947693W",
+          "title": "Fundamentals of SVG Programming",
+          "publication_years": [
+            2003
+          ],
+          "first_publication_year": 2003
+        },
+        {
+          "work_id": "OL8947695W",
+          "title": "Microsoft Silverlight graphics",
+          "publication_years": [
+            2008
+          ],
+          "first_publication_year": 2008
+        },
+        {
+          "work_id": "OL18609417W",
+          "title": "Web 2.0 fundamentals for developers",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL36454069W",
+          "title": "HTML5 Canvas and CSS3 Graphics Primer",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL36453322W",
+          "title": "JQuery, CSS3, and HTML5 for Mobile and Desktop Devices",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL36452350W",
+          "title": "Python Pocket Primer",
+          "publication_years": [
+            2012,
+            2014
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL36452752W",
+          "title": "HTML 5 Pocket Primer",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL16699683W",
+          "title": "HTML5 Canvas and CSS3 graphics primer",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL36452744W",
+          "title": "HTML5 Mobile",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17584988W",
+          "title": "Html5 Pocket Primer",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21051650W",
+          "title": "JQuery, CSS3, and HTML5 for Mobile and Desktop Devices",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21715417W",
+          "title": "Google Glass Development",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL17584989W",
+          "title": "HTML5 Mobile for Android and iOS",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20334596W",
+          "title": "Python",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20496572W",
+          "title": "D3 Data-Driven Documents Pocket Primer",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL36452185W",
+          "title": "D3 Data-Driven Documents Pocket Primer",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21714637W",
+          "title": "HTML5 Canvas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20293766W",
+          "title": "jQuery Pocket Primer",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL36452687W",
+          "title": "JQuery Pocket Primer",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20299660W",
+          "title": "CSS3",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL36453391W",
+          "title": "Css3",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21131133W",
+          "title": "Svg",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL36453132W",
+          "title": "Svg",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL36452398W",
+          "title": "Android",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL36452232W",
+          "title": "Angular 4 Pocket Primer",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL19543774W",
+          "title": "Angular 4 Pocket Primer (Computing)",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL19737515W",
+          "title": "Android pocket primer",
+          "publication_years": [
+            2018,
+            2020
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21162221W",
+          "title": "Data Cleaning",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL36454316W",
+          "title": "Data Cleaning Pocket Primer",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21184228W",
+          "title": "Regular Expressions",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL36454419W",
+          "title": "Regular Expressions",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21195066W",
+          "title": "C Programming Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL36454555W",
+          "title": "C Programming Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL25757783W",
+          "title": "Python for TensorFlow Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL36454195W",
+          "title": "Python for TensorFlow Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL25241478W",
+          "title": "TensorFlow 2 Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL25757718W",
+          "title": "TensorFlow Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL36842401W",
+          "title": "TensorFlow Pocket Primer",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL22163897W",
+          "title": "Angular and Deep Learning Pocket Primer",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21674550W",
+          "title": "Angular and Machine Learning Pocket Primer",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25749693W",
+          "title": "Artificial Intelligence, Machine Learning, and Deep Learning",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21697024W",
+          "title": "Bash Command Line and Shell Scripts Pocket Primer",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25518802W",
+          "title": "Deep Learning Pocket Primer",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25758186W",
+          "title": "Python 3 for Machine Learning",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25454292W",
+          "title": "Data Science Fundamentals Pocket Primer",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25479495W",
+          "title": "Natural Language Processing and Machine Learning for Developers",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25919160W",
+          "title": "Natural Language Processing Fundamentals for Developers",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26762213W",
+          "title": "Python 3 and Data Analytics Pocket Primer",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25878853W",
+          "title": "Android Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34055656W",
+          "title": "Bash for Data Scientists",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31100999W",
+          "title": "Data Wrangling Using Pandas, SQL, and Java",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28065438W",
+          "title": "Dealing with Data Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31128425W",
+          "title": "Java for Developers Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL27223273W",
+          "title": "Natural Language Processing Using R Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34052072W",
+          "title": "Pandas Basics",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL32500789W",
+          "title": "Python Data Structures Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28862204W",
+          "title": "Python for Programmers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31086335W",
+          "title": "Python Tools for Data Scientists Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28842456W",
+          "title": "SQL Pocket Primer",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL36454463W",
+          "title": "Angular 13/14 Pocket Primer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35757368W",
+          "title": "Data Structures in Java",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36495212W",
+          "title": "Intermediate Python",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37928324W",
+          "title": "JAVA Basics Using ChatGPT/GPT-4",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36460792W",
+          "title": "Linux Shell Command Pocket Primer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35776140W",
+          "title": "Managing Datasets and Models",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36845823W",
+          "title": "Managing Datasets and Models",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37937940W",
+          "title": "Python 3 and Data Visualization",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL38012319W",
+          "title": "Python 3 and Feature Engineering",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37946794W",
+          "title": "Python 3 Data Visualization Using ChatGPT / GPT-4",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37972435W",
+          "title": "Python for Absolute Beginners",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36457783W",
+          "title": "R for Deep Learning Pocket Primer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL38010316W",
+          "title": "Statistics Using Python",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35945540W",
+          "title": "WORKING with Grep, Sed, and Awk Pocket Primer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL42399187W",
+          "title": "CSS3 and SVG with Claude 3",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38615593W",
+          "title": "CSS3 and SVG with Gemini",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38681272W",
+          "title": "CSS3 and SVG with GPT-4",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42439358W",
+          "title": "CSS3 and SVG with Meta AI",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42395032W",
+          "title": "CSS3 and SVG with Perplexity",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38010595W",
+          "title": "Google Gemini for Python",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42417597W",
+          "title": "Large Language Models",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42444221W",
+          "title": "Large Language Models for Developers",
+          "publication_years": [
+            2024,
+            2025
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38385859W",
+          "title": "Python 3 and Machine Learning Using ChatGPT / GPT-4",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38040149W",
+          "title": "Python 3 Data Visualization Using Google Gemini",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37927129W",
+          "title": "Transformer BERT and GPT3",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42442472W",
+          "title": "Beginning Python 3 with Claude 3",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42547292W",
+          "title": "PyTorch and Machine Learning P",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Mercury Learning & Information",
+      "authors": [
+        {
+          "author_id": "OL3098144A",
+          "author": "Oswald Campesato",
+          "number_of_books": 63
+        },
+        {
+          "author_id": "OL3702502A",
+          "author": "Munir Hamad",
+          "number_of_books": 32
+        },
+        {
+          "author_id": "OL1432163A",
+          "author": "Julitta Korol",
+          "number_of_books": 20
+        },
+        {
+          "author_id": "OL7299943A",
+          "author": "David A. Santos",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7018844A",
+          "author": "Theodor Richardson",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7710956A",
+          "author": "Charles Thies",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL8103014A",
+          "author": "S. Musa",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL6992025A",
+          "author": "Sarhan M. Musa",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL2641580A",
+          "author": "Andres Fortino",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL25800A",
+          "author": "Arshad Khan",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8112032A",
+          "author": "D. Malhotra",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8112029A",
+          "author": "Layla S. Mayboudi",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7691054A",
+          "author": "Mehrzad Tabatabaian",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6234188A",
+          "author": "N. Malhotra",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6726176A",
+          "author": "Roger W. Pryor",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7327914A",
+          "author": "Stephanie Torta",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL3112006A",
+          "author": "V. Narayanan",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7345146A",
+          "author": "Jean Riescher Westcott",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8112031A",
+          "author": "John L. Clevenger",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8042714A",
+          "author": "R. K. Rajput",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8112030A",
+          "author": "V. Scott Gordon",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3098246A",
+          "author": "Allen Sherrod",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL994619A",
+          "author": "Bansal, R. K.",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3130946A",
+          "author": "Bernd Held",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13236259A",
+          "author": "Bharat Bhushan Agarwal",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7712042A",
+          "author": "Cliff VanGuilder",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7712113A",
+          "author": "Danny Kopec",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3001810A",
+          "author": "Gary Bronson",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL8042716A",
+          "author": "J. R. Claycomb",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7795752A",
+          "author": "James R. Parker",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL8089934A",
+          "author": "M. Hamad",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13236356A",
+          "author": "N. P. Bali",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13634463A",
+          "author": "Oswald CAMPESATO",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL4191724A",
+          "author": "R. Chopra",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL4190577A",
+          "author": "Ramesh Bangia",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7795754A",
+          "author": "S. Muruganand",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7795753A",
+          "author": "S. R. Vijayalakshmi",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13236260A",
+          "author": "Sumit Prakash Tayal",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7795755A",
+          "author": "Vickie Ellen Wolper",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13236495A",
+          "author": "A. /J Nair",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10381756A",
+          "author": "Aditya K. Sood",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236524A",
+          "author": "B. Balaji Sathya Narayanan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8062972A",
+          "author": "Brian Moriarty",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236368A",
+          "author": "C. P. Gandhi",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8301598A",
+          "author": "C. P. Gupta",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8301597A",
+          "author": "Christopher Greco",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7712115A",
+          "author": "Christopher Pileggi",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2746328A",
+          "author": "Danny Kopec",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7550467A",
+          "author": "David Olle",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2923403A",
+          "author": "Dennis Morris",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2825111A",
+          "author": "Derek Raine",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3123648A",
+          "author": "Erik Herman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3094268A",
+          "author": "Erik L. Herman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7356456A",
+          "author": "Franz Lanzinger",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7333298A",
+          "author": "G. Gadkari",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10157206A",
+          "author": "Greg Kihlstrom",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9928433A",
+          "author": "Greg Kihlström",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8089945A",
+          "author": "Haohao Wang",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3594559A",
+          "author": "Hari Mohan Pandey",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4190554A",
+          "author": "J. B. Dixit",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2836962A",
+          "author": "J. R. Parker",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8089943A",
+          "author": "J. William Hoffman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4206267A",
+          "author": "J.K. Sharma",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL719279A",
+          "author": "Jeffrey Hsu",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8301599A",
+          "author": "K. K. Goyal",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236577A",
+          "author": "K. Sivarajan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7745228A",
+          "author": "Len Mei",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4190553A",
+          "author": "Manish Goyal",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9785597A",
+          "author": "Mercury Learning and Information",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1799082A",
+          "author": "Mohamed Ibrahim",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3099401A",
+          "author": "Munir M. Hamad",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9664144A",
+          "author": "P. K. Garg",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9282620A",
+          "author": "Paul Boudreau",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2666349A",
+          "author": "Paul Turner",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6747910A",
+          "author": "R. H. Tupkary",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3323038A",
+          "author": "R.V. Dukkipati",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5721637A",
+          "author": "Rajiv Chopra",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236740A",
+          "author": "Rehana Khan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8041196A",
+          "author": "Ronald S. King",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8243388A",
+          "author": "S. Anandamurugan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8059802A",
+          "author": "S. Jane Fritz",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1920433A",
+          "author": "S. M. Musaev",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8103020A",
+          "author": "S. S. Musaev",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236579A",
+          "author": "S. Suyambazhahan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236292A",
+          "author": "Saradindu Panda",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4190653A",
+          "author": "Satinder Bal Gupta",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7712114A",
+          "author": "Shweta Shetty",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2703184A",
+          "author": "Steve Adams",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13236401A",
+          "author": "T. C. Gupta",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9602876A",
+          "author": "V. R. Tupkary",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3694130A",
+          "author": "William McAllister",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL178560A",
+          "author": "A. B. Bhattacharya",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3827565A",
+          "author": "A. B. Chaudhuri",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11429979A",
+          "author": "A. Bhende",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8275902A",
+          "author": "A. J. Metei",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11707055A",
+          "author": "A. J. Sebastian",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3137060A",
+          "author": "A. K. Sen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103028A",
+          "author": "A. K. Vanwasi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1006692A",
+          "author": "A. Paul",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3112007A",
+          "author": "A. Saha",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8050378A",
+          "author": "A. V. Kulkarni",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2680813A",
+          "author": "A.K. Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10796292A",
+          "author": "Abhishek Yadav",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5518155A",
+          "author": "Abi O. Aghayere",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7322555A",
+          "author": "Aditya Sood",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236488A",
+          "author": "Ajay Raj Parashar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7701411A",
+          "author": "Alexander I. Kheyfits",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106552A",
+          "author": "Alicia Walker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8338101A",
+          "author": "Aminul Islam Laskar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10839582A",
+          "author": "Anand V. Kulkarni",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8053382A",
+          "author": "Anchal Srivastava",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236573A",
+          "author": "Anil Shukla",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236702A",
+          "author": "Ankur Mathur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13183729A",
+          "author": "Annamalai Murugan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9877994A",
+          "author": "Anuranjan Misra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8035330A",
+          "author": "Arijit Saha",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7015558A",
+          "author": "Art Bowker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236587A",
+          "author": "Arun Kr Jain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7889397A",
+          "author": "Arvind Kumar Bhatt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236586A",
+          "author": "Ashok Kr Jain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6833141A",
+          "author": "Ashok Raj",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3849155A",
+          "author": "Austin Mardon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10219405A",
+          "author": "B. C. Punmia",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236679A",
+          "author": "B. K. Ambasta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103021A",
+          "author": "B. K. Bhaskararao",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236737A",
+          "author": "B. L. Saini",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103015A",
+          "author": "B. S. Manke",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236857A",
+          "author": "B. S. Srinivas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3610289A",
+          "author": "B.S. Grewal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1116531A",
+          "author": "Basudev Panda",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7343873A",
+          "author": "Ben Sessa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9525244A",
+          "author": "Bhagvan Kommadi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236680A",
+          "author": "Bindu Bansal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14989694A",
+          "author": "Bowker Art",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14063386A",
+          "author": "Brian Ding",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236527A",
+          "author": "C. Madana Kumar Reddy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236867A",
+          "author": "C. N. Balakrishnan Nambiar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1801055A",
+          "author": "C. P. Kothandaraman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6164398A",
+          "author": "C. T. Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1395060A",
+          "author": "Charles P. Schultz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795756A",
+          "author": "Cheryl Chute Miller",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3098244A",
+          "author": "Christopher Diaz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7136012A",
+          "author": "Christopher Llewellyn Reed",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236681A",
+          "author": "D. C. Ghosh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2782814A",
+          "author": "D. Dutta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3187541A",
+          "author": "D. Kumar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236886A",
+          "author": "D. Napolean",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103029A",
+          "author": "D. P. Joshi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3777208A",
+          "author": "D. P. Kothari",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9630571A",
+          "author": "D. Pyo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11429978A",
+          "author": "D. Shrimankar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8085348A",
+          "author": "Darren Walker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8290253A",
+          "author": "David A. Olle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8085349A",
+          "author": "David Schmool",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9103793A",
+          "author": "David Ungar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236569A",
+          "author": "Deepika Rupert Gardner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236489A",
+          "author": "Deepti Mittal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15004422A",
+          "author": "Dmytro Zherlitsyn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL395572A",
+          "author": "Dorian Yeager",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7711376A",
+          "author": "E. Gajewski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14260049A",
+          "author": "Erik HERMAN",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795750A",
+          "author": "Erik Van Horn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8085347A",
+          "author": "Farrokh Sassani",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10816679A",
+          "author": "Francis M. Peter",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3035992A",
+          "author": "Frank D. Luna",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3130947A",
+          "author": "Frank Luna",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11429977A",
+          "author": "G. Awari",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103019A",
+          "author": "G. D. Rai",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7343718A",
+          "author": "G. Gadkari",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236603A",
+          "author": "G. Murugesan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8469159A",
+          "author": "G. Nagpal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103010A",
+          "author": "G. P. Chhalotra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103016A",
+          "author": "G. R. Nagpal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7969322A",
+          "author": "G. Shainesh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3849429A",
+          "author": "G. Verma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10261171A",
+          "author": "Gandharba Swain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6691111A",
+          "author": "Ganesh S. Hegde",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3089279A",
+          "author": "Glen Rhodes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8845401A",
+          "author": "Gordon S. K. Adika",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8150840A",
+          "author": "Greg Delanty",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15070078A",
+          "author": "Gupta, C. P., & Goyal, K. K.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1522214A",
+          "author": "Gupta, O. P.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795758A",
+          "author": "H. Bhasin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10012616A",
+          "author": "H. M. Hussen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8079591A",
+          "author": "Hamad Munir",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236817A",
+          "author": "Hamid R Arabnia Quoc-Nam Tran",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6750347A",
+          "author": "Harsh Bhasin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236576A",
+          "author": "Harsih Kumar Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10266395A",
+          "author": "Hem Dutt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14994507A",
+          "author": "Herman Erik",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5586776A",
+          "author": "Howard Eisner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8469158A",
+          "author": "I. Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236492A",
+          "author": "I. S. Gujral",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13697109A",
+          "author": "Indika Wijesooriya",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7711375A",
+          "author": "J. Alcoe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9630572A",
+          "author": "J. Hwang",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236585A",
+          "author": "J. John Love Joy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13237203A",
+          "author": "J. N. Kapur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12698946A",
+          "author": "J. N. Kapur PhD",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10662519A",
+          "author": "J. N. Reddy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8116757A",
+          "author": "J. Wojdylo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2762329A",
+          "author": "Jagdish Sheth",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15630A",
+          "author": "Jain, R. K.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7900472A",
+          "author": "James Babington",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236528A",
+          "author": "Janardan Jha",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9575230A",
+          "author": "Jason Darby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2762766A",
+          "author": "Jason Moore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236738A",
+          "author": "Jayanti Tokas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7461704A",
+          "author": "Jean Tardy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1041361A",
+          "author": "Jeroen Mulder",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9356955A",
+          "author": "Jitender Singh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7137460A",
+          "author": "Joanna Silber",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13215833A",
+          "author": "John Weimer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL305541A",
+          "author": "Joseph M. Putti",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13633876A",
+          "author": "Justine Wood",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236485A",
+          "author": "K. Haribsakar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6356015A",
+          "author": "K. Subba Rao",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6504663A",
+          "author": "Katherine M. Taronas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236578A",
+          "author": "Krishan Kant Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10012618A",
+          "author": "L. J. Habeeb",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8116756A",
+          "author": "L. Shen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8101240A",
+          "author": "Lee Wittenberg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4188808A",
+          "author": "M. Adithan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8475163A",
+          "author": "M. C. Babu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236571A",
+          "author": "M. Haj Meeral",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236580A",
+          "author": "M. K. Thangamani Bindu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10392703A",
+          "author": "M. Kassim",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236264A",
+          "author": "M. Mahalakshmi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236382A",
+          "author": "M. Panda",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236383A",
+          "author": "M. R. Patra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236793A",
+          "author": "M. Ramakrishna Murthy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236572A",
+          "author": "M. Ravithammal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5694268A",
+          "author": "M. S. Kushwaha",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10012615A",
+          "author": "M. T. Chaichan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8053381A",
+          "author": "M. Tabatabaian",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3098163A",
+          "author": "M. Tim Jones",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236805A",
+          "author": "Mahendra Kumar Padhy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4190645A",
+          "author": "Mahesh M. Rathore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2635728A",
+          "author": "Marcus Goncalves",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7226147A",
+          "author": "Maria Johnsen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14993875A",
+          "author": "Mark Lamplugh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13215832A",
+          "author": "Mary Feuer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5160317A",
+          "author": "Matthew French",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9695929A",
+          "author": "Maureen Kieff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2987813A",
+          "author": "Maurice Suckling",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8079592A",
+          "author": "Merhzad Tabatabaian",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3034536A",
+          "author": "Michael Weeks",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236675A",
+          "author": "Mohan Lal Jangir",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4190665A",
+          "author": "Mohan Sen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236883A",
+          "author": "Mohd Vaseem Ismail",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16027331A",
+          "author": "Mukesh Das",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15000104A",
+          "author": "Mukesh Kumar Das",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8059801A",
+          "author": "N. Botros",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1065095A",
+          "author": "N. C. Ghosh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10012617A",
+          "author": "N. G. Nacy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4190642A",
+          "author": "N. Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL702937A",
+          "author": "Namita Singh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10371933A",
+          "author": "Narendar Singh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10069940A",
+          "author": "Naveen Dwivedi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9590415A",
+          "author": "Nazeih M. Botros",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7690188A",
+          "author": "Nicola Cowap",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15056695A",
+          "author": "Nicolette S. Trahoulia",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236876A",
+          "author": "Nilotpal Manna",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4208475A",
+          "author": "Nirmala Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9549644A",
+          "author": "Nitin Kumar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236862A",
+          "author": "Nitin Saxena",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1924428A",
+          "author": "Norman Poole",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236814A",
+          "author": "O. P. Shukla",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10041079A",
+          "author": "P. G. Madhavan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236682A",
+          "author": "P. K. Haldar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6254899A",
+          "author": "P. Kishore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8103013A",
+          "author": "P. L. Kapur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4218955A",
+          "author": "P. Majumder",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1645500A",
+          "author": "P. N. Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4190444A",
+          "author": "P. Perumal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236390A",
+          "author": "P. Rizwan Ahmed",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6095169A",
+          "author": "P. S. Mehta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236588A",
+          "author": "P. S. Sona",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236449A",
+          "author": "Parmananda Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10617575A",
+          "author": "Patricia Worby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL592951A",
+          "author": "Paul Schuytema",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236804A",
+          "author": "Pawan Thakur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1420961A",
+          "author": "Pete Shaner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10165712A",
+          "author": "Peter Shaner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2253731A",
+          "author": "Philip Brown",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4206076A",
+          "author": "Poonam Yadav",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7957304A",
+          "author": "Priyanka Siwach",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236881A",
+          "author": "Qazi Shoeb Ahmad",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236747A",
+          "author": "R. A. Gautam",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9626627A",
+          "author": "R. Achary",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7976272A",
+          "author": "R. Anand",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13102700A",
+          "author": "R. CHOPRA",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236535A",
+          "author": "R. K. Jangda",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10226382A",
+          "author": "R. K. Singal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236600A",
+          "author": "R. Kabilan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9538506A",
+          "author": "R. Mangla",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2681457A",
+          "author": "R. Prasad",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7205809A",
+          "author": "R. R. Gupta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL522004A",
+          "author": "R. Vaidyanathan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9203815A",
+          "author": "Rachna Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13511759A",
+          "author": "Rainey David",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236447A",
+          "author": "Rajan Misra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10960459A",
+          "author": "Rajesh Mehra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236378A",
+          "author": "Rajeshri Rana",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4190575A",
+          "author": "Rajiv Parida",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL521858A",
+          "author": "Ram Prasad",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10095015A",
+          "author": "Rashmi Tyagi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL28804A",
+          "author": "Richard Bronson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236392A",
+          "author": "Rishab Anand",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7691521A",
+          "author": "Rita Buckley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4205439A",
+          "author": "Ritu Arora",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6599611A",
+          "author": "Rizwan Butt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2214589A",
+          "author": "Robert Bryant",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8078024A",
+          "author": "Robert Denton Bryant",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795749A",
+          "author": "Robert Purdy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8308943A",
+          "author": "Ruchi Garg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236584A",
+          "author": "Rupnarayan Bose",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8301600A",
+          "author": "S. A. Jeevakumari",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236258A",
+          "author": "S. B. Umarji",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9545972A",
+          "author": "S. Banzal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236686A",
+          "author": "S. C Sawhney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3189678A",
+          "author": "S. C. Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13633877A",
+          "author": "S. Faye Molicki",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2843050A",
+          "author": "S. Gordon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10012614A",
+          "author": "S. H. Omran",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8301592A",
+          "author": "S. Jangra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8042715A",
+          "author": "S. Joardar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13237798A",
+          "author": "S. Kar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8301591A",
+          "author": "S. R. Chauhan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8112033A",
+          "author": "S. R. Westcott",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8466107A",
+          "author": "S. Raheja",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7128049A",
+          "author": "S. S. Kumar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10259676A",
+          "author": "S. Swapna Kumar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4191264A",
+          "author": "S.K. Arora",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13100768A",
+          "author": "SABHARWAL",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236563A",
+          "author": "Sadar Kaintura",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3098253A",
+          "author": "Sam Siewert",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9995528A",
+          "author": "Sangit Kumar Ragi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236865A",
+          "author": "Sangita Sardana",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236858A",
+          "author": "Sanjai Bansal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7314693A",
+          "author": "Sanjay K. Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8053383A",
+          "author": "Sarhan Musa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8295320A",
+          "author": "Sarika Jain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6686821A",
+          "author": "Scott Post",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5199989A",
+          "author": "Sean Westcott",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236882A",
+          "author": "Shakeel Javed",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4196161A",
+          "author": "Sharad Chauhan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14989693A",
+          "author": "Shipley Todd",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236575A",
+          "author": "Shivangi Dhall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236253A",
+          "author": "Shivani Jain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236813A",
+          "author": "Shivani Kapoor",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10069942A",
+          "author": "Shubha Dwivedi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10063071A",
+          "author": "Simmi Kharb",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1193289A",
+          "author": "Sinha, S. K.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8078476A",
+          "author": "Stephen Lucci",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9343117A",
+          "author": "Stephen ROBBINS",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13215765A",
+          "author": "Stuart Link",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4189452A",
+          "author": "Sudhir Kumar Saxena",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14260893A",
+          "author": "Sudin Baraokar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7688092A",
+          "author": "Sudipto Das",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8043310A",
+          "author": "Surya N. Padhi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7170347A",
+          "author": "Swati Sharma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236739A",
+          "author": "Syed Mohammed Ahmad",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795757A",
+          "author": "T. B. Rehman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8251805A",
+          "author": "T. Priyaa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5222869A",
+          "author": "Thomas F. Herbert",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7459676A",
+          "author": "Todd G. Shipley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9155696A",
+          "author": "Udit Agarwal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8050379A",
+          "author": "V. K. Havanur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236685A",
+          "author": "V. N. Kala",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4179390A",
+          "author": "V. Paul",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236377A",
+          "author": "V. R. Palanivelu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236257A",
+          "author": "V. V. Mahajani",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236861A",
+          "author": "Vasanthi Reena",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4208359A",
+          "author": "Veena Jain",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236863A",
+          "author": "Venkatesh K. Havanur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236803A",
+          "author": "Vikas Saraf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236877A",
+          "author": "Vikrant Vij",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236822A",
+          "author": "Vinith Chauhan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL179428A",
+          "author": "Viswanathan, R.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL216213A",
+          "author": "Walter Goralski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL652384A",
+          "author": "Winnie Wong",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8089944A",
+          "author": "Xiaohong Jia",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3777895A",
+          "author": "Y. Yoon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13236821A",
+          "author": "Yogyata Jain",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

@@ -1,0 +1,1773 @@
+{
+  "work_id": "OL41884011W",
+  "title": "Dynamic Programming in Java",
+  "authors": [
+    {
+      "author_id": "OL1870062A",
+      "name": "William Smith"
+    }
+  ],
+  "genre_or_subjects": [
+    "Computers"
+  ],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "HiTeX Press"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL1870062A",
+      "name": "William Smith",
+      "works": [
+        {
+          "work_id": "OL6826221W",
+          "title": "Chloris, or The complaint of the passionate despised shepheard. By William Smith",
+          "publication_years": [
+            1596
+          ],
+          "first_publication_year": 1596
+        },
+        {
+          "work_id": "OL42323182W",
+          "title": "Contrivances of the fanatical conspirators in carrying on their treasons under the umbrage of the Popish Plot, laid open",
+          "publication_years": [
+            1685
+          ],
+          "first_publication_year": 1685
+        },
+        {
+          "work_id": "OL6826220W",
+          "title": "An authentic account of the life and memoirs of Mr. William Smith",
+          "publication_years": [
+            1750
+          ],
+          "first_publication_year": 1750
+        },
+        {
+          "work_id": "OL6826222W",
+          "title": "The deceitful Irishman",
+          "publication_years": [
+            1750
+          ],
+          "first_publication_year": 1750
+        },
+        {
+          "work_id": "OL41080142W",
+          "title": "History of the Peloponnesian War",
+          "publication_years": [
+            1840
+          ],
+          "first_publication_year": 1840
+        },
+        {
+          "work_id": "OL42324220W",
+          "title": "An emigrant's narrative, or, A voice from the steerage",
+          "publication_years": [
+            1850
+          ],
+          "first_publication_year": 1850
+        },
+        {
+          "work_id": "OL39476268W",
+          "title": "Voyages autour du monde et dans les contrees les plus curieuses du globe depuis Christophe Colomb jusqu'a nos jours",
+          "publication_years": [
+            1850
+          ],
+          "first_publication_year": 1850
+        },
+        {
+          "work_id": "OL36947988W",
+          "title": "Annual statement of the trade and commerce of Cincinnati",
+          "publication_years": [
+            1855
+          ],
+          "first_publication_year": 1855
+        },
+        {
+          "work_id": "OL39034677W",
+          "title": "Full report of the trial of William Smith for piracy, as one of the crew of the confedrate privateer, the Jeff Davis",
+          "publication_years": [
+            1861
+          ],
+          "first_publication_year": 1861
+        },
+        {
+          "work_id": "OL38805776W",
+          "title": "A Dictionary of the Bible, Comprising Its Antiquities, Biography, Geography, and Natural History, Volume II [2]",
+          "publication_years": [
+            1863
+          ],
+          "first_publication_year": 1863
+        },
+        {
+          "work_id": "OL42236471W",
+          "title": "A Smaller Classical Dictionary of Biography & Mythology & Geography",
+          "publication_years": [
+            1884
+          ],
+          "first_publication_year": 1884
+        },
+        {
+          "work_id": "OL41747658W",
+          "title": "Resurrection",
+          "publication_years": [
+            1899
+          ],
+          "first_publication_year": 1899
+        },
+        {
+          "work_id": "OL37995203W",
+          "title": "Bible Dictionary",
+          "publication_years": [
+            1948
+          ],
+          "first_publication_year": 1948
+        },
+        {
+          "work_id": "OL6826223W",
+          "title": "The poems of William Smith",
+          "publication_years": [
+            1970
+          ],
+          "first_publication_year": 1970
+        },
+        {
+          "work_id": "OL39137448W",
+          "title": "Smith's Bible Dictionary",
+          "publication_years": [
+            2005
+          ],
+          "first_publication_year": 2005
+        },
+        {
+          "work_id": "OL39606614W",
+          "title": "Memoir of Johann Gottlieb Fichte",
+          "publication_years": [
+            2007
+          ],
+          "first_publication_year": 2007
+        },
+        {
+          "work_id": "OL39616642W",
+          "title": "Thucydides",
+          "publication_years": [
+            2007
+          ],
+          "first_publication_year": 2007
+        },
+        {
+          "work_id": "OL39719825W",
+          "title": "Classical Dictionary of Biography, Mythology and Geography - a - M",
+          "publication_years": [
+            2008
+          ],
+          "first_publication_year": 2008
+        },
+        {
+          "work_id": "OL38086689W",
+          "title": "A History of Greece",
+          "publication_years": [
+            2009
+          ],
+          "first_publication_year": 2009
+        },
+        {
+          "work_id": "OL39737921W",
+          "title": "Heracles",
+          "publication_years": [
+            2009
+          ],
+          "first_publication_year": 2009
+        },
+        {
+          "work_id": "OL39622829W",
+          "title": "Smaller History of Rome - from the Earliest Times to the Establishment of the Empire",
+          "publication_years": [
+            2009
+          ],
+          "first_publication_year": 2009
+        },
+        {
+          "work_id": "OL39266233W",
+          "title": "A Smaller History of Greece, from the Earliest Times to the Roman Conquest",
+          "publication_years": [
+            2010,
+            2016
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL39629369W",
+          "title": "History of Rome",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL39909466W",
+          "title": "Home Based Tax and Bookkeeping Business",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL40061340W",
+          "title": "Old Yorkshire",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL39913106W",
+          "title": "Particular Description of England. 1588",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL39916850W",
+          "title": "Brief History of Greece",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL40030162W",
+          "title": "Brief History of Rome",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL39884489W",
+          "title": "Arduino 101",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL39926816W",
+          "title": "Nod Road, Second Edition",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL40067081W",
+          "title": "Christmas at the Homeplace",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL41481867W",
+          "title": "Dionysius Longinus on the Sublime",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL41316741W",
+          "title": "I Remember Hartford by William Rab Smith",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL41432060W",
+          "title": "Miracles of God! What Do You See?",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL39888932W",
+          "title": "Murder by the Homeplace",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL39892410W",
+          "title": "On the Nature of the Scholar and Its Manifestations",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL39944815W",
+          "title": "Power of Being Mentored",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL40796707W",
+          "title": "American Centennial at the Homeplace",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40668894W",
+          "title": "American Sutra",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40659523W",
+          "title": "Awakening",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41538184W",
+          "title": "Awakening",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41578762W",
+          "title": "Changes Are Inevitable",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41045901W",
+          "title": "Cool Blue",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40398031W",
+          "title": "Ecce Deus",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40229200W",
+          "title": "First Man on Omaha Red : D-Day H-Hour -2 : 00",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40628300W",
+          "title": "Love's Order",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40403994W",
+          "title": "Nature and House",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL40296229W",
+          "title": "Smaller History of Greece",
+          "publication_years": [
+            2014,
+            2015
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41662718W",
+          "title": "Smaller History of Greece from the Earliest Times to the Roman Conquest",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41500040W",
+          "title": "Thoughts on Spirit",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41373158W",
+          "title": "Winners' Rules",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL41503087W",
+          "title": "Awakening (annotated)",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40848812W",
+          "title": "Betty the Giraffe",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41590332W",
+          "title": "Boy and His Mysterious Powers",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40144779W",
+          "title": "Excel 2010 Database Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40953001W",
+          "title": "Excel 2010 Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41540799W",
+          "title": "Excel 2010 Information Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41375666W",
+          "title": "Excel 2010 Logical Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40144804W",
+          "title": "Excel 2010 Lookup and Reference Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40597725W",
+          "title": "Excel 2010 Math and Trig Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40999261W",
+          "title": "Excel 2010 Text Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41132291W",
+          "title": "Excel 2013 VBA String Text Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40151433W",
+          "title": "Excel Financial Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41665408W",
+          "title": "Excel VBA",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40410493W",
+          "title": "Excel VBA Conversion Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40799526W",
+          "title": "Excel VBA Financial",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40499317W",
+          "title": "Excel Web Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41586743W",
+          "title": "History of Greece",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41155928W",
+          "title": "History of the Post Office in British North America",
+          "publication_years": [
+            2015,
+            2016
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41022989W",
+          "title": "Insomnia",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40597120W",
+          "title": "Lunar Mechanics",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41180217W",
+          "title": "Memoir of Johann Gottlieb Fichte",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40409095W",
+          "title": "MYSQL Functions",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40253434W",
+          "title": "Once Roguish Goes Wild",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40912655W",
+          "title": "Once Roguish Goes Wild",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41559676W",
+          "title": "Raiser's Edge SQL Server Codes",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41048446W",
+          "title": "Sand on Skin",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41325861W",
+          "title": "Smaller History of Greece",
+          "publication_years": [
+            2015,
+            2017
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40268252W",
+          "title": "Smaller History of Rome",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41708832W",
+          "title": "Smaller History of Rome from the Earliest Times",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41592836W",
+          "title": "SQL Server Formulas",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40154924W",
+          "title": "Stoic Six Pack 6",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL40878289W",
+          "title": "You Win Some You Lose Some",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL41689672W",
+          "title": "Atom",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL40428540W",
+          "title": "Belgian Afghan Sheepdog Training Guide Belgian Afghan Sheepdog Training Book Features",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41402619W",
+          "title": "Excel VBA File Systems",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41402435W",
+          "title": "Letter to Henry Grattan, Esq",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL40689042W",
+          "title": "On the Happy Life",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL40305369W",
+          "title": "Optique' and Bequeathed Miracles",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41486654W",
+          "title": "Phenibut",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41205415W",
+          "title": "Smaller History of England",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL41253443W",
+          "title": "Struggle for My Soul",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL39351016W",
+          "title": "A Smaller Latin-English Dictionary. Abridged From the Larger Dictionary",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20200697W",
+          "title": "Bouquet's Expedition Against The Ohio Indians in 1764 by William Smith",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL41365138W",
+          "title": "Computer Fundamentals and Programming in C",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40199535W",
+          "title": "Data Analysis Using SAS",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL41623627W",
+          "title": "Federal Taxation",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40860865W",
+          "title": "In Search of Rodger",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40910027W",
+          "title": "Inelastic Behaviour of Structures under Variable Loads",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40898599W",
+          "title": "Jazz As a Language",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40198693W",
+          "title": "On the Nature of the Scholar",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40452350W",
+          "title": "Power of Three",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40315090W",
+          "title": "Preescolar Aprendizaje a Leer y Contar 1,2,3 Cosas a Leer Andrea Renee Smith",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL39656325W",
+          "title": "Religion of the Semites",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40384934W",
+          "title": "Régime : Dash : Pour débutants",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL41087539W",
+          "title": "Vocation of Man",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40725930W",
+          "title": "Vocation of the Scholar",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL40524055W",
+          "title": "Cialis",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41217109W",
+          "title": "Cialis",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41700180W",
+          "title": "Cialis",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL40352867W",
+          "title": "Encouraging Inspirational Word Volume 1",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL40468770W",
+          "title": "Tis the Season",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41478954W",
+          "title": "Tout Sur le Cialis",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL40866124W",
+          "title": "Tout Sur le VIAGRA",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41296447W",
+          "title": "Viagra",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41630776W",
+          "title": "Viagra",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL41726687W",
+          "title": "William Smith",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL39669398W",
+          "title": "DIY Hydroponics",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL36796531W",
+          "title": "Traditional Family Christmas",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL37954412W",
+          "title": "First Greek Course [microform] : Comprehending Grammar, Delectus, and Exercise-Book with Vocabularies",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL36739646W",
+          "title": "School Dictionary of Greek and Roman Antiquities",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL37730438W",
+          "title": "School Manual of English Grammar [microform]",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL36790762W",
+          "title": "Six and One Half Dozen",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL37574948W",
+          "title": "Churchill's Arctic Convoys",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL37719489W",
+          "title": "Accidence of the Greek Language from the Smaller Greek Grammar of Dr. George Curtius",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37644094W",
+          "title": "Classical Dictionary of Biography, Mythology, and Geography Based on the Larger Dictionaries",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37756203W",
+          "title": "Complete Manual of English Literature",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37717925W",
+          "title": "Dictionary of Christian Antiquities, Being a Continuation of the Dictionary of the Bible; Volume 2",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37641984W",
+          "title": "Dictionary of the Bible",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37978849W",
+          "title": "Dictionary of the Bible",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37669061W",
+          "title": "Dictionary of the Bible . . ; Volume 2",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37655673W",
+          "title": "Dictionary of the Bible : Comprising Its Antiquities, Biography, Geography and Natural History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37650299W",
+          "title": "Dictionnaire de Biographie, Mythologie, Géographie Anciennes Pour Servir À l'intelligence des Auteurs Grecs et Latins en Usage Dans les Établissements D'instruction",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37749946W",
+          "title": "Eulogium on Benjamin Franklin, ...",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37643143W",
+          "title": "First Latin Course",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37754508W",
+          "title": "Jefferson Borden Mutiny",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36726185W",
+          "title": "Lox and Loaded",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37682596W",
+          "title": "Master Humphrey's Clock; Volume 2",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37655293W",
+          "title": "Memoir of Johann Gottlieb Fichte",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37710893W",
+          "title": "Morley",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37720423W",
+          "title": "Principia Latina- Pt. 4",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36853007W",
+          "title": "Queen City Yesterdays",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37714022W",
+          "title": "Registers of Topcliffe, and Morley, in the W. R. of the County of York",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37660830W",
+          "title": "Smaller Classical Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37691357W",
+          "title": "Smaller History of Greece",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37722230W",
+          "title": "Truth of Revelation",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37706864W",
+          "title": "Works of William Smith, D. D. Late Provost of the College and Academy of Philadelphia",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37585924W",
+          "title": "Allied Convoys to Northern Russia, 1941-1945",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204798W",
+          "title": "Assembly Language",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41885941W",
+          "title": "Bitcoin Guidebook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889291W",
+          "title": "Computer Networking",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41884010W",
+          "title": "Concurrent Programming with Go",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41902046W",
+          "title": "CUDA Programming with C++",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41902043W",
+          "title": "CUDA Programming with Python",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213399W",
+          "title": "Data Structure and Algorithms in Java",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213292W",
+          "title": "Design Patterns in Java",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41881923W",
+          "title": "DevOps Guidebook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39199540W",
+          "title": "Elixir Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42448506W",
+          "title": "End Times Book",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41895081W",
+          "title": "Ethereum Guidebook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41879720W",
+          "title": "Functional Programming in Java",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41899631W",
+          "title": "Functional Programming in Python",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889105W",
+          "title": "GitLab Guidebook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39202159W",
+          "title": "Haskell Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204219W",
+          "title": "Java Performance Optimization",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882158W",
+          "title": "Java Spring Boot",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41892155W",
+          "title": "Java Spring Framework",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41885944W",
+          "title": "Machine Learning with PyTorch",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213294W",
+          "title": "Mastering Ada Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39207287W",
+          "title": "Mastering AWK Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204993W",
+          "title": "Mastering Bash Scripting",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41895076W",
+          "title": "Mastering Big Data and Hadoop",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39209253W",
+          "title": "Mastering Clojure",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39199709W",
+          "title": "Mastering COBOL Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882073W",
+          "title": "Mastering Data Science",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889101W",
+          "title": "Mastering Deep Learning with Keras",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41891069W",
+          "title": "Mastering Docker",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213697W",
+          "title": "Mastering Erlang Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213702W",
+          "title": "Mastering Fortran Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41887712W",
+          "title": "Mastering Go Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206435W",
+          "title": "Mastering Groovy Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206442W",
+          "title": "Mastering Java Collections",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39215373W",
+          "title": "Mastering Java Concurrency",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41900727W",
+          "title": "Mastering Jenkins",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39209255W",
+          "title": "Mastering Julia",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41886037W",
+          "title": "Mastering Kafka Streams",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41897959W",
+          "title": "Mastering Linux",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39202157W",
+          "title": "Mastering Lisp Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39206437W",
+          "title": "Mastering Lua Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889209W",
+          "title": "Mastering MySQL Database",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39207034W",
+          "title": "Mastering OCaml Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41892203W",
+          "title": "Mastering Oracle Database",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39207283W",
+          "title": "Mastering PowerShell Scripting",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39207140W",
+          "title": "Mastering Prolog Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41885782W",
+          "title": "Mastering Python Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39215919W",
+          "title": "Mastering Racket Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204961W",
+          "title": "Mastering SAS Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39209386W",
+          "title": "Mastering Scheme Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39208750W",
+          "title": "Mastering Simula Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213700W",
+          "title": "Mastering Smalltalk Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41886033W",
+          "title": "Mastering Software Engineering",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889212W",
+          "title": "Mastering SQL Server",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39207001W",
+          "title": "Mastering TypeScript",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882069W",
+          "title": "Reinforcement Learning",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41889204W",
+          "title": "Solidity Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41882062W",
+          "title": "TypeScript Programming",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41897953W",
+          "title": "Version Control with Git",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39672355W",
+          "title": "程序员学数据结构",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "HiTeX Press",
+      "authors": [
+        {
+          "author_id": "OL1870062A",
+          "author": "William Smith",
+          "number_of_books": 59
+        },
+        {
+          "author_id": "OL79646A",
+          "author": "Robert Johnson",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL2508856A",
+          "author": "Smith",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL16570291A",
+          "author": "Celia T. Pemberton",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL16597384A",
+          "author": "Iris C. Fallon",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL16464725A",
+          "author": "Trex Team",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL16598372A",
+          "author": "Desmond P. Ashby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8203215A",
+          "author": "Joe Smith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2636488A",
+          "author": "Peter Johnson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13908748A",
+          "author": "Ted Beacon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2247124A",
+          "author": "William Johnson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2852236A",
+          "author": "William Jones",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}
