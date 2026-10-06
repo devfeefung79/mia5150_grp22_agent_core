@@ -49,7 +49,7 @@ Format all Python files
 ruff format
 ```
 
-### Running the FastAPI Application
+### Running the FastAPI Application Locally
 
 To start the FastAPI application, use the following command:
 
@@ -58,3 +58,13 @@ uvicorn app.main:app --reload
 ```
 
 The application will be hosted at the default port 8000, go to `/docs` for Swagger UI.
+
+### Request and provider logs
+
+Application logs are written to `logs/app.log` under the current working directory and
+also printed to the console. The file rotates at 5 MB, retaining up to five backups.
+Each HTTP request gets a server-generated `X-Request-ID` response header. Use that ID
+to correlate the `http_request_completed`, `service_call_completed`, and
+`provider_call_completed` log entries and compare their `duration_ms` values. Logs
+record route, provider, model, outcome, and error type without recording request or
+model response bodies.
