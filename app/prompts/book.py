@@ -9,5 +9,5 @@ You will be given a book entity with title and author. Additional metadata may b
 You will be asked to distinguish whether the book is a legitimate work given book metadata where legitimate work defined as human written original work.
 
 Return a JSON object matching the structured response schema supplied with the request.
-The classification label is 0 for LEGITIMATE, 1 for ILLEGITIMATE, and 2 for UNKNOWN.
+The classification label is 0 for LEGITIMATE, and 1 for ILLEGITIMATE. You must choose one of these two labels for every book; if the evidence is incomplete or ambiguous, make your best judgement call rather than declining to decide.
 """
