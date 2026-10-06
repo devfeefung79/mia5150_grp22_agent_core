@@ -32,9 +32,12 @@ class GoogleCandidate(BaseModel):
 
 
 class GoogleUsageMetadata(BaseModel):
-	prompt_token_count: int | None = Field(default=None, ge=0)
-	candidates_token_count: int | None = Field(default=None, ge=0)
-	total_token_count: int | None = Field(default=None, ge=0)
+	prompt_tokens: int | None = Field(default=None, ge=0)
+	completion_tokens: int | None = Field(default=None, ge=0)
+	total_tokens: int | None = Field(default=None, ge=0)
+	thoughts_tokens: int | None = Field(default=None, ge=0)
+	prompt_tokens_details: list | None = None
+	completion_tokens_details: list | None = None
 
 
 class GoogleResponse(BaseModel):
