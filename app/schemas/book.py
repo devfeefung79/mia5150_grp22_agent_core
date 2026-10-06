@@ -39,7 +39,7 @@ class AuthorWorks(BaseModel):
 
 class PublisherAuthorCount(BaseModel):
 	author_id: str
-	author: str
+	author: str | None = None
 	number_of_books: int
 
 
@@ -49,23 +49,23 @@ class PublisherAnalysis(BaseModel):
 
 
 class SourceDumps(BaseModel):
-	authors: str
-	works: str
-	editions: str
+	authors: str | None = None
+	works: str | None = None
+	editions: str | None = None
 
 
 class BookMetadata(BaseModel):
 	work_id: str
 	title: str
 	authors: list[BookAuthor]
-	genre_or_subjects: list[str] | None
+	genre_or_subjects: list[str] | None = None
 	publication_years: list[int]
 	first_publication_year: int
-	publishing_houses: list[str] | None
-	other_works_by_author: list[AuthorWorks] | None
-	publisher_analysis: list[PublisherAnalysis] | None
-	notes: list[str] | None
-	source_dumps: SourceDumps | None
+	publishing_houses: list[str] | None = None
+	other_works_by_author: list[AuthorWorks] | None = None
+	publisher_analysis: list[PublisherAnalysis] | None = None
+	notes: list[str] | None = None
+	source_dumps: SourceDumps | None = None
 
 
 class BookClassifierRequest(BaseModel):
@@ -79,7 +79,13 @@ class BookClassifierResult(BaseModel):
 	evidence: str | None = Field(default=None, max_length=12000)
 
 
+class BookClassifierMetrics(BaseModel):
+	time_to_first_output_ms: float | None = Field(default=None, ge=0)
+	time_to_completion_ms: float = Field(ge=0)
+
+
 class BookClassifierResponse(BaseModel):
 	book: BookMetadata
 	result: BookClassifierResult
 	usage: ChatCompletionUsage | GoogleUsageMetadata | AnthropicUsage | None
+	metrics: BookClassifierMetrics | None = None

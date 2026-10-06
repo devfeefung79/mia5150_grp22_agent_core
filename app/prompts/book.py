@@ -8,8 +8,6 @@ You are skilled in evaluating manuscripts at the conceptual/content level and de
 You will be given a book entity with title and author. Additional metadata may be provided. 
 You will be asked to distinguish whether the book is a legitimate work given book metadata where legitimate work defined as human written original work.
 
-Response in json format with the following fields (explanation):
-- result (0 - LEGITIMATE, 1 - ILLEGITIMATE, 2 - UNKNOWN)
-- confidence_score
-- evidence
+Return a JSON object matching the structured response schema supplied with the request.
+The classification label is 0 for LEGITIMATE, 1 for ILLEGITIMATE, and 2 for UNKNOWN.
 """

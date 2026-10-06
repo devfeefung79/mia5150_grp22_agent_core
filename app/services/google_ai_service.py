@@ -1,12 +1,18 @@
 import json
 import logging
+from time import perf_counter
 
 from google import genai
 from google.genai.errors import APIError
 
 from app.core.config import Settings
 from app.core.observability import log_duration
-from app.schemas.book import BookClassifierRequest, BookClassifierResponse
+from app.schemas.book import (
+	BookClassifierMetrics,
+	BookClassifierRequest,
+	BookClassifierResponse,
+	BookClassifierResult,
+)
 from app.schemas.google_ai import GoogleUsageMetadata
 
 logger = logging.getLogger(__name__)
@@ -21,13 +27,18 @@ class GoogleAIService:
 		try:
 			book = request.model_dump(exclude={'provider'})
 			prompt = f'{self.settings.system_prompt}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
+			started_at = perf_counter()
+			first_output_at: float | None = None
+			completed_at: float | None = None
+			output_parts: list[str] = []
+			meta = None
 			with log_duration(
 				logger,
 				'provider_call_completed',
 				provider='google',
 				model=self.settings.gemini_model,
 			):
-				response = self.client.interactions.create(
+				stream = self.client.interactions.create(
 					model=f'models/{self.settings.gemini_model}',
 					input=prompt,
 					generation_config={
@@ -36,27 +47,53 @@ class GoogleAIService:
 						'thinking_summaries': 'none',
 						'tool_choice': 'none',
 					},
-					response_format=BookClassifierResponse.model_json_schema(),
+					response_format=BookClassifierResult.model_json_schema(),
 					response_mime_type='application/json',
+					stream=True,
 				)
-			output_text = response.output_text
 
-			meta = getattr(response, 'usage_metadata', None)
+				for event in stream:
+					event_type = getattr(event, 'event_type', None)
+					if event_type == 'error':
+						raise RuntimeError('Gemini interaction stream returned an error event.')
+					if event_type == 'step.delta':
+						delta = getattr(event, 'delta', None)
+						if getattr(delta, 'type', None) == 'text':
+							if first_output_at is None:
+								first_output_at = perf_counter()
+							output_parts.append(delta.text)
+					elif event_type == 'interaction.completed':
+						completed_at = perf_counter()
+						meta = getattr(getattr(event, 'interaction', None), 'usage', None)
 
 			usage = GoogleUsageMetadata(
-				prompt_tokens=getattr(meta, 'prompt_token_count', None),
-				completion_tokens=getattr(meta, 'candidates_token_count', None),
-				total_tokens=getattr(meta, 'total_token_count', None),
-				thoughts_tokens=getattr(meta, 'thoughts_token_count', None),
-				prompt_tokens_details=getattr(meta, 'prompt_tokens_details', None),
-				completion_tokens_details=getattr(meta, 'candidates_tokens_details', None),
+				prompt_tokens=getattr(meta, 'total_input_tokens', None),
+				completion_tokens=getattr(meta, 'total_output_tokens', None),
+				total_tokens=getattr(meta, 'total_tokens', None),
+				thoughts_tokens=getattr(meta, 'total_thought_tokens', None),
+				prompt_tokens_details=getattr(meta, 'input_tokens_by_modality', None),
+				completion_tokens_details=getattr(meta, 'output_tokens_by_modality', None),
 			)
 
+			if completed_at is None:
+				raise ValueError('Google AI interaction stream ended before completion.')
+			output_text = ''.join(output_parts)
 			if not output_text:
 				raise ValueError('Google AI returned no book classification content.')
-			classification = json.loads(output_text)
-			classification['usage'] = usage
-			return BookClassifierResponse.model_validate(classification)
+			result = BookClassifierResult.model_validate_json(output_text)
+			return BookClassifierResponse(
+				book=request.book_metadata,
+				result=result,
+				usage=usage,
+				metrics=BookClassifierMetrics(
+					time_to_first_output_ms=(
+						round((first_output_at - started_at) * 1000, 2)
+						if first_output_at is not None
+						else None
+					),
+					time_to_completion_ms=round((completed_at - started_at) * 1000, 2),
+				),
+			)
 		except APIError as e:
 			logger.error(
 				'google_ai_api_error',
