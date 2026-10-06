@@ -39,7 +39,7 @@ def classify_book(
 		):
 			return service.classify_book(request)
 	except Exception as exc:
-		logger.error(
+		logger.exception(
 			'book_classification_failed',
 			extra={'provider': request.provider.value, 'error_type': type(exc).__name__},
 		)

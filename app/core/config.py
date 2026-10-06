@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 	app_name: str = 'Agent Core'
 
 	# common settings
-	max_tokens: int = 2000
+	max_tokens: int = 24000
 	system_prompt: str = SYSTEM_PROMPT
 	top_k: int = 10
 	top_p: float = 0.9

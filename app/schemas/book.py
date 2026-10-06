@@ -54,23 +54,23 @@ class SourceDumps(BaseModel):
 	editions: str | None = None
 
 
-class BookMetadata(BaseModel):
-	work_id: str
-	title: str
-	authors: list[BookAuthor]
-	genre_or_subjects: list[str] | None = None
-	publication_years: list[int]
-	first_publication_year: int
-	publishing_houses: list[str] | None = None
-	other_works_by_author: list[AuthorWorks] | None = None
-	publisher_analysis: list[PublisherAnalysis] | None = None
-	notes: list[str] | None = None
-	source_dumps: SourceDumps | None = None
+# class BookMetadata(BaseModel):
+# 	work_id: str
+# 	title: str
+# 	authors: list[BookAuthor]
+# 	genre_or_subjects: list[str] | None = None
+# 	publication_years: list[int]
+# 	first_publication_year: int
+# 	publishing_houses: list[str] | None = None
+# 	other_works_by_author: list[AuthorWorks] | None = None
+# 	publisher_analysis: list[PublisherAnalysis] | None = None
+# 	notes: list[str] | None = None
+# 	source_dumps: SourceDumps | None = None
 
 
 class BookClassifierRequest(BaseModel):
 	provider: LLMProviderEnum
-	book_metadata: BookMetadata
+	book_metadata: dict[str, object]
 
 
 class BookClassifierResult(BaseModel):
@@ -85,7 +85,7 @@ class BookClassifierMetrics(BaseModel):
 
 
 class BookClassifierResponse(BaseModel):
-	book: BookMetadata
+	book: dict[str, object]
 	result: BookClassifierResult
 	usage: ChatCompletionUsage | GoogleUsageMetadata | AnthropicUsage | None
 	metrics: BookClassifierMetrics | None = None
