@@ -5,3 +5,6 @@ line-length = 100
 quote-style = "single"
 indent-style = "tab"
 docstring-code-format = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
