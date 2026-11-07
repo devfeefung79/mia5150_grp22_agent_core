@@ -4,6 +4,7 @@ from uuid import uuid4
 
 from fastapi import FastAPI, Request
 
+from app.api.v1.endpoints.agent import router as agent_router
 from app.api.v1.endpoints.foundation import router as foundation_router
 from app.core.config import get_settings
 from app.core.observability import configure_logging, request_id_context
@@ -16,6 +17,7 @@ def create_app() -> FastAPI:
 	settings = get_settings()
 	fastapi_app = FastAPI(title=settings.app_name)
 	fastapi_app.include_router(foundation_router, prefix='/api/v1')
+	fastapi_app.include_router(agent_router, prefix='/api/v1')
 
 	@fastapi_app.middleware('http')
 	async def log_request(request: Request, call_next):
