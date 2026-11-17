@@ -31,6 +31,9 @@ class Settings(BaseSettings):
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
 	claude_model: str = Field(default='claude-haiku-4-5-20251001', alias='CLAUDE_API_MODEL')
 
+	# Tavily web search
+	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
+
 
 @lru_cache
 def get_settings() -> Settings:
