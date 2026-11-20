@@ -31,6 +31,17 @@ class Settings(BaseSettings):
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
 	claude_model: str = Field(default='claude-haiku-4-5-20251001', alias='CLAUDE_API_MODEL')
 
+	# agent settings
+	# Unset means the provider default, which matches the baseline (thinking_level is not sent).
+	# Keep the baseline and the agent on the same value.
+	gemini_thinking_level: str | None = Field(default=None, alias='GEMINI_THINKING_LEVEL')
+	# MCP tool server (streamable HTTP). When unset, the agent uses the dev tools in
+	# app/services/agent_tools.py.
+	mcp_url: str | None = Field(default=None, alias='MCP_URL')
+	# LangGraph recursion limit. Each tool round trip uses about 2 steps, so 20 allows roughly
+	# 9 tool calls before the run stops and the book is labeled unknown.
+	agent_max_steps: int = Field(default=20, alias='AGENT_MAX_STEPS')
+
 
 @lru_cache
 def get_settings() -> Settings:
