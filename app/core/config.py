@@ -42,6 +42,9 @@ class Settings(BaseSettings):
 	# 9 tool calls before the run stops and the book is labeled unknown.
 	agent_max_steps: int = Field(default=20, alias='AGENT_MAX_STEPS')
 
+	# Tavily web search
+	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
+
 
 @lru_cache
 def get_settings() -> Settings:

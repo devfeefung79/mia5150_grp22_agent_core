@@ -22,3 +22,7 @@ pytest>=8,<9
 pytest-asyncio>=0.23,<2
 httpx>=0.27,<1
 ruff>=0.15.6,<1
+
+# Agent tools
+tavily-python
+langchain-core
