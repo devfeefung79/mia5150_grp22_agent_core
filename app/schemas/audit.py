@@ -3,7 +3,7 @@ from typing import Any
 
 from pydantic import BaseModel, Field
 
-from app.schemas.book import BookClassifierResultEnum, BookMetadata
+from app.schemas.book import BookClassifierResultEnum
 
 
 class Flag(str, Enum):
@@ -69,7 +69,7 @@ class AgentResult(BaseModel):
 
 
 class AgentBookVerifyResponse(BaseModel):
-	book: BookMetadata
+	book: dict[str, object]
 	result: AgentResult
 	metrics: AgentMetrics
 	tool_trace: list[ToolCallRecord] = Field(default_factory=list)
