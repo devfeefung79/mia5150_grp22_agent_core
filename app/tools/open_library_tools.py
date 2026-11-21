@@ -1,17 +1,9 @@
-"""Development tools for the agent.
-
-These are used only when MCP_URL is not set, so the agent loop can be built and tested before
-the MCP tool server is ready. The real tools are served over MCP.
-"""
-
 import httpx
-from langchain_core.tools import tool
 
 OPEN_LIBRARY_SEARCH_URL = 'https://openlibrary.org/search.json'
 USER_AGENT = 'mia5150-grp22-agent (University of Ottawa course project)'
 
 
-@tool
 async def search_open_library(title: str, author: str) -> dict:
 	"""Search the Open Library catalogue for works matching a title and author.
 
@@ -47,6 +39,3 @@ async def search_open_library(title: str, author: str) -> dict:
 			for doc in docs
 		]
 	}
-
-
-DEV_TOOLS = [search_open_library]
