@@ -17,7 +17,9 @@ class Settings(BaseSettings):
 	app_name: str = 'Agent Core'
 
 	# common settings
-	max_tokens: int = 24000
+	# Shared by the baseline and the agent. The proposal fixes the cap at 2,000 tokens; override
+	# with MAX_TOKENS only if the team changes it for both systems.
+	max_tokens: int = 2000
 	system_prompt: str = SYSTEM_PROMPT
 	top_k: int = 10
 	top_p: float = 0.9
@@ -35,8 +37,8 @@ class Settings(BaseSettings):
 	# Unset means the provider default, which matches the baseline (thinking_level is not sent).
 	# Keep the baseline and the agent on the same value.
 	gemini_thinking_level: str | None = Field(default=None, alias='GEMINI_THINKING_LEVEL')
-	# MCP tool server (streamable HTTP). When unset, the agent uses the dev tools in
-	# app/services/agent_tools.py.
+	# By default the agent starts the MCP server (app/mcp/server.py) as a stdio subprocess.
+	# Set MCP_URL to use an already running streamable HTTP server instead.
 	mcp_url: str | None = Field(default=None, alias='MCP_URL')
 	# LangGraph recursion limit. Each tool round trip uses about 2 steps, so 20 allows roughly
 	# 9 tool calls before the run stops and the book is labeled unknown.
