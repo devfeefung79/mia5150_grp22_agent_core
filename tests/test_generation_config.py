@@ -1,5 +1,8 @@
 """The Gemini baseline and the agent use the same generation settings (no network)."""
 
+import re
+from pathlib import Path
+
 import pytest
 
 from app.core.config import Settings
@@ -56,3 +59,9 @@ def test_blank_optional_settings_keep_their_defaults() -> None:
 	assert blank.mcp_url is None
 	assert blank.max_tokens == defaults.max_tokens
 	assert blank.agent_max_steps == defaults.agent_max_steps
+
+
+def test_default_model_matches_env_example() -> None:
+	env_example = (Path(__file__).resolve().parent.parent / '.env.example').read_text()
+	expected = re.search(r'^GEMINI_MODEL=(\S+)', env_example, re.MULTILINE).group(1)
+	assert Settings.model_fields['gemini_model'].default == expected

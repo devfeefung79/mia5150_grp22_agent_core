@@ -32,7 +32,9 @@ class Settings(BaseSettings):
 	openai_api_key: SecretStr = Field(alias='OPENAI_API_KEY')
 	openai_model: str = Field(default='gpt-4o-mini', alias='OPENAI_MODEL')
 	gemini_api_key: SecretStr = Field(alias='GEMINI_API_KEY')
-	gemini_model: str = Field(default='gemini-2.5-flash-lite', alias='GEMINI_MODEL')
+	# Same default as .env.example. Gemini 3 models combine tools with native structured output,
+	# which is how the baseline gets its answer too.
+	gemini_model: str = Field(default='gemini-3.5-flash-lite', alias='GEMINI_MODEL')
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
 	claude_model: str = Field(default='claude-haiku-4-5-20251001', alias='CLAUDE_API_MODEL')
 
