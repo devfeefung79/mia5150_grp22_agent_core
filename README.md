@@ -10,17 +10,21 @@ Make sure you have uv installed in your environment.
 
 ```bash
 pip install uv
+# curl -LsSf https://astral.sh/uv/install.sh | sh    # Linux and macOS (pip install uv fails on recent Ubuntu)
 ```
 
-### Python Virtual Environement
+### Python Virtual Environment
 
 It is always a best practice to create a virtual environment for running a Python project instead of the global python environment.
 
-Make sure you create and activate the project virtual environment.
+Python 3.11 or newer is required (LangChain, google-genai and FastAPI need it). uv downloads
+it if your system Python is older. Create and activate the project virtual environment:
 
 ```bash
-uv venv ./venv
-source venv/Scripts/activate
+uv venv ./venv --python 3.12
+source venv/Scripts/activate      # Windows (Git Bash)
+# venv\Scripts\activate           # Windows (PowerShell or cmd)
+# source venv/bin/activate        # Linux and macOS
 ```
 
 ### Project Dependency
