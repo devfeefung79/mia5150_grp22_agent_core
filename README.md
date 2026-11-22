@@ -73,9 +73,21 @@ model response bodies.
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
 (`provider` must be `google`). The agent uses the same Gemini model and input as the
-baseline, gathers evidence with tools, and returns one flag (red, green or neutral) with
-evidence for each of the six codebook criteria. The label is computed from the flags in
-`app/schemas/audit.py`; a run that exhausts its step budget is labeled unknown (2).
+baseline and gathers extra evidence with tools.
+
+Both systems return the same structured output (`BookClassifierResult` in
+`app/schemas/book.py`): a red, green or neutral flag with evidence for each of the six
+codebook criteria, then a rationale, then the label (0 likely legitimate, 1 likely
+illegitimate, 2 unknown) and a confidence score. The model chooses the label itself; no code
+maps flags to labels. Both prompts are built from the shared sections in
+`app/prompts/codebook.py` and differ only in the paragraph about tools.
+
+Two outcomes are not genuine answers and should be counted separately when evaluating:
+
+- A run that exhausts its step budget returns a placeholder (label 2, all flags neutral,
+  confidence 0) with `metrics.budget_exhausted` set to `true`. Count it as an invalid
+  completion, not as an "unknown" prediction.
+- A response that does not match the schema fails with HTTP 502, in both systems.
 
 Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
 subprocess for each book (no separate process to run). It exposes `validate_isbn`,
@@ -92,8 +104,9 @@ Optional `.env` settings (see `.env.example`):
 - `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
   starting it over stdio.
 
-The response includes the label, the six flags, metrics (LLM calls, tool calls, tokens,
-time, whether the budget ran out) and the list of tool calls.
+The agent response also includes metrics (LLM calls, tool calls, tokens, time, MCP server
+startup time, whether the budget ran out) and the list of tool calls, each marked `ok: false`
+if the tool returned an error.
 
 ### Tests
 
