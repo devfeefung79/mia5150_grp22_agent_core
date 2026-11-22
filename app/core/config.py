@@ -1,6 +1,7 @@
 from functools import lru_cache
 
-from pydantic import Field, SecretStr
+from pydantic import Field, SecretStr, field_validator
+from pydantic_core import PydanticUseDefault
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from app.prompts.book import SYSTEM_PROMPT
@@ -50,6 +51,21 @@ class Settings(BaseSettings):
 
 	# Tavily web search
 	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
+
+	@field_validator(
+		'max_tokens',
+		'gemini_thinking_level',
+		'gemini_temperature',
+		'mcp_url',
+		'agent_max_steps',
+		mode='before',
+	)
+	@classmethod
+	def _blank_means_default(cls, value: object) -> object:
+		# A line such as GEMINI_THINKING_LEVEL= in .env means "use the default", not "".
+		if isinstance(value, str) and not value.strip():
+			raise PydanticUseDefault
+		return value
 
 
 @lru_cache

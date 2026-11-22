@@ -39,3 +39,20 @@ def test_both_systems_send_the_configured_values(level: str, temperature: float)
 
 	assert baseline['thinking_level'] == agent_model.reasoning_effort == level
 	assert baseline['temperature'] == agent_model.temperature == temperature
+
+
+def test_blank_optional_settings_keep_their_defaults() -> None:
+	blank = make_settings(
+		GEMINI_THINKING_LEVEL='',
+		GEMINI_TEMPERATURE=' ',
+		MCP_URL='',
+		MAX_TOKENS='',
+		AGENT_MAX_STEPS='',
+	)
+	defaults = make_settings()
+
+	assert blank.gemini_thinking_level is None
+	assert blank.gemini_temperature is None
+	assert blank.mcp_url is None
+	assert blank.max_tokens == defaults.max_tokens
+	assert blank.agent_max_steps == defaults.agent_max_steps
