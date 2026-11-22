@@ -1,51 +1,14 @@
-from enum import Enum
 from typing import Any
 
 from pydantic import BaseModel, Field
 
-from app.schemas.book import BookClassifierResultEnum
-
-
-class Flag(str, Enum):
-	RED = 'red'
-	GREEN = 'green'
-	NEUTRAL = 'neutral'
-
-
-class CriterionAssessment(BaseModel):
-	flag: Flag
-	evidence: str = Field(
-		description='Short justification citing the metadata field, tool result or URL used.'
-	)
-
-
-class BookAudit(BaseModel):
-	"""Flags for the six codebook criteria. The final label is derived from them in code."""
-
-	publication_volume: CriterionAssessment
-	publishing_history: CriterionAssessment
-	subject_diversity: CriterionAssessment
-	publisher_credibility: CriterionAssessment
-	author_credibility: CriterionAssessment
-	independent_recognition: CriterionAssessment
-
-
-def label_from_audit(audit: BookAudit) -> BookClassifierResultEnum:
-	"""Apply the codebook decision rule to the six flags.
-
-	Only criteria 4-6 (publisher, author, independent recognition) decide the label. Volume,
-	publishing history and subject diversity are context and never decide it on their own.
-	Change the rule here if the team amends the codebook.
-	"""
-	publisher = audit.publisher_credibility.flag
-	author = audit.author_credibility.flag
-	recognition = audit.independent_recognition.flag
-
-	if publisher == author == recognition == Flag.RED:
-		return BookClassifierResultEnum.ILLEGITIMATE
-	if publisher == author == Flag.GREEN and recognition != Flag.RED:
-		return BookClassifierResultEnum.LEGITIMATE
-	return BookClassifierResultEnum.UNKNOWN
+from app.schemas.book import (
+	CODEBOOK_CRITERIA,
+	BookClassifierResult,
+	BookClassifierResultEnum,
+	CriterionAssessment,
+	Flag,
+)
 
 
 class ToolCallRecord(BaseModel):
@@ -60,16 +23,27 @@ class AgentMetrics(BaseModel):
 	output_tokens: int | None = None
 	total_tokens: int | None = None
 	time_to_completion_ms: float = Field(ge=0)
+	# True when the agent hit its step budget before producing an assessment. The result is
+	# then a placeholder (label 2, all flags neutral), so evaluation can count these cases as
+	# invalid completions instead of genuine "unknown" answers.
 	budget_exhausted: bool = False
-
-
-class AgentResult(BaseModel):
-	label: BookClassifierResultEnum
-	audit: BookAudit | None = None
 
 
 class AgentBookVerifyResponse(BaseModel):
 	book: dict[str, object]
-	result: AgentResult
+	result: BookClassifierResult
 	metrics: AgentMetrics
 	tool_trace: list[ToolCallRecord] = Field(default_factory=list)
+
+
+def budget_exhausted_result() -> BookClassifierResult:
+	"""Placeholder result for a run that hit its step budget before the model answered."""
+	not_assessed = CriterionAssessment(
+		flag=Flag.NEUTRAL, evidence='Not assessed: the agent ran out of steps.'
+	)
+	return BookClassifierResult(
+		**{criterion: not_assessed for criterion in CODEBOOK_CRITERIA},
+		rationale='The agent reached its step budget before producing an assessment.',
+		label=BookClassifierResultEnum.UNKNOWN,
+		confidence_score=0.0,
+	)

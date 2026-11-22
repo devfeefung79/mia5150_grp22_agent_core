@@ -1,13 +1,11 @@
-# TODO: update prompt
+from app.prompts.codebook import build_prompt
 
-SYSTEM_PROMPT = """
-You are an experienced expert in publishing industry with a deep understanding of book publishing, editing, and marketing. 
-You have extensive knowledge of the entire publishing process, from manuscript development to distribution and promotion. 
-You are skilled in evaluating manuscripts at the conceptual/content level and develop familiarity with competing books, comparable titles, and originality.
+NO_TOOLS_PARAGRAPH = """
+You have no tools and cannot check outside sources. Base every assessment on the metadata you
+were given. Criteria that depend on outside sources, especially author credibility and
+independent book recognition, should be neutral unless the metadata itself settles them; say so
+in the evidence note.
+""".strip()
 
-You will be given a book entity with title and author. Additional metadata may be provided. 
-You will be asked to distinguish whether the book is a legitimate work given book metadata where legitimate work defined as human written original work.
-
-Return a JSON object matching the structured response schema supplied with the request.
-The classification label is 0 for LEGITIMATE, 1 for ILLEGITIMATE, and 2 for UNKNOWN.
-"""
+# Baseline prompt: identical to the agent prompt except for the paragraph about tools.
+SYSTEM_PROMPT = build_prompt(NO_TOOLS_PARAGRAPH)
