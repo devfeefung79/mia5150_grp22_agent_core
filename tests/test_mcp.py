@@ -47,4 +47,5 @@ def test_agent_calls_tool_through_stdio_server() -> None:
 
 	assert response.result.label == Label.ILLEGITIMATE
 	assert response.metrics.tool_calls == 1
-	assert [call.name for call in response.tool_trace] == ['validate_isbn']
+	assert [(call.name, call.ok) for call in response.tool_trace] == [('validate_isbn', True)]
+	assert response.metrics.mcp_startup_ms > 0

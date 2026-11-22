@@ -5,7 +5,7 @@ from itertools import count
 
 import pytest
 from langchain_core.messages import AIMessage
-from langchain_core.tools import tool
+from langchain_core.tools import ToolException, tool
 
 from app.schemas.book import CODEBOOK_CRITERIA, Flag
 from app.schemas.book import BookClassifierResultEnum as Label
@@ -39,7 +39,31 @@ def test_label_comes_directly_from_the_model() -> None:
 	assert response.metrics.llm_calls == 2
 	assert response.metrics.tool_calls == 1
 	assert response.metrics.budget_exhausted is False
-	assert [call.name for call in response.tool_trace] == ['lookup_author']
+	assert [(call.name, call.ok) for call in response.tool_trace] == [('lookup_author', True)]
+	assert response.metrics.mcp_startup_ms is None  # tools were passed in, no MCP server
+
+
+def test_tool_errors_are_recorded_in_the_trace() -> None:
+	@tool
+	def broken_lookup(name: str) -> dict:
+		"""Look up an author (this one always fails)."""
+		raise ToolException('service unavailable')
+
+	broken_lookup.handle_tool_error = True
+	model = ScriptedToolModel(
+		messages=iter(
+			[
+				tool_call('broken_lookup', {'name': 'Ravi Vale'}, 'call_1'),
+				final_answer('call_2', flag='neutral', label=2),
+			]
+		)
+	)
+	service = AgentService(make_settings(), model=model, tools=[broken_lookup])
+
+	response = asyncio.run(service.verify_book(make_request()))
+
+	assert [(call.name, call.ok) for call in response.tool_trace] == [('broken_lookup', False)]
+	assert response.metrics.tool_calls == 1
 
 
 def test_budget_exhaustion_returns_unknown_placeholder() -> None:

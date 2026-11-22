@@ -38,7 +38,8 @@ async def verify_book(
 		):
 			return await service.verify_book(request)
 	except Exception as exc:
-		logger.error(
+		# exception() keeps the traceback, e.g. a missing package in the MCP server subprocess.
+		logger.exception(
 			'agent_verification_failed',
 			extra={'provider': request.provider.value, 'error_type': type(exc).__name__},
 		)

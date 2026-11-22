@@ -55,8 +55,12 @@ class AgentService:
 			return await self._run(request, self._tools)
 		# One MCP session per book, so a stdio server starts once rather than once per tool call.
 		# MCP_URL, if set, points at an already running HTTP server instead.
+		started_at = perf_counter()
 		async with MCPClient(self.settings.mcp_url).session_tools() as tools:
-			return await self._run(request, tools)
+			startup_ms = round((perf_counter() - started_at) * 1000, 2)
+			response = await self._run(request, tools)
+		response.metrics.mcp_startup_ms = startup_ms
+		return response
 
 	async def _run(
 		self, request: BookClassifierRequest, tools: list[BaseTool]
@@ -108,8 +112,13 @@ def _summarize(
 	messages: list[Any], elapsed_ms: float, budget_exhausted: bool
 ) -> tuple[list[ToolCallRecord], AgentMetrics]:
 	ai_messages = [m for m in messages if isinstance(m, AIMessage)]
+	results = {m.tool_call_id: m for m in messages if isinstance(m, ToolMessage)}
 	trace = [
-		ToolCallRecord(name=call['name'], args=call.get('args') or {})
+		ToolCallRecord(
+			name=call['name'],
+			args=call.get('args') or {},
+			ok=results[call['id']].status != 'error' if call.get('id') in results else None,
+		)
 		for message in ai_messages
 		for call in message.tool_calls
 		if call['name'] != STRUCTURED_OUTPUT_TOOL
