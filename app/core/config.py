@@ -21,6 +21,8 @@ class Settings(BaseSettings):
 	# with MAX_TOKENS only if the team changes it for both systems.
 	max_tokens: int = 2000
 	system_prompt: str = SYSTEM_PROMPT
+	# Sampling settings for the OpenAI service only. The Gemini baseline and agent use
+	# GEMINI_TEMPERATURE below.
 	top_k: int = 10
 	top_p: float = 0.9
 	temperature: float = 0.2
@@ -33,10 +35,12 @@ class Settings(BaseSettings):
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
 	claude_model: str = Field(default='claude-haiku-4-5-20251001', alias='CLAUDE_API_MODEL')
 
-	# agent settings
-	# Unset means the provider default, which matches the baseline (thinking_level is not sent).
-	# Keep the baseline and the agent on the same value.
+	# Gemini generation settings, applied identically to the baseline and the agent. Unset means
+	# the provider default for both.
 	gemini_thinking_level: str | None = Field(default=None, alias='GEMINI_THINKING_LEVEL')
+	gemini_temperature: float | None = Field(default=None, ge=0, le=2, alias='GEMINI_TEMPERATURE')
+
+	# agent settings
 	# By default the agent starts the MCP server (app/mcp/server.py) as a stdio subprocess.
 	# Set MCP_URL to use an already running streamable HTTP server instead.
 	mcp_url: str | None = Field(default=None, alias='MCP_URL')

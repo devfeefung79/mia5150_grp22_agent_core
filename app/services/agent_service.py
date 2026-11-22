@@ -46,8 +46,10 @@ class AgentService:
 			model=settings.gemini_model,
 			google_api_key=settings.gemini_api_key.get_secret_value(),
 			max_output_tokens=settings.max_tokens,
-			# An empty GEMINI_THINKING_LEVEL in .env means the provider default.
+			# Same generation settings as the baseline. Passing temperature explicitly (even None)
+			# stops LangChain from applying its own 0.7 default on older Gemini models.
 			thinking_level=settings.gemini_thinking_level or None,
+			temperature=settings.gemini_temperature,
 		)
 		self._tools = list(tools) if tools is not None else None
 

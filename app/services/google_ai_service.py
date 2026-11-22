@@ -23,6 +23,19 @@ class GoogleAIService:
 		self.client = genai.Client(api_key=settings.gemini_api_key.get_secret_value())
 		self.settings = settings
 
+	def _generation_config(self) -> dict[str, object]:
+		config: dict[str, object] = {
+			'max_output_tokens': self.settings.max_tokens,
+			'thinking_summaries': 'none',
+			'tool_choice': 'none',
+		}
+		# The agent reads the same two settings, so both systems generate the same way.
+		if self.settings.gemini_thinking_level:
+			config['thinking_level'] = self.settings.gemini_thinking_level
+		if self.settings.gemini_temperature is not None:
+			config['temperature'] = self.settings.gemini_temperature
+		return config
+
 	def classify_book(self, request: BookClassifierRequest) -> BookClassifierResponse:
 		try:
 			book = request.model_dump(exclude={'provider'})
@@ -41,12 +54,7 @@ class GoogleAIService:
 				stream = self.client.interactions.create(
 					model=f'models/{self.settings.gemini_model}',
 					input=prompt,
-					generation_config={
-						'max_output_tokens': self.settings.max_tokens,
-						# 'thinking_level': 'low',
-						'thinking_summaries': 'none',
-						'tool_choice': 'none',
-					},
+					generation_config=self._generation_config(),
 					response_format=BookClassifierResult.model_json_schema(),
 					response_mime_type='application/json',
 					stream=True,

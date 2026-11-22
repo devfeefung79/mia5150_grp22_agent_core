@@ -84,8 +84,8 @@ need `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
-- `GEMINI_THINKING_LEVEL`: for example `low`. Unset uses the provider default; it applies to
-  the agent, so keep the baseline on the same value.
+- `GEMINI_THINKING_LEVEL` and `GEMINI_TEMPERATURE`: applied identically to the baseline and
+  the agent. Unset uses the provider default for both.
 - `MAX_TOKENS`: output token cap shared by the baseline and the agent (default 2000, as in
   the proposal).
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
