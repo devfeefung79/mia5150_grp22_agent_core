@@ -9,11 +9,11 @@ from langchain_core.language_models import BaseChatModel
 from langchain_core.messages import AIMessage, ToolMessage
 from langchain_core.tools import BaseTool
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_mcp_adapters.client import MultiServerMCPClient
 from langgraph.errors import GraphRecursionError
 
 from app.core.config import Settings
 from app.core.observability import log_duration
+from app.mcp.client import MCPClient
 from app.prompts.agent import AGENT_SYSTEM_PROMPT
 from app.schemas.audit import (
 	AgentBookVerifyResponse,
@@ -24,7 +24,6 @@ from app.schemas.audit import (
 	label_from_audit,
 )
 from app.schemas.book import BookClassifierRequest, BookClassifierResultEnum
-from app.services.agent_tools import DEV_TOOLS
 
 logger = logging.getLogger(__name__)
 
@@ -47,22 +46,22 @@ class AgentService:
 			model=settings.gemini_model,
 			google_api_key=settings.gemini_api_key.get_secret_value(),
 			max_output_tokens=settings.max_tokens,
-			thinking_level=settings.gemini_thinking_level,
+			# An empty GEMINI_THINKING_LEVEL in .env means the provider default.
+			thinking_level=settings.gemini_thinking_level or None,
 		)
 		self._tools = list(tools) if tools is not None else None
 
-	async def _load_tools(self) -> list[BaseTool]:
-		if self._tools is not None:
-			return self._tools
-		if self.settings.mcp_url:
-			client = MultiServerMCPClient(
-				{'book_tools': {'transport': 'streamable_http', 'url': self.settings.mcp_url}}
-			)
-			return await client.get_tools()
-		return list(DEV_TOOLS)
-
 	async def verify_book(self, request: BookClassifierRequest) -> AgentBookVerifyResponse:
-		tools = await self._load_tools()
+		if self._tools is not None:
+			return await self._run(request, self._tools)
+		# One MCP session per book, so a stdio server starts once rather than once per tool call.
+		# MCP_URL, if set, points at an already running HTTP server instead.
+		async with MCPClient(self.settings.mcp_url).session_tools() as tools:
+			return await self._run(request, tools)
+
+	async def _run(
+		self, request: BookClassifierRequest, tools: list[BaseTool]
+	) -> AgentBookVerifyResponse:
 		agent = create_agent(
 			self.model,
 			tools=tools,

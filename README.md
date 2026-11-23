@@ -81,13 +81,20 @@ baseline, gathers evidence with tools, and returns one flag (red, green or neutr
 evidence for each of the six codebook criteria. The label is computed from the flags in
 `app/schemas/audit.py`; a run that exhausts its step budget is labeled unknown (2).
 
-Optional `.env` settings:
+Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
+subprocess for each book (no separate process to run). It exposes `validate_isbn`,
+`search_book_by_isbn`, `search_open_library`, `search_web` and `read_webpage`. The web tools
+need `TAVILY_API_KEY` in `.env`.
 
-- `MCP_URL`: URL of the MCP tool server (streamable HTTP). When unset, the agent uses the
-  development Open Library search tool in `app/services/agent_tools.py`.
+Optional `.env` settings (see `.env.example`):
+
+- `GEMINI_THINKING_LEVEL`: for example `low`. Unset uses the provider default; it applies to
+  the agent, so keep the baseline on the same value.
+- `MAX_TOKENS`: output token cap shared by the baseline and the agent (default 2000, as in
+  the proposal).
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
-- `GEMINI_THINKING_LEVEL`: for example `low`. Unset uses the provider default; keep it the
-  same for the baseline and the agent.
+- `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
+  starting it over stdio.
 
 The response includes the label, the six flags, metrics (LLM calls, tool calls, tokens,
 time, whether the budget ran out) and the list of tool calls.
