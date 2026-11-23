@@ -17,9 +17,8 @@ class Settings(BaseSettings):
 	app_name: str = 'Agent Core'
 
 	# common settings
-	# Shared by the baseline and the agent. The proposal fixes the cap at 2,000 tokens; override
-	# with MAX_TOKENS only if the team changes it for both systems.
-	max_tokens: int = 2000
+	# Output token cap shared by the baseline and the agent (env: MAX_TOKENS). The proposal's trial used 2,000; the structured output now holds six evidence notes plus a rationale, so the cap leaves room for it. Report the value used. 
+	max_tokens: int = 24000
 	system_prompt: str = SYSTEM_PROMPT
 	top_k: int = 10
 	top_p: float = 0.9

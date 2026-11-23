@@ -90,8 +90,7 @@ Optional `.env` settings (see `.env.example`):
 
 - `GEMINI_THINKING_LEVEL`: for example `low`. Unset uses the provider default; it applies to
   the agent, so keep the baseline on the same value.
-- `MAX_TOKENS`: output token cap shared by the baseline and the agent (default 2000, as in
-  the proposal).
+- `MAX_TOKENS`: output token cap shared by the baseline and the agent (default 24000, THE PROPOSAL'S TRIAL USED 2000).
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
 - `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
   starting it over stdio.
