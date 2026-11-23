@@ -73,10 +73,53 @@ class BookClassifierRequest(BaseModel):
 	book_metadata: dict[str, object]
 
 
+class Flag(str, Enum):
+	RED = 'red'
+	GREEN = 'green'
+	NEUTRAL = 'neutral'
+
+
+class CriterionAssessment(BaseModel):
+	flag: Flag
+	evidence: str = Field(
+		description='Short justification naming the metadata field or outside source used, or '
+		'saying that none was available.'
+	)
+
+
+# The six codebook criteria, in codebook order.
+CODEBOOK_CRITERIA = (
+	'publication_volume',
+	'publishing_history',
+	'subject_diversity',
+	'publisher_credibility',
+	'author_credibility',
+	'independent_recognition',
+)
+
+
 class BookClassifierResult(BaseModel):
-	label: BookClassifierResultEnum
-	confidence_score: float = Field(ge=0, le=1)
-	evidence: str | None = Field(default=None, max_length=12000)
+	"""Structured output shared by the baseline and the agent.
+
+	Field order matters: the model assesses the six codebook criteria first, then explains its
+	overall judgment, and only then commits to a label. The label comes directly from the model.
+	"""
+
+	publication_volume: CriterionAssessment
+	publishing_history: CriterionAssessment
+	subject_diversity: CriterionAssessment
+	publisher_credibility: CriterionAssessment
+	author_credibility: CriterionAssessment
+	independent_recognition: CriterionAssessment
+	rationale: str = Field(description='Overall judgment that weighs the six criteria together.')
+	# A plain integer, not BookClassifierResultEnum: Gemini rejects integer enums in tool
+	# schemas, which LangChain uses for structured output on older Gemini models.
+	label: int = Field(
+		ge=0, le=2, description='0 = likely legitimate, 1 = likely illegitimate, 2 = unknown.'
+	)
+	confidence_score: float = Field(
+		ge=0, le=1, description='Confidence in the label, from 0 (none) to 1 (certain).'
+	)
 
 
 class BookClassifierMetrics(BaseModel):

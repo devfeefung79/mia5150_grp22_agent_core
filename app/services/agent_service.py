@@ -18,22 +18,21 @@ from app.prompts.agent import AGENT_SYSTEM_PROMPT
 from app.schemas.audit import (
 	AgentBookVerifyResponse,
 	AgentMetrics,
-	AgentResult,
-	BookAudit,
 	ToolCallRecord,
-	label_from_audit,
+	budget_exhausted_result,
 )
-from app.schemas.book import BookClassifierRequest, BookClassifierResultEnum
+from app.schemas.book import BookClassifierRequest, BookClassifierResult
 
 logger = logging.getLogger(__name__)
 
 # When structured output falls back to tool calling, LangChain adds a tool named after the
 # response schema. It is not a real tool, so it is left out of the tool metrics and trace.
-STRUCTURED_OUTPUT_TOOL = BookAudit.__name__
+STRUCTURED_OUTPUT_TOOL = BookClassifierResult.__name__
 
 
 class AgentService:
-	"""ReAct-style agent: Gemini plus tools, returning the six codebook flags."""
+	"""ReAct-style agent: Gemini plus MCP tools, returning the same structured output as the
+	baseline (six codebook flags, a rationale and a label chosen by the model)."""
 
 	def __init__(
 		self,
@@ -56,21 +55,21 @@ class AgentService:
 			return await self._run(request, self._tools)
 		# One MCP session per book, so a stdio server starts once rather than once per tool call.
 		# MCP_URL, if set, points at an already running HTTP server instead.
+		started_at = perf_counter()
 		async with MCPClient(self.settings.mcp_url).session_tools() as tools:
-			return await self._run(request, tools)
+			startup_ms = round((perf_counter() - started_at) * 1000, 2)
+			response = await self._run(request, tools)
+		response.metrics.mcp_startup_ms = startup_ms
+		return response
 
 	async def _run(
 		self, request: BookClassifierRequest, tools: list[BaseTool]
 	) -> AgentBookVerifyResponse:
-		agent = create_agent(
-			self.model,
-			tools=tools,
-			system_prompt=AGENT_SYSTEM_PROMPT,
-			response_format=BookAudit,
-		)
-		# Same input as the baseline (GoogleAIService), so tool access is the only difference.
+		agent = create_agent(self.model, tools=tools, response_format=BookClassifierResult)
+		# Same prompt layout as the baseline (GoogleAIService): instructions and metadata in one
+		# message, so tool access is the only difference between the two systems.
 		book = request.model_dump(exclude={'provider'})
-		prompt = f'Book metadata: {json.dumps(book, ensure_ascii=True)}'
+		prompt = f'{AGENT_SYSTEM_PROMPT}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
 
 		state: dict[str, Any] = {}
 		budget_exhausted = False
@@ -94,16 +93,16 @@ class AgentService:
 				budget_exhausted = True
 		elapsed_ms = round((perf_counter() - started_at) * 1000, 2)
 
-		audit = state.get('structured_response')
-		if not isinstance(audit, BookAudit):
-			audit = None
-		# No audit (for example, the step budget ran out) means the evidence was insufficient.
-		label = label_from_audit(audit) if audit else BookClassifierResultEnum.UNKNOWN
+		result = state.get('structured_response')
+		if not isinstance(result, BookClassifierResult):
+			if not budget_exhausted:
+				raise RuntimeError('The agent finished without a structured assessment.')
+			result = budget_exhausted_result()
 		trace, metrics = _summarize(state.get('messages', []), elapsed_ms, budget_exhausted)
 
 		return AgentBookVerifyResponse(
 			book=request.book_metadata,
-			result=AgentResult(label=label, audit=audit),
+			result=result,
 			metrics=metrics,
 			tool_trace=trace,
 		)
@@ -113,8 +112,13 @@ def _summarize(
 	messages: list[Any], elapsed_ms: float, budget_exhausted: bool
 ) -> tuple[list[ToolCallRecord], AgentMetrics]:
 	ai_messages = [m for m in messages if isinstance(m, AIMessage)]
+	results = {m.tool_call_id: m for m in messages if isinstance(m, ToolMessage)}
 	trace = [
-		ToolCallRecord(name=call['name'], args=call.get('args') or {})
+		ToolCallRecord(
+			name=call['name'],
+			args=call.get('args') or {},
+			ok=results[call['id']].status != 'error' if call.get('id') in results else None,
+		)
 		for message in ai_messages
 		for call in message.tool_calls
 		if call['name'] != STRUCTURED_OUTPUT_TOOL
