@@ -43,4 +43,5 @@ def test_baseline_returns_the_shared_structured_output(monkeypatch) -> None:
 	assert isinstance(response.result, BookClassifierResult)
 	assert response.result.label == Label.LEGITIMATE
 	assert interactions.kwargs['response_format'] == BookClassifierResult.model_json_schema()
+	assert interactions.kwargs['api_version'] == 'v1beta'
 	assert 'Codebook' in interactions.kwargs['input']

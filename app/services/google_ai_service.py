@@ -39,6 +39,9 @@ class GoogleAIService:
 				model=self.settings.gemini_model,
 			):
 				stream = self.client.interactions.create(
+					# response_mime_type (needed with response_format) is only accepted on v1beta,
+					# and newer google-genai releases default to v1.
+					api_version='v1beta',
 					model=f'models/{self.settings.gemini_model}',
 					input=prompt,
 					generation_config={
