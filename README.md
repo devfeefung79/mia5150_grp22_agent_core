@@ -73,6 +73,18 @@ to correlate the `http_request_completed`, `service_call_completed`, and
 record route, provider, model, outcome, and error type without recording request or
 model response bodies.
 
+### Langfuse tracing
+
+Set `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, and `LANGFUSE_BASE_URL` in `.env` to
+enable traces. Tracing stays off when either key is missing, so the app can run locally
+without Langfuse credentials. One trace is created per classification request; provider
+generations include model, request context, structured output, and token usage. Agent
+requests use Langfuse's LangChain callback integration to record model and tool steps.
+
+Traces include the book metadata sent to the model and the resulting classification. Do
+not include personal or confidential information in book metadata unless it is approved
+for transmission to your model provider and Langfuse project.
+
 ### Agent (LangChain)
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
