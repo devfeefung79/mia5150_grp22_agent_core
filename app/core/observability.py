@@ -2,12 +2,78 @@ import logging
 import time
 from contextlib import contextmanager
 from contextvars import ContextVar
+from functools import lru_cache
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from typing import Iterator
 
+from langfuse import Langfuse
+
 request_id_context: ContextVar[str | None] = ContextVar('request_id', default=None)
 _logging_configured = False
+
+
+@lru_cache(maxsize=1)
+def _langfuse_client(public_key: str, secret_key: str, base_url: str) -> Langfuse:
+	return Langfuse(public_key=public_key, secret_key=secret_key, base_url=base_url)
+
+
+def langfuse_enabled(settings: object) -> bool:
+	def configured(value: object) -> bool:
+		if value is None:
+			return False
+		if hasattr(value, 'get_secret_value'):
+			value = value.get_secret_value()
+		return bool(str(value).strip())
+
+	return configured(getattr(settings, 'langfuse_public_key', None)) and configured(
+		getattr(settings, 'langfuse_secret_key', None)
+	)
+
+
+def _get_langfuse(settings: object) -> Langfuse:
+	public_key = settings.langfuse_public_key.get_secret_value()
+	secret_key = settings.langfuse_secret_key.get_secret_value()
+	return _langfuse_client(public_key, secret_key, settings.langfuse_base_url)
+
+
+@contextmanager
+def trace_operation(settings: object, name: str, input: object, **metadata: object):
+	"""Create a request trace when configured; keep tracing optional for local use."""
+	if not langfuse_enabled(settings):
+		yield None
+		return
+	client = _get_langfuse(settings)
+	with client.start_as_current_observation(
+		as_type='span',
+		name=name,
+		input=input,
+		metadata=metadata,
+		tags=['book-classification'],
+	) as span:
+		yield span
+
+
+@contextmanager
+def trace_generation(settings: object, name: str, model: str, input: object):
+	"""Record a provider call as a generation nested under its request trace."""
+	if not langfuse_enabled(settings):
+		yield None
+		return
+	client = _get_langfuse(settings)
+	with client.start_as_current_observation(
+		as_type='generation', name=name, model=model, input=input
+	) as generation:
+		yield generation
+
+
+def langfuse_callback(settings: object):
+	"""Create LangChain's native callback handler only when tracing is configured."""
+	if not langfuse_enabled(settings):
+		return None
+	from langfuse.langchain import CallbackHandler
+
+	return CallbackHandler()
 
 
 class ApplicationFormatter(logging.Formatter):

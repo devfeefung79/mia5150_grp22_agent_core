@@ -12,7 +12,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langgraph.errors import GraphRecursionError
 
 from app.core.config import Settings
-from app.core.observability import log_duration
+from app.core.observability import langfuse_callback, log_duration
 from app.mcp.client import MCPClient
 from app.prompts.agent import AGENT_SYSTEM_PROMPT
 from app.schemas.audit import (
@@ -74,6 +74,8 @@ class AgentService:
 		state: dict[str, Any] = {}
 		budget_exhausted = False
 		started_at = perf_counter()
+		callback = langfuse_callback(self.settings)
+		callbacks = [callback] if callback is not None else []
 		with log_duration(
 			logger,
 			'agent_run_completed',
@@ -85,7 +87,10 @@ class AgentService:
 				# metrics survive even when the step budget runs out.
 				async for state in agent.astream(
 					{'messages': [{'role': 'user', 'content': prompt}]},
-					config={'recursion_limit': self.settings.agent_max_steps},
+					config={
+						'recursion_limit': self.settings.agent_max_steps,
+						'callbacks': callbacks,
+					},
 					stream_mode='values',
 				):
 					pass

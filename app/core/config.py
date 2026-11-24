@@ -46,6 +46,11 @@ class Settings(BaseSettings):
 	# Tavily web search
 	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
 
+	# Langfuse tracing (disabled when either key is unset)
+	langfuse_public_key: SecretStr | None = Field(default=None, alias='LANGFUSE_PUBLIC_KEY')
+	langfuse_secret_key: SecretStr | None = Field(default=None, alias='LANGFUSE_SECRET_KEY')
+	langfuse_base_url: str = Field(default='https://cloud.langfuse.com', alias='LANGFUSE_BASE_URL')
+
 
 @lru_cache
 def get_settings() -> Settings:

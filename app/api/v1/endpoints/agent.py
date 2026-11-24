@@ -4,7 +4,7 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException, status
 
 from app.core.config import Settings, get_settings
-from app.core.observability import log_duration
+from app.core.observability import log_duration, trace_operation
 from app.schemas.audit import AgentBookVerifyResponse
 from app.schemas.book import BookClassifierRequest, LLMProviderEnum
 from app.services.agent_service import AgentService
@@ -30,13 +30,23 @@ async def verify_book(
 		)
 	try:
 		service = AgentService(settings)
-		with log_duration(
-			logger,
-			'service_call_completed',
-			operation='agent_verify_book',
+		with trace_operation(
+			settings,
+			'verify-book-agent',
+			{'book': request.book_metadata},
 			provider=request.provider.value,
-		):
-			return await service.verify_book(request)
+			feature='agent',
+		) as trace:
+			with log_duration(
+				logger,
+				'service_call_completed',
+				operation='agent_verify_book',
+				provider=request.provider.value,
+			):
+				response = await service.verify_book(request)
+			if trace is not None:
+				trace.update(output=response.result.model_dump(mode='json'))
+			return response
 	except Exception as exc:
 		# exception() keeps the traceback, e.g. a missing package in the MCP server subprocess.
 		logger.exception(
