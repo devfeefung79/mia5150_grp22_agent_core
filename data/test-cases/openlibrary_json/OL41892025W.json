@@ -1,0 +1,1306 @@
+{
+  "work_id": "OL41892025W",
+  "title": "Scottish History",
+  "authors": [
+    {
+      "author_id": "OL11357285A",
+      "name": "Billy Wellman"
+    }
+  ],
+  "genre_or_subjects": [
+    "World history"
+  ],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "EH Jolen"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL11357285A",
+      "name": "Billy Wellman",
+      "works": [
+        {
+          "work_id": "OL32502815W",
+          "title": "Antigua Persia",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34061092W",
+          "title": "Antiguas Civilizaciones de América Central y Del Sur",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31120654W",
+          "title": "Antike Rom",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31119022W",
+          "title": "Celtic Mythology",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL32546845W",
+          "title": "Cyrus the Great",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31092598W",
+          "title": "Das Antike Rom",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34060018W",
+          "title": "Egyptian History and Mythology",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34401200W",
+          "title": "History of Greece",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL31092607W",
+          "title": "History of Russia",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34051135W",
+          "title": "Indus Valley Civilization",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL32502823W",
+          "title": "La antigua Persia",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34110694W",
+          "title": "Ottoman Empire",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL32525196W",
+          "title": "Romanovs",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34113803W",
+          "title": "Russian History",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL32501368W",
+          "title": "Trail of Tears",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL37767915W",
+          "title": "African Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36103758W",
+          "title": "Ancient China",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36337679W",
+          "title": "Ancient History Vol. 2",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36497502W",
+          "title": "Ancient Israel",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36866229W",
+          "title": "Ancient Rome for Kids",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35954184W",
+          "title": "Celtic History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36288166W",
+          "title": "Celtic History and Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36866235W",
+          "title": "Ciro el Grande",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34386872W",
+          "title": "Crusades",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36480980W",
+          "title": "Die Geschichte Ägyptens",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34494833W",
+          "title": "Die Griechische Mythologie",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36488182W",
+          "title": "Enlightenment",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36735392W",
+          "title": "French History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36493255W",
+          "title": "French Revolution",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34436498W",
+          "title": "Greek History and Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36206989W",
+          "title": "Greek Mythology for Teens",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36495392W",
+          "title": "Guerra de Secesión Estadounidense",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36480978W",
+          "title": "Hellenistic World",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36722983W",
+          "title": "Hellenistic World and Alexander the Great",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34500186W",
+          "title": "Historia de Egipto",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37762826W",
+          "title": "Historia de Grecia",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37769748W",
+          "title": "Historia de Irán",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36721516W",
+          "title": "Historia de Rusia",
+          "publication_years": [
+            2023,
+            2024
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484549W",
+          "title": "History of Ancient Mexico",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36478115W",
+          "title": "History of France",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35876171W",
+          "title": "History of India",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34434898W",
+          "title": "History of Iran",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36163334W",
+          "title": "History of Persia",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36727260W",
+          "title": "History of the Jews",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35827260W",
+          "title": "History of the Vikings",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37683095W",
+          "title": "Imperio Incaico",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37638403W",
+          "title": "Imperio Otomano",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36384564W",
+          "title": "Imperio Romano",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36480706W",
+          "title": "Incas and Spanish Conquest",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36866244W",
+          "title": "Indian Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35763712W",
+          "title": "Inglaterra Moderna Temprana",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34502118W",
+          "title": "Iranian History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36849885W",
+          "title": "Jewish History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37771413W",
+          "title": "Las Cruzadas",
+          "publication_years": [
+            2023,
+            2024
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36849430W",
+          "title": "Las Guerras Mundiales",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36852709W",
+          "title": "Los Romanov",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36496097W",
+          "title": "Mitología Celta",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36337691W",
+          "title": "Mitología Egipcia",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35905942W",
+          "title": "Native American History",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35794526W",
+          "title": "Native American Tribes",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35938028W",
+          "title": "Persians",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36726311W",
+          "title": "Renaissance",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486869W",
+          "title": "República Romana",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35942585W",
+          "title": "Segunda Guerra Mundial",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36726307W",
+          "title": "Sendero de Lágrimas",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36224445W",
+          "title": "Spanish Conquest of the Americas",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34476380W",
+          "title": "Suleiman the Magnificent",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34489503W",
+          "title": "The Ottomans",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35876180W",
+          "title": "Trojanische Krieg",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35889051W",
+          "title": "Viking History and Norse Mythology",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36128396W",
+          "title": "Ägyptische Mythologie",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL42436542W",
+          "title": "Aboriginal Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37887586W",
+          "title": "Alejandro Magno",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38389327W",
+          "title": "American Revolution",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39181351W",
+          "title": "Ancient Africa and African Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38688678W",
+          "title": "Ancient African Empires",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39189180W",
+          "title": "Anglo-Saxons",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39190949W",
+          "title": "Anglo-Saxons and Medieval England",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37882649W",
+          "title": "Antigua Cartago",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42435635W",
+          "title": "Antigua Grecia para Adolescents",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41901853W",
+          "title": "Antigua Roma para Niños",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37878781W",
+          "title": "Antiguo Egipto",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42450262W",
+          "title": "Antiguos Imperios Africanus",
+          "publication_years": [
+            2024,
+            2025
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38397597W",
+          "title": "Atlantic Slave Trade",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37886386W",
+          "title": "British Empire",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37880747W",
+          "title": "Christian History",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38401650W",
+          "title": "Conquista Española de América",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38679518W",
+          "title": "Cristianismo Primitivo",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37940184W",
+          "title": "Die Romanows",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37868097W",
+          "title": "Early Christianity",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38377716W",
+          "title": "English History",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42450844W",
+          "title": "Ferrocarril Clandestine",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39193127W",
+          "title": "Great Depression",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42455714W",
+          "title": "Griechische Geschichte und Mythologie",
+          "publication_years": [
+            2024,
+            2025
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38378167W",
+          "title": "Habsburgs",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38384745W",
+          "title": "Haitian Revolution",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38381752W",
+          "title": "Historia Antigua Vol. 1",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38388440W",
+          "title": "Historia de Francia",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38047163W",
+          "title": "Historia de la India",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41884539W",
+          "title": "Historia de la India y Mitología India",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38674954W",
+          "title": "Historia de Los Judíos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39197103W",
+          "title": "Historia de Los Nativos Americanos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37980184W",
+          "title": "Historia de Los Vikingos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42454173W",
+          "title": "Historia de Los Vikingos y Mitología Nórdica",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38687947W",
+          "title": "Historia de Persia",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39190946W",
+          "title": "Historia Del México Antiguo",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL34653391W",
+          "title": "History of Europe",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42438642W",
+          "title": "History of Germany",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38664020W",
+          "title": "History of Scotland",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39211494W",
+          "title": "Holy Roman Empire",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38039821W",
+          "title": "Ilustración",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204735W",
+          "title": "Imperio Británico",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38397599W",
+          "title": "Irish History",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41890437W",
+          "title": "Japanese Folktales and Legends",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42450841W",
+          "title": "Keltische Geschichte",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37882002W",
+          "title": "Keltische Mythologie",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39192769W",
+          "title": "Los Celtas para Niños",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944192W",
+          "title": "Los Persas",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38048142W",
+          "title": "Mexican History",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39184863W",
+          "title": "Mitología Africana",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38041702W",
+          "title": "Mitología de la India",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42444558W",
+          "title": "Mitología Irlandesa",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41883277W",
+          "title": "Mitología Nórdica",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42442020W",
+          "title": "Mitos y Leyendas Vikingos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38661005W",
+          "title": "Mundo Helenístico",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37872998W",
+          "title": "Osmanische Reich",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213903W",
+          "title": "Pharaohs of Ancient Egypt",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42451976W",
+          "title": "Ptolemaic Kingdom",
+          "publication_years": [
+            2024,
+            2025
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38379293W",
+          "title": "Renacimiento",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42444144W",
+          "title": "Revolución Estadounidense",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38388142W",
+          "title": "Revolución Rusa",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39213308W",
+          "title": "Ruta de la Seda",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41899758W",
+          "title": "Scottish History and Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39208963W",
+          "title": "Scottish Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38039474W",
+          "title": "Silk Road and Black Death",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37964221W",
+          "title": "Tribus Nativas Americanas",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38661492W",
+          "title": "Viking Myths and Legends",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38685604W",
+          "title": "Viking Myths, Legends and History",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38041708W",
+          "title": "Vikings in England",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42559949W",
+          "title": "Faraones Del Antiguo Egipto",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44595272W",
+          "title": "Genghis Khan",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44592903W",
+          "title": "Historia y Mitología Brasileñas",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44603268W",
+          "title": "History of China",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44611039W",
+          "title": "History of Japan",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42561232W",
+          "title": "Inglaterra Medieval",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42569568W",
+          "title": "Ruta de la Seda y la Peste Negra",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL46000060W",
+          "title": "Chinese Mythology for Teens",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45155794W",
+          "title": "Julius Caesar",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45157908W",
+          "title": "Prussia and German History",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45614339W",
+          "title": "Roman Warfare",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45633082W",
+          "title": "Scientific Revolution",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45626793W",
+          "title": "World War II for Teens",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "EH Jolen",
+      "authors": [
+        {
+          "author_id": "OL11357285A",
+          "author": "Billy Wellman",
+          "number_of_books": 153
+        },
+        {
+          "author_id": "OL9851233A",
+          "author": "Silvia Hill",
+          "number_of_books": 59
+        },
+        {
+          "author_id": "OL9665614A",
+          "author": "Enthralling History",
+          "number_of_books": 37
+        },
+        {
+          "author_id": "OL10465404A",
+          "author": "Scott Hamrick",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL10803581A",
+          "author": "Lingo Publishing",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL9141196A",
+          "author": "Andy Gardner",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL10694198A",
+          "author": "Cecilia Melero",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10794604A",
+          "author": "Raoul Dumont",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

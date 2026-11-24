@@ -1,0 +1,467 @@
+{
+  "work_id": "OL37868415W",
+  "title": "Moss Report - Appendiceal Cancer Treatment Guide",
+  "authors": [
+    {
+      "author_id": "OL724334A",
+      "name": "Ralph Moss"
+    }
+  ],
+  "genre_or_subjects": [
+    "Health"
+  ],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "The Moss Report"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL724334A",
+      "name": "Ralph Moss",
+      "works": [
+        {
+          "work_id": "OL3964325W",
+          "title": "The Cancer Syndrome",
+          "publication_years": [
+            1986
+          ],
+          "first_publication_year": 1986
+        },
+        {
+          "work_id": "OL3964326W",
+          "title": "Fire bell in the night",
+          "publication_years": [
+            1993
+          ],
+          "first_publication_year": 1993
+        },
+        {
+          "work_id": "OL38031402W",
+          "title": "Moss Report - Skin Cancer",
+          "publication_years": [
+            2012,
+            2024
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL38045252W",
+          "title": "Cancer, Incorporated",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL37883434W",
+          "title": "Cancer, Enzymes & Trophoblasts",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37884906W",
+          "title": "Cancer, Incorporated",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881955W",
+          "title": "Coley's Toxins",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37888652W",
+          "title": "Free Radical",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38042617W",
+          "title": "Moss Method",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37869531W",
+          "title": "Moss Method Guide to Natural Healing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38041070W",
+          "title": "Moss Report",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37875753W",
+          "title": "Moss Report - Acute Lymphoblastic Leukemia (ALL) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37872867W",
+          "title": "Moss Report - Acute Myelogenous Leukemia (AML) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37871970W",
+          "title": "Moss Report - Anal Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37874002W",
+          "title": "Moss Report - Biliary Tract & Gallbladder Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37868420W",
+          "title": "Moss Report - Bladder Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37868424W",
+          "title": "Moss Report - Bone Sarcoma Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37871967W",
+          "title": "Moss Report - Breast Cancer",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37885638W",
+          "title": "Moss Report - Burkitt Lymphoma (BL) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37884270W",
+          "title": "Moss Report - Cancer of the Brain & Nervous System Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37884492W",
+          "title": "Moss Report - Cancer of the Small Intestine Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37889887W",
+          "title": "Moss Report - Cancer of the Thymus Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37888640W",
+          "title": "Moss Report - Cancer of Unknown Primary (CUP) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37882594W",
+          "title": "Moss Report - Cervical Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37937699W",
+          "title": "Moss Report - Chronic Lymphocytic Leukemia (CLL) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37938237W",
+          "title": "Moss Report - Chronic Myeloid Leukemia (CML) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37882596W",
+          "title": "Moss Report - Colorectal Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37935800W",
+          "title": "Moss Report - Diffuse Large B-Cell Lymphoma (DLBCL) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37942029W",
+          "title": "Moss Report - Gastrointestinal Stromal Tumor (GIST) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37971144W",
+          "title": "Moss Report - Kidney Cancer (RCC) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37974372W",
+          "title": "Moss Report - Liver Cancer (PRIMARY/HCC) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37877622W",
+          "title": "Moss Report - Lobular Breast & LCIS Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881047W",
+          "title": "Moss Report - Lung Cancer",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37877269W",
+          "title": "Moss Report - Male Breast Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37978400W",
+          "title": "Moss Report - Mantle Cell Lymphoma (NHL) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37976989W",
+          "title": "Moss Report - Mesothelioma Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37978453W",
+          "title": "Moss Report - Multiple Myeloma Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37981377W",
+          "title": "Moss Report - Mycosis Fungoides and Cutaneous T-Cell Lymphoma Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37982849W",
+          "title": "Moss Report - Myelodysplastic Syndromes (MDS) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37975877W",
+          "title": "Moss Report - Ovarian, Fallopian Tube & Primary Peritoneal Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37876654W",
+          "title": "Moss Report - Pancreatic Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37877973W",
+          "title": "Moss Report - Prostate Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38031615W",
+          "title": "Moss Report - Soft Tissue Sarcoma Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38032894W",
+          "title": "Moss Report - Stomach Cancer (Gastric) Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38034351W",
+          "title": "Moss Report - Testicular Cancer & EGGCTS Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38035828W",
+          "title": "Moss Report - Thyroid Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38036906W",
+          "title": "Moss Report - Vaginal Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38042836W",
+          "title": "Moss Report - Vulvar Cancer Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38041962W",
+          "title": "Moss Report - Waldenstrom Macroglobulinemia (WM NHL) Lymphoblast Treatment Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37870750W",
+          "title": "Moss Report on Acute Lymphoblastic Leukemia (ALL)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37888643W",
+          "title": "Moss Report on Follicular Lymphoma (NHL)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881959W",
+          "title": "Moss Report on Gastrointestinal Stromal Tumor (GIST)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "The Moss Report",
+      "authors": [
+        {
+          "author_id": "OL724334A",
+          "author": "Ralph Moss",
+          "number_of_books": 51
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

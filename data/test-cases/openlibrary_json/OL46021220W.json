@@ -1,0 +1,122 @@
+{
+  "work_id": "OL46021220W",
+  "title": "Cloud and Infrastructure Security in the Age of AI™",
+  "authors": [
+    {
+      "author_id": "OL16525496A",
+      "name": "Stephen R. Jordan"
+    }
+  ],
+  "genre_or_subjects": [
+    "cloud security; AI security; infrastructure security; nonhuman identity; machine identity; agentic AI; AI agents; identity and access management; zero trust; least privilege; blast radius; attack surface management; audit logging; digital forensics; incident response; key management; data center security; GPU security; Kubernetes security; DevSecOps; site reliability engineering; security architecture"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "SRJ Consulting & Services Publishing"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16525496A",
+      "name": "Stephen R. Jordan",
+      "works": [
+        {
+          "work_id": "OL45983747W",
+          "title": "Application Security in the Age of AI™",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45972265W",
+          "title": "Secure by Design in the Age of AI™",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45795595W",
+          "title": "The AI Business Enablement Audit",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45830375W",
+          "title": "The AI Efficiency & Process Optimization™",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45869566W",
+          "title": "The AI IT Security Audit™",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45927832W",
+          "title": "The AI IT Security Implementation & Strategy™",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45894640W",
+          "title": "The AI Lawyer",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45795596W",
+          "title": "The AI Readiness & Performance Assessment",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45795597W",
+          "title": "The AI Risk & Governance Review",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "SRJ Consulting & Services Publishing",
+      "authors": [
+        {
+          "author_id": "OL16525496A",
+          "author": "Stephen R. Jordan",
+          "number_of_books": 10
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}
