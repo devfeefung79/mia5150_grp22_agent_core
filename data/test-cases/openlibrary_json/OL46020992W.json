@@ -1,0 +1,662 @@
+{
+  "work_id": "OL46020992W",
+  "title": "USB-C for Agents",
+  "authors": [
+    {
+      "author_id": "OL16606816A",
+      "name": "Ravi Vale"
+    }
+  ],
+  "genre_or_subjects": [
+    "AI agents",
+    "APIs",
+    "Artificial intelligence",
+    "Function calling",
+    "Integration engineering",
+    "Model Context Protocol",
+    "Software engineering",
+    "Tool use"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "Greenlit Books"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16606816A",
+      "name": "Ravi Vale",
+      "works": [
+        {
+          "work_id": "OL46020484W",
+          "title": "Agent Reliability Engineering",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46019969W",
+          "title": "Agentic Linux",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020504W",
+          "title": "Agents You Can Leave Running",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020245W",
+          "title": "Approve Nothing",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46019938W",
+          "title": "Beautiful by Default",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020267W",
+          "title": "Benchmark Their Codebase",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020384W",
+          "title": "Blast Radius",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020290W",
+          "title": "Claude Code",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020291W",
+          "title": "Claude Code",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020292W",
+          "title": "Claude Code",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020278W",
+          "title": "Claude Code Skills Anywhere",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020494W",
+          "title": "Codex Remote",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020455W",
+          "title": "Containment",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020298W",
+          "title": "Corporate Said Use AI",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020303W",
+          "title": "Delegate, Then Verify",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020223W",
+          "title": "Did It Actually Stop",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020537W",
+          "title": "Done Enough",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020532W",
+          "title": "Done Is a Function You Write",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020983W",
+          "title": "Fleet Command",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020300W",
+          "title": "Grade the Machine",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020026W",
+          "title": "Harden Omarchy",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020474W",
+          "title": "Inference Economics",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020550W",
+          "title": "It Doesn't Remember You",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020297W",
+          "title": "It Works for One User",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020510W",
+          "title": "Jagged",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020304W",
+          "title": "Keep a Human Here",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020015W",
+          "title": "Local Models That Don't Feel Dumb",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020260W",
+          "title": "Name What Broke",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020259W",
+          "title": "No Inbound Ports",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020530W",
+          "title": "Nobody's Driving",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020257W",
+          "title": "Noise Floor",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020253W",
+          "title": "Not an Invoice",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020019W",
+          "title": "Omarchy for Agents",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46019972W",
+          "title": "Omarchy on Real Hardware",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020036W",
+          "title": "Omarchy Quattro for Mac and Windows People",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020296W",
+          "title": "One Store First",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020192W",
+          "title": "Prove It Ports",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020201W",
+          "title": "Prove What Leaves",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020977W",
+          "title": "Read the Halt",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020293W",
+          "title": "Retry the System, Not the Model",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020305W",
+          "title": "Shadow AI",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020295W",
+          "title": "Ship an Agent, Not a Feature",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020523W",
+          "title": "Ship It With Codex",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020546W",
+          "title": "Sounds Right",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020459W",
+          "title": "Span of Compute",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020380W",
+          "title": "Span of Control",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020175W",
+          "title": "Stop Being the Middleman",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020515W",
+          "title": "Stop Prompting, Start Designing",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020434W",
+          "title": "Stop Reason",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020508W",
+          "title": "Tell the Robot to STOP",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020517W",
+          "title": "The 15x Problem",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020477W",
+          "title": "The Action Boundary",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020189W",
+          "title": "The Claude Code Handbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020506W",
+          "title": "The Context Window Is a Budget",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020451W",
+          "title": "The Delegation Ladder",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020492W",
+          "title": "The Deterministic Spine",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020188W",
+          "title": "The First Real Job",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020480W",
+          "title": "The Inversion",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46021099W",
+          "title": "The Jagged Frontier",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020386W",
+          "title": "The Locked Room",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020548W",
+          "title": "The Loop Lab",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020542W",
+          "title": "The Magic Words Are Dead",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46019932W",
+          "title": "The Omarchy Way",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020525W",
+          "title": "The Overnight Ledger",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020512W",
+          "title": "The Second Opinion on AI",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46019907W",
+          "title": "The Ultimate Omarchy Linux Book",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020488W",
+          "title": "The Verification Stack",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020529W",
+          "title": "The Verifier's Advantage",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020520W",
+          "title": "The Verifier's Edge",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020466W",
+          "title": "Three People, Fifty Agents",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020302W",
+          "title": "Tie It Out",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020299W",
+          "title": "Train It Like a New Hire",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020051W",
+          "title": "Who's On the Hook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020294W",
+          "title": "Whose Call Is It?",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL46020535W",
+          "title": "Write the Loop, Not the Prompt",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Greenlit Books",
+      "authors": [
+        {
+          "author_id": "OL16606816A",
+          "author": "Ravi Vale",
+          "number_of_books": 76
+        },
+        {
+          "author_id": "OL16606813A",
+          "author": "Wes Halloran",
+          "number_of_books": 6
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

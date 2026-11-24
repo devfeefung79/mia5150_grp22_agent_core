@@ -1,0 +1,1658 @@
+{
+  "work_id": "OL37942678W",
+  "title": "Pangolins",
+  "authors": [
+    {
+      "author_id": "OL10860112A",
+      "name": "Rachel Grack"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Bellwether Media"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL10860112A",
+      "name": "Rachel Grack",
+      "works": [
+        {
+          "work_id": "OL34651626W",
+          "title": "Cinco de Mayo (Blastoff Readers. Level 2: Celebrating Holidays)",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL31681777W",
+          "title": "Independence Day (Blastoff! Readers, Level 2: Celebrating Holidays)",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL34560929W",
+          "title": "Ramadan",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL29404342W",
+          "title": "Day of the Dead",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL31518770W",
+          "title": "Holi (Celebrating Holidays)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL34719730W",
+          "title": "Beavers (Animals of the Wetlands: Blastoff! Readers, Level 2) (Blastoff Readers. Level 2: Animals of the Wetlands)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL39443924W",
+          "title": "Crocodiles",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL32942311W",
+          "title": "U. S. Coast Guard",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL32961586W",
+          "title": "U. S. Marines",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL36004163W",
+          "title": "U. S. Special Forces",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL34648618W",
+          "title": "Thoroughbred Horses (Blastoff Readers, Saddle Up)",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL45935014W",
+          "title": "Belgian Horses",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL31175204W",
+          "title": "Axolotls",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36476091W",
+          "title": "Caribou",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34497346W",
+          "title": "Curiosidad Por Disney",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34506643W",
+          "title": "Curiosidad Por LEGO",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34492534W",
+          "title": "Curiosidad Por Minecraft",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34502083W",
+          "title": "Curiosidad Por Nintendo",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34515818W",
+          "title": "Curiosidad Por Pokémon",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34487288W",
+          "title": "Curiosidad Por YouTube",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34402442W",
+          "title": "Curious about Disney",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34358767W",
+          "title": "Curious about YouTube",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36475103W",
+          "title": "Giant Anteaters",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36474483W",
+          "title": "Manatees",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36476564W",
+          "title": "Monarch Butterflies",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36475105W",
+          "title": "Red Pandas",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL31113147W",
+          "title": "Rhinoceroses",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL31113035W",
+          "title": "Snow Leopards",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36476114W",
+          "title": "Snowy Owls",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL31113113W",
+          "title": "Tasmanian Devils",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37941162W",
+          "title": "Aye-Ayes",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL45914867W",
+          "title": "Bald Eagles",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37622306W",
+          "title": "Curiosidad Por el Canotaje",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37624644W",
+          "title": "Curiosidad Por el Geoescondite",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37620367W",
+          "title": "Curiosidad Por la Caceria de Patos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37620047W",
+          "title": "Curiosidad Por la Exploracion de Cuevas",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37627121W",
+          "title": "Curiosidad Por la Pesca en Agua Dulce",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37616800W",
+          "title": "Curiosidad Por Los Bombarderos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37618912W",
+          "title": "Curiosidad Por Los Destructores",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37614071W",
+          "title": "Curiosidad Por Los Portaaviones",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37616446W",
+          "title": "Curiosidad Por Los Submarinos",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37623680W",
+          "title": "Curiosidad Por Los Tanques",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37615688W",
+          "title": "Curious about Aircraft Carriers",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37625758W",
+          "title": "Curious about Bombers",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37614936W",
+          "title": "Curious about Canoeing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37619892W",
+          "title": "Curious about Caving",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37629304W",
+          "title": "Curious about Destroyers",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37620034W",
+          "title": "Curious about Duck Hunting",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37617677W",
+          "title": "Curious about Freshwater Fishing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37619938W",
+          "title": "Curious about Geocaching",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37620644W",
+          "title": "Curious about Submarines",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37629855W",
+          "title": "Curious about Tanks",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL45150437W",
+          "title": "Komodo Dragons",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944004W",
+          "title": "Whale Sharks",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42429272W",
+          "title": "12 Iconic American Natural Wonders",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45917191W",
+          "title": "American Paint Horses",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588047W",
+          "title": "Bee Hives",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42433897W",
+          "title": "Curiosidad Por Apple",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42446062W",
+          "title": "Curiosidad Por Barbie",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42429326W",
+          "title": "Curiosidad Por el Lazo de Novillos",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42424190W",
+          "title": "Curiosidad Por la Equitación a Pelo",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42424212W",
+          "title": "Curiosidad Por la Lucha de Novillos",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42446096W",
+          "title": "Curiosidad Por Mcdonald's",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42440473W",
+          "title": "Curiosidad Por Netflix",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42440543W",
+          "title": "Curiosidad Por Nike",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42442432W",
+          "title": "Curiosidad Por Roblox",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42436409W",
+          "title": "Curious about Apple",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42436224W",
+          "title": "Curious about Barbie",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42423059W",
+          "title": "Curious about Bareback Riding",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42424270W",
+          "title": "Curious about Breakaway Roping",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42438511W",
+          "title": "Curious about Mcdonald's",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42444217W",
+          "title": "Curious about Netflix",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42434034W",
+          "title": "Curious about Nike",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42423017W",
+          "title": "Curious about Saddle Bronc Riding",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42428348W",
+          "title": "Curious about Tie-Down Roping",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45150775W",
+          "title": "Everything World Cup",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44591719W",
+          "title": "Famous Entrepreneurs",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44583658W",
+          "title": "Flamingo Flocks",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44578744W",
+          "title": "Hyena Clans",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588040W",
+          "title": "Lion Prides",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45916295W",
+          "title": "Los Ponis Shetland (Shetland Ponies)",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588043W",
+          "title": "Orca Pods",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44576668W",
+          "title": "Wolf Packs",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45917987W",
+          "title": "American Quarter Horses",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917976W",
+          "title": "Appaloosa Horses",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45151804W",
+          "title": "Library of Congress",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917544W",
+          "title": "Los Caballos Appaloosa (Appaloosa Horses)",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917541W",
+          "title": "Los Caballos Belgas (Belgian Horses)",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917537W",
+          "title": "Los Caballos Cuarto de Milla (American Quarter Horses)",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45919001W",
+          "title": "Los Caballos de Paso de Tennessee (Tennessee Walking Horses)",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917543W",
+          "title": "Los Caballos Morgan (Morgan Horses)",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917971W",
+          "title": "Morgan Horses",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45917974W",
+          "title": "Tennessee Walking Horses",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45151787W",
+          "title": "U. S. Mint",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45150718W",
+          "title": "White House",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Bellwether Media",
+      "authors": [
+        {
+          "author_id": "OL7634590A",
+          "author": "Christina Leaf",
+          "number_of_books": 169
+        },
+        {
+          "author_id": "OL7634584A",
+          "author": "Betsy Rathburn",
+          "number_of_books": 124
+        },
+        {
+          "author_id": "OL1388814A",
+          "author": "Colleen A. Sexton",
+          "number_of_books": 112
+        },
+        {
+          "author_id": "OL7634576A",
+          "author": "Rebecca Sabelko",
+          "number_of_books": 99
+        },
+        {
+          "author_id": "OL7487959A",
+          "author": "Rebecca Pettiford",
+          "number_of_books": 90
+        },
+        {
+          "author_id": "OL7634577A",
+          "author": "Kirsten Chang",
+          "number_of_books": 72
+        },
+        {
+          "author_id": "OL7634588A",
+          "author": "Nathan Sommer",
+          "number_of_books": 72
+        },
+        {
+          "author_id": "OL1393958A",
+          "author": "Rachel A. Koestler-Grack",
+          "number_of_books": 72
+        },
+        {
+          "author_id": "OL7628864A",
+          "author": "Thomas K. Adamson",
+          "number_of_books": 72
+        },
+        {
+          "author_id": "OL7487136A",
+          "author": "Chris Bowman",
+          "number_of_books": 70
+        },
+        {
+          "author_id": "OL5136840A",
+          "author": "Sara Green",
+          "number_of_books": 68
+        },
+        {
+          "author_id": "OL6794300A",
+          "author": "Kari Schuetz",
+          "number_of_books": 67
+        },
+        {
+          "author_id": "OL6832624A",
+          "author": "Lisa Owings",
+          "number_of_books": 66
+        },
+        {
+          "author_id": "OL7421269A",
+          "author": "Patrick Perish",
+          "number_of_books": 61
+        },
+        {
+          "author_id": "OL5136775A",
+          "author": "Derek Zobel",
+          "number_of_books": 60
+        },
+        {
+          "author_id": "OL7415374A",
+          "author": "Emily Rose Oachs",
+          "number_of_books": 60
+        },
+        {
+          "author_id": "OL7634581A",
+          "author": "Alicia Z. Klepeis",
+          "number_of_books": 59
+        },
+        {
+          "author_id": "OL846079A",
+          "author": "Amy McDonald",
+          "number_of_books": 50
+        },
+        {
+          "author_id": "OL7634580A",
+          "author": "Kate Moening",
+          "number_of_books": 50
+        },
+        {
+          "author_id": "OL8514402A",
+          "author": "Kieran Downs",
+          "number_of_books": 50
+        },
+        {
+          "author_id": "OL1429431A",
+          "author": "Mari C. Schuh",
+          "number_of_books": 50
+        },
+        {
+          "author_id": "OL8361252A",
+          "author": "Elizabeth Neuenfeldt",
+          "number_of_books": 49
+        },
+        {
+          "author_id": "OL1513850A",
+          "author": "Allan Morey",
+          "number_of_books": 48
+        },
+        {
+          "author_id": "OL5142839A",
+          "author": "Sara Green",
+          "number_of_books": 48
+        },
+        {
+          "author_id": "OL7632960A",
+          "author": "Kaitlyn Duling",
+          "number_of_books": 47
+        },
+        {
+          "author_id": "OL5119441A",
+          "author": "Denny Von Finn",
+          "number_of_books": 45
+        },
+        {
+          "author_id": "OL2672623A",
+          "author": "Colleen Sexton - undifferentiated",
+          "number_of_books": 43
+        },
+        {
+          "author_id": "OL33325A",
+          "author": "Joanne Mattern",
+          "number_of_books": 40
+        },
+        {
+          "author_id": "OL7667501A",
+          "author": "Various Authors",
+          "number_of_books": 38
+        },
+        {
+          "author_id": "OL7408730A",
+          "author": "Elizabeth Noll",
+          "number_of_books": 36
+        },
+        {
+          "author_id": "OL3132863A",
+          "author": "Ann Herriges",
+          "number_of_books": 34
+        },
+        {
+          "author_id": "OL10860112A",
+          "author": "Rachel Grack",
+          "number_of_books": 34
+        },
+        {
+          "author_id": "OL2775869A",
+          "author": "Emily K. Green",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL3928310A",
+          "author": "Kay Manolis",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL6995653A",
+          "author": "Megan Borgert-Spaniol",
+          "number_of_books": 32
+        },
+        {
+          "author_id": "OL7634592A",
+          "author": "Paige V. Polinsky",
+          "number_of_books": 31
+        },
+        {
+          "author_id": "OL5119353A",
+          "author": "Jack David",
+          "number_of_books": 30
+        },
+        {
+          "author_id": "OL5113341A",
+          "author": "Anne Wendorff",
+          "number_of_books": 28
+        },
+        {
+          "author_id": "OL5290382A",
+          "author": "Emily K. Green",
+          "number_of_books": 28
+        },
+        {
+          "author_id": "OL2629469A",
+          "author": "Jack David",
+          "number_of_books": 28
+        },
+        {
+          "author_id": "OL3087219A",
+          "author": "Nick Gordon",
+          "number_of_books": 27
+        },
+        {
+          "author_id": "OL8514445A",
+          "author": "Dana Fleming",
+          "number_of_books": 26
+        },
+        {
+          "author_id": "OL10377229A",
+          "author": "Rachael Barnes",
+          "number_of_books": 26
+        },
+        {
+          "author_id": "OL6606922A",
+          "author": "Carlos Alvarez",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL7615883A",
+          "author": "Monika Davies",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL2955939A",
+          "author": "Amy Rechner",
+          "number_of_books": 21
+        },
+        {
+          "author_id": "OL7647813A",
+          "author": "Golriz Golkar",
+          "number_of_books": 20
+        },
+        {
+          "author_id": "OL7655040A",
+          "author": "Megan Borgert-Spaniol",
+          "number_of_books": 20
+        },
+        {
+          "author_id": "OL1428706A",
+          "author": "Martha E. H. Rustad",
+          "number_of_books": 19
+        },
+        {
+          "author_id": "OL7616044A",
+          "author": "Chris Bowman",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL3928311A",
+          "author": "Derek Zobel",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL6463690A",
+          "author": "Thomas Kingsley Troupe",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL1389189A",
+          "author": "Blake A. Hoena",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL2775859A",
+          "author": "Mary Lindeen",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL2775862A",
+          "author": "Karen Latchana Kenney",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL7634586A",
+          "author": "Lindsay Shaffer",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL2941000A",
+          "author": "Walter Simmons",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL10838108A",
+          "author": "Janie Scheffer",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL5387874A",
+          "author": "Ray McClellan",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL7641150A",
+          "author": "Christina Leighton",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL3530876A",
+          "author": "Nel Yomtov",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL2463491A",
+          "author": "Bryan Langdo",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL1422958A",
+          "author": "Shannon Anderson",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL2775805A",
+          "author": "Hollie Endres",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL1399654A",
+          "author": "Keith McCarthy",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL7641630A",
+          "author": "Larry Mack",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL6937966A",
+          "author": "Ellen Frazel",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7422577A",
+          "author": "Kristin Schuetz",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL10379707A",
+          "author": "Lily Schell",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL3835045A",
+          "author": "Donna McKinney",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7671135A",
+          "author": "James Kuether",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7634578A",
+          "author": "Jenny Fretland VanVoorst",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL6791049A",
+          "author": "Jim Bartell",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL18751A",
+          "author": "Thomas Streissguth",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7884106A",
+          "author": "Al Albertson",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL7641110A",
+          "author": "Alicia Klepeis",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL7684977A",
+          "author": "Calvin Cruz",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL1427429A",
+          "author": "Hollie J. Endres",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL2857871A",
+          "author": "Kylie Burns",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL3644768A",
+          "author": "Alex Monroe",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL13905189A",
+          "author": "Joanne Mattern",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL9242914A",
+          "author": "Tate Yotter",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL6790996A",
+          "author": "Adam Stone",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7641629A",
+          "author": "Carolyn Bernhardt",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL3132864A",
+          "author": "David Schach",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7544061A",
+          "author": "Diego Vaisberg",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL547105A",
+          "author": "Eugene Smith",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7655056A",
+          "author": "Heather Adamson",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL8850467A",
+          "author": "Jennifer Sanderson",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL16019746A",
+          "author": "Mari Schuh",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL8137404A",
+          "author": "Mat Edwards",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL12910305A",
+          "author": "Ona Knoxsah",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7162704A",
+          "author": "Rebecca Felix",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL5172973A",
+          "author": "Robyn Hardyman",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7718351A",
+          "author": "Bethany Olson",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7669033A",
+          "author": "Domini Brown",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7536467A",
+          "author": "Elsie Olson",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7608186A",
+          "author": "Jesse Armstrong",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL10771961A",
+          "author": "Blake Hoena",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8833066A",
+          "author": "Davy Sweazey",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8192287A",
+          "author": "Full-color photography",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8080306A",
+          "author": "Jessica Moon",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3515525A",
+          "author": "Marty Gitlin",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL13638448A",
+          "author": "Suzane Nguyen",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2625980A",
+          "author": "TBD",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1477407A",
+          "author": "Tonya Leslie",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL9244075A",
+          "author": "James Keuther",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7126255A",
+          "author": "Jon Eppard",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1387973A",
+          "author": "Laura Hamilton Waxman",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3928309A",
+          "author": "M. T. Martin",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7037325A",
+          "author": "Matt Chandler",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL10081196A",
+          "author": "Nicole E. Rodriguez Mata",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3928308A",
+          "author": "Ray Mcclellan",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7018657A",
+          "author": "Aaron Trejo",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2775804A",
+          "author": "Anne Todd",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7512149A",
+          "author": "Ashley Gish",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13638994A",
+          "author": "Betty Marcks",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7067206A",
+          "author": "Blake Pound",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6881097A",
+          "author": "Dave Wencel",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7456270A",
+          "author": "Emily Schnobrich",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5080374A",
+          "author": "Jill Sherman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6832324A",
+          "author": "Kraig Helstrom",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL397891A",
+          "author": "Liz Sonneborn",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7718148A",
+          "author": "Margo Gates",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7131790A",
+          "author": "Mark Roemhildt",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7672790A",
+          "author": "Melissa Ross",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL28360A",
+          "author": "Ryan, Patrick",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6932956A",
+          "author": "Sean McDaniel",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1428266A",
+          "author": "Thomas K. Adamson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6832326A",
+          "author": "Troy Michels",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2734614A",
+          "author": "Various Authors",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5113344A",
+          "author": "Anne Wendorff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5113342A",
+          "author": "Anne Wendorff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16037856A",
+          "author": "Ariel Birdoff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13636528A",
+          "author": "Ashley Kuehl",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8152656A",
+          "author": "Breanna Berry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7131792A",
+          "author": "Brian Dittmar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6864393A",
+          "author": "Cameron Steele",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10006456A",
+          "author": "Christin Leaf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15840337A",
+          "author": "Colleen Sexton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2902817A",
+          "author": "D. Brady",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7704432A",
+          "author": "David Rausch",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6936648A",
+          "author": "David Walsh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5119444A",
+          "author": "Denny Von Finn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5119442A",
+          "author": "Denny Von Finn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2659856A",
+          "author": "Ellen Weiss",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13960946A",
+          "author": "Emilyi Rose Oachs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8192288A",
+          "author": "Full-color photography",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7417377A",
+          "author": "Hannah Rogal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10519863A",
+          "author": "Harriet Loy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13638732A",
+          "author": "Jariya Goerwitz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7018653A",
+          "author": "Jeremy Westphal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6992071A",
+          "author": "Jim Brew",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7936864A",
+          "author": "Joel Vollmer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6936583A",
+          "author": "John Devin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16278215A",
+          "author": "Joy Lao-se",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7319610A",
+          "author": "Justin Erickson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8514403A",
+          "author": "Kieran Downs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8514404A",
+          "author": "Mandy Kaplan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7031982A",
+          "author": "Marc Clint",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6575225A",
+          "author": "Nelson Yomtov",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7018658A",
+          "author": "Peter Anderson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7609358A",
+          "author": "Rachel First",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7771693A",
+          "author": "Roxanne Troup",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5124751A",
+          "author": "Shari Skeie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9242915A",
+          "author": "Tate Yotter",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9621069A",
+          "author": "Taylor Yotter",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL551109A",
+          "author": "Ted Martin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7536723A",
+          "author": "Thomas Adamson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL833973A",
+          "author": "Tony Smith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7455162A",
+          "author": "various",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "work_id": "OL45925000W",
+  "title": "Craveable Mediterranean Kitchen",
+  "authors": [
+    {
+      "author_id": "OL16569552A",
+      "name": "Sienna Alder"
+    }
+  ],
+  "genre_or_subjects": [
+    "Cooking"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "PageLunor Books LLC"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL16569552A",
+      "name": "Sienna Alder",
+      "works": [
+        {
+          "work_id": "OL45921056W",
+          "title": "5-Ingredient College Cookbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45920287W",
+          "title": "5-Ingredient Slow Cooker Magic",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924986W",
+          "title": "Bake the Wow",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45998215W",
+          "title": "COCONUT OTT RESET",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924995W",
+          "title": "Cozy Cravings",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45999671W",
+          "title": "Cuisinart Ice Cream Magic 150 Easy Recipes for Ice Cream, Sorbets, Gelatos, Frozen Yogurts & Frozen Drinks",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924998W",
+          "title": "Good Men Blueprint",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921061W",
+          "title": "Never Ring the Bell",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924988W",
+          "title": "Nothing Gets to You Anymore",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924993W",
+          "title": "Party for One",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45921057W",
+          "title": "Stop Overthinking Dinner",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45920826W",
+          "title": "Weeknight Flavor Fix",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45998213W",
+          "title": "Witchy Cocktails 70 Spellbinding Drinks for Seasonal Magic & Ritual",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "PageLunor Books LLC",
+      "authors": [
+        {
+          "author_id": "OL16569552A",
+          "author": "Sienna Alder",
+          "number_of_books": 14
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}
