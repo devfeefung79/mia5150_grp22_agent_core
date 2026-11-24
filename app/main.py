@@ -2,12 +2,15 @@ import logging
 from time import perf_counter
 from uuid import uuid4
 
+from dotenv import load_dotenv
 from fastapi import FastAPI, Request
 
 from app.api.v1.endpoints.agent import router as agent_router
 from app.api.v1.endpoints.foundation import router as foundation_router
 from app.core.config import get_settings
 from app.core.observability import configure_logging, request_id_context
+
+load_dotenv()
 
 logger = logging.getLogger(__name__)
 
