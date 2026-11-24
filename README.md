@@ -123,6 +123,50 @@ The agent response also includes metrics (LLM calls, tool calls, tokens, time, M
 startup time, whether the budget ran out) and the list of tool calls, each marked `ok: false`
 if the tool returned an error.
 
+### Running baseline and agent experiments
+
+The labeled test set is `data/test-cases/test_data.jsonl` with labels in
+`data/test-cases/ground_truth.csv`. Both experiments use the same Google provider and API
+server by default, so the baseline and agent use the same model configuration.
+
+1. Configure the model and tool credentials in `.env`, then start the API:
+
+   ```bash
+   uvicorn app.main:app --reload
+   ```
+
+2. In another terminal, run the two experiments:
+
+   ```bash
+   python scripts/run_experiment.py --system baseline
+   python scripts/run_experiment.py --system agent
+   ```
+
+   The scripts call `/api/v1/foundation/book/verify` and `/api/v1/agent/book/verify`,
+   respectively. They resume from their own JSONL checkpoint files:
+   `data/experiments/baseline.jsonl` and `data/experiments/agent.jsonl`. Set
+   `BOOK_VERIFY_API_BASE_URL` if the server is not at `http://127.0.0.1:8000`. The
+   baseline provider can be changed with `BOOK_VERIFY_FOUNDATION_PROVIDER`; the agent
+   currently supports Google only. Use `--output` to start a separate run rather than
+   continuing the existing checkpoint. To run or retry specific cases only, pass
+   `--work-id OL36484588W` (repeat the option to select multiple cases). Requests are
+   separated by a two-second pause by default; change it with `--request-delay-seconds`.
+   The baseline uses a non-streaming Gemini response, so `time_to_first_output_ms` is
+   unavailable; completion time is still recorded.
+
+3. Evaluate one or both result sets:
+
+   ```bash
+   python scripts/evaluate_experiments.py --system all
+   ```
+
+   Reports are written to `data/experiments/baseline_report.txt` and
+   `data/experiments/agent_report.txt`. Missing API responses are reported as missing
+   predictions. Agent runs marked `metrics.budget_exhausted` are counted as invalid
+   completions and excluded from classification metrics rather than treated as genuine
+   "unknown" labels. Langfuse tracing remains optional and uses the existing `.env`
+   credentials described above.
+
 ### Tests
 
 ```bash

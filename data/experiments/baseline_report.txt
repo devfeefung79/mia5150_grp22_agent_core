@@ -1,0 +1,32 @@
+Experiment: baseline
+Ground-truth records: 50
+Completed responses: 50
+Valid matched predictions: 50
+Ground-truth records without predictions: 0
+Predictions without ground truth: 0
+Invalid matched completions: 0
+
+Per-class metrics:
+  Class 0: precision=0.9600, recall=0.8889, F1-score=0.9231
+  Class 1: precision=0.6364, recall=0.4375, F1-score=0.5185
+  Class 2: precision=0.2143, recall=0.4286, F1-score=0.2857
+Accuracy: 0.6800
+Macro-F1: 0.5758
+
+Confusion matrix (rows=actual, columns=predicted):
+            0      1      2
+     0     24      1      2
+     1      0      7      9
+     2      1      3      3
+
+Usage and timing across completed responses:
+  input_tokens: total=87885, average=1757.70 (n=50)
+  output_tokens: total=19911, average=398.22 (n=50)
+  total_tokens: total=107796, average=2155.92 (n=50)
+  thoughts_tokens: total=0, average=0.00 (n=50)
+  time_to_first_output_ms: total=212153, average=12479.57 (n=17)
+  time_to_completion_ms: total=1.40388e+06, average=28077.68 (n=50)
+  mcp_startup_ms: no values
+  llm_calls: no values
+  tool_calls: no values
+  budget_exhausted: 0
