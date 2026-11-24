@@ -4,7 +4,7 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException, status
 
 from app.core.config import Settings, get_settings
-from app.core.observability import log_duration
+from app.core.observability import log_duration, trace_operation
 from app.schemas.book import BookClassifierRequest, BookClassifierResponse, LLMProviderEnum
 from app.services.anthropic_ai_service import AnthropicAIService
 from app.services.google_ai_service import GoogleAIService
@@ -31,13 +31,23 @@ def classify_book(
 			service = GoogleAIService(settings)
 		else:
 			service = AnthropicAIService(settings)
-		with log_duration(
-			logger,
-			'service_call_completed',
-			operation='classify_book',
+		with trace_operation(
+			settings,
+			'classify-book',
+			{'book': request.book_metadata},
 			provider=request.provider.value,
-		):
-			return service.classify_book(request)
+			feature='foundation',
+		) as trace:
+			with log_duration(
+				logger,
+				'service_call_completed',
+				operation='classify_book',
+				provider=request.provider.value,
+			):
+				response = service.classify_book(request)
+			if trace is not None:
+				trace.update(output=response.result.model_dump(mode='json'))
+			return response
 	except Exception as exc:
 		logger.exception(
 			'book_classification_failed',
