@@ -1,0 +1,6962 @@
+{
+  "work_id": "OL37883277W",
+  "title": "AI Revolution (Set)",
+  "authors": [
+    {
+      "author_id": "OL6758573A",
+      "name": "Josh Gregory"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Cherry Lake Publishing"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL6758573A",
+      "name": "Josh Gregory",
+      "works": [
+        {
+          "work_id": "OL16048288W",
+          "title": "Great Short Stories of the World",
+          "publication_years": [
+            1972,
+            1974,
+            1978,
+            1981
+          ],
+          "first_publication_year": 1972
+        },
+        {
+          "work_id": "OL17906355W",
+          "title": "Judges",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL18604091W",
+          "title": "Junior scientists",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL28030002W",
+          "title": "Junior Scientists",
+          "publication_years": [
+            2010,
+            2014
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL17921815W",
+          "title": "Veterinarians",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL15640109W",
+          "title": "What do they do?",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL28028904W",
+          "title": "What Do They Do? Doctors",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL28030682W",
+          "title": "What Do They Do? Judges",
+          "publication_years": [
+            2010,
+            2014
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL28029270W",
+          "title": "What Do They Do? Veterinarians",
+          "publication_years": [
+            2010
+          ],
+          "first_publication_year": 2010
+        },
+        {
+          "work_id": "OL16642978W",
+          "title": "Chef",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28030070W",
+          "title": "Chef",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16148765W",
+          "title": "Fire truck",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16642979W",
+          "title": "Plumber",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28029724W",
+          "title": "Plumber",
+          "publication_years": [
+            2011,
+            2014
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16474780W",
+          "title": "Special ops",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL15941791W",
+          "title": "The Revolutionary War",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL17409778W",
+          "title": "Tractor",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16316317W",
+          "title": "What does it do?",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16316318W",
+          "title": "What does it do?",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28030420W",
+          "title": "What Does It Do? Ambulance",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28030742W",
+          "title": "What Does It Do? Crane",
+          "publication_years": [
+            2011,
+            2014
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28030740W",
+          "title": "What Does It Do? Fire Truck",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL28028579W",
+          "title": "What Does It Do? Tractor",
+          "publication_years": [
+            2011,
+            2014
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL16474778W",
+          "title": "Aircraft pilot",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28844300W",
+          "title": "Aircraft Pilot",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL20762051W",
+          "title": "Anna Karenina",
+          "publication_years": [
+            2012,
+            2013,
+            2020
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16474779W",
+          "title": "Avionics technician",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28842725W",
+          "title": "Avionics Technician",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16589114W",
+          "title": "Dolphins",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28847149W",
+          "title": "Elephants",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16531626W",
+          "title": "From bats to radar",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28842726W",
+          "title": "From Bats to... Radar",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16531615W",
+          "title": "From birds to aircraft",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28845775W",
+          "title": "From Birds to... Aircraft",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16531620W",
+          "title": "From thistle burrs to Velcro",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28847150W",
+          "title": "From Thistle Burrs to... Velcro",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16531621W",
+          "title": "From woodpeckers to helmets",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28847156W",
+          "title": "From Woodpeckers to... Helmets",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16298232W",
+          "title": "Gettysburg",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28841149W",
+          "title": "Giraffes",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16490031W",
+          "title": "Information systems technician",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28841150W",
+          "title": "Information Systems Technician",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16142154W",
+          "title": "Monkeys",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28845776W",
+          "title": "Polar Bears",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL28841152W",
+          "title": "Special Ops",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL15917409W",
+          "title": "The Persian Gulf War",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL16589118W",
+          "title": "World War I",
+          "publication_years": [
+            2012
+          ],
+          "first_publication_year": 2012
+        },
+        {
+          "work_id": "OL23284720W",
+          "title": "Adjectives",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28817119W",
+          "title": "Adjectives",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17894599W",
+          "title": "Adverbs",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28817117W",
+          "title": "Adverbs",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17906756W",
+          "title": "Bill and Melinda Gates",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21239546W",
+          "title": "Climate scientist",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28839467W",
+          "title": "Climate Scientist",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL39178662W",
+          "title": "Climate Scientist",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21245537W",
+          "title": "Diplodocus",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28035670W",
+          "title": "Diplodocus",
+          "publication_years": [
+            2013,
+            2014
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28814290W",
+          "title": "Diplodocus",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28816541W",
+          "title": "Drills",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL16490032W",
+          "title": "Elephants",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL16490035W",
+          "title": "Giraffes",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17903256W",
+          "title": "Great white sharks",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28065377W",
+          "title": "Hammers",
+          "publication_years": [
+            2013,
+            2014
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21258156W",
+          "title": "Henry Ford",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL20901857W",
+          "title": "Hydrologist",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28847147W",
+          "title": "Hydrologist",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28813703W",
+          "title": "Ichthyosaur",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL23283673W",
+          "title": "Nouns",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28065360W",
+          "title": "Nouns",
+          "publication_years": [
+            2013,
+            2014
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17896458W",
+          "title": "Owls",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL16509559W",
+          "title": "Polar bears",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28065385W",
+          "title": "Screwdrivers",
+          "publication_years": [
+            2013,
+            2014
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21245538W",
+          "title": "Spinosaurus",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28035671W",
+          "title": "Spinosaurus",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28817681W",
+          "title": "Spinosaurus",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL20907971W",
+          "title": "Steve Jobs",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL19353953W",
+          "title": "Steve Jobs (True Books)",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL19354046W",
+          "title": "Steve Jobs (True Books: Biographies)",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL20372262W",
+          "title": "The French Revolution",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17906576W",
+          "title": "The Gettysburg address",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL19968247W",
+          "title": "The superstorm hurricane Sandy",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL23285823W",
+          "title": "Verbs",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28065390W",
+          "title": "Verbs",
+          "publication_years": [
+            2013,
+            2014
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL21785712W",
+          "title": "Wolf Spiders",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL27442626W",
+          "title": "Wolf Spiders",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL17933473W",
+          "title": "Working dogs",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28817683W",
+          "title": "Wrenches",
+          "publication_years": [
+            2013
+          ],
+          "first_publication_year": 2013
+        },
+        {
+          "work_id": "OL28038731W",
+          "title": "Adjectives",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038628W",
+          "title": "Adverbs",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038681W",
+          "title": "Aircraft Pilot",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21796116W",
+          "title": "Andrew Luck",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21269837W",
+          "title": "Animation",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL35673799W",
+          "title": "Animation",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL39186097W",
+          "title": "Anteaters",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038779W",
+          "title": "Avionics Technician",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL17887483W",
+          "title": "Bill Clinton",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21796112W",
+          "title": "Blake Griffin",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038849W",
+          "title": "Chef",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20340209W",
+          "title": "Chipmunks",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21797217W",
+          "title": "Chipmunks",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20340286W",
+          "title": "Cornerstones of Freedom",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL23282620W",
+          "title": "Drills",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038743W",
+          "title": "Drills",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038733W",
+          "title": "Elephants",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28065398W",
+          "title": "Elephants",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28845310W",
+          "title": "French Revolution",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038590W",
+          "title": "From Bats to... Radar",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038814W",
+          "title": "From Birds to... Aircraft",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038598W",
+          "title": "From Butterfly Wings to Display Technology",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL23310845W",
+          "title": "From butterfly wings to... display technology",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038648W",
+          "title": "From Thistle Burrs to... Velcro",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038780W",
+          "title": "From Woodpeckers to... Helmets",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL34358084W",
+          "title": "Gettysburg Address",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038589W",
+          "title": "Giraffes",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL23282615W",
+          "title": "Hammers",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038596W",
+          "title": "Hammers",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28838907W",
+          "title": "Henry Ford",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28838894W",
+          "title": "Hunt for Bin Laden",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038632W",
+          "title": "Hydrologist",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL17860911W",
+          "title": "Ichthyosaur",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038712W",
+          "title": "Ichthyosaur",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038715W",
+          "title": "Information Systems Technician",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21796134W",
+          "title": "Lebron James",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20260766W",
+          "title": "Nature's Children",
+          "publication_years": [
+            2014,
+            2016
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038732W",
+          "title": "Nouns",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038581W",
+          "title": "Polar Bears",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28843803W",
+          "title": "Race Cars",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL17882524W",
+          "title": "Red wolves",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL23282629W",
+          "title": "Screwdrivers",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038659W",
+          "title": "Screwdrivers",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL20340216W",
+          "title": "Seals",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21263103W",
+          "title": "Seals",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038604W",
+          "title": "Special Ops",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038816W",
+          "title": "Spinosaurus",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL17879600W",
+          "title": "The hunt for Bin Laden",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038710W",
+          "title": "Verbs",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038813W",
+          "title": "What Do They Do? Doctors",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038802W",
+          "title": "What Do They Do? Veterinarians",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038748W",
+          "title": "What Does It Do? Ambulance",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038820W",
+          "title": "What Does It Do? Fire Truck",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28065405W",
+          "title": "What Does It Do? Tractor",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL23282636W",
+          "title": "Wrenches",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL28038770W",
+          "title": "Wrenches",
+          "publication_years": [
+            2014
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL21292885W",
+          "title": "Aardvarks",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL31753143W",
+          "title": "Aardvarks",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21806858W",
+          "title": "Abraham Lincoln",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21806857W",
+          "title": "Andrew Jackson",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28834865W",
+          "title": "Animal Predators",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20808006W",
+          "title": "Anna Karenine",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL17879573W",
+          "title": "Anteaters",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20007762W",
+          "title": "Apps",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28846659W",
+          "title": "Apps",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20101784W",
+          "title": "Apps: From Concept to Consumer (Calling All Innovators: a Career for You)",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20292872W",
+          "title": "Brachiosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28040002W",
+          "title": "Brachiosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28823569W",
+          "title": "Brachiosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21296009W",
+          "title": "Cesar Chavez",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL25387423W",
+          "title": "Cesar Chavez",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28840640W",
+          "title": "Cesar Chavez",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20495675W",
+          "title": "Coelophysis",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28040003W",
+          "title": "Coelophysis",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28822832W",
+          "title": "Coelophysis",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20495653W",
+          "title": "Composting at School",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28040226W",
+          "title": "Composting at School",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28818259W",
+          "title": "Composting at School",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21808595W",
+          "title": "Franklin D. Roosevelt",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21290296W",
+          "title": "Frederick Douglass",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL24313769W",
+          "title": "Frederick Douglass",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28840717W",
+          "title": "Frederick Douglass",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21806859W",
+          "title": "George Washington",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21287031W",
+          "title": "Hedgehogs",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21810629W",
+          "title": "Hedgehogs",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21283815W",
+          "title": "Jackie Robinson",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21806855W",
+          "title": "James Madison",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL39189813W",
+          "title": "James Madison",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21806856W",
+          "title": "John Adams",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21283112W",
+          "title": "Martin Luther King Jr",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28831405W",
+          "title": "Martin Luther King Jr",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL18373056W",
+          "title": "Martin Luther King Jr. (ATrue Book)",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21293402W",
+          "title": "Moose",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL24412330W",
+          "title": "Moose",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21807332W",
+          "title": "Peyton Manning",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL20292859W",
+          "title": "Plateosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28040004W",
+          "title": "Plateosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL28819867W",
+          "title": "Plateosaurus",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL18185819W",
+          "title": "Race cars",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21279718W",
+          "title": "Rattlesnakes",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21805754W",
+          "title": "Rattlesnakes",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21273195W",
+          "title": "Sloths",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21623226W",
+          "title": "Theodore Roosevelt",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL39182370W",
+          "title": "Theodore Roosevelt",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL21807338W",
+          "title": "Thomas Jefferson",
+          "publication_years": [
+            2015
+          ],
+          "first_publication_year": 2015
+        },
+        {
+          "work_id": "OL22318195W",
+          "title": "African Savanna",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL28041537W",
+          "title": "African Savanna",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20032853W",
+          "title": "Anacondas",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20104857W",
+          "title": "Anacondas (Nature's Children)",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20911318W",
+          "title": "Animal predators",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21822546W",
+          "title": "Ants",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL19350086W",
+          "title": "Ants (Nature's Children)",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21298189W",
+          "title": "Hippopotamuses",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21285716W",
+          "title": "Hummingbirds",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20218480W",
+          "title": "If You Were a Kid",
+          "publication_years": [
+            2016,
+            2017
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20260777W",
+          "title": "If You Were a Kid on the Oregon Trail",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL25386743W",
+          "title": "If You Were a Kid on the Oregon Trail",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL28848183W",
+          "title": "If You Were a Kid on the Oregon Trail",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20032863W",
+          "title": "Koalas",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL19914847W",
+          "title": "Koalas (Nature's Children)",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20260798W",
+          "title": "Lemurs",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21288904W",
+          "title": "Lemurs",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20033008W",
+          "title": "Meerkats",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL17896334W",
+          "title": "Monarch butterflies",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20260775W",
+          "title": "Rabbits",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21822560W",
+          "title": "Rabbits",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21274133W",
+          "title": "Rats",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL39178671W",
+          "title": "Rats",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20261349W",
+          "title": "Red Pandas",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20255383W",
+          "title": "Sports Medicine",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21297693W",
+          "title": "Sports Medicine",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL28843854W",
+          "title": "Sports Medicine",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL20032868W",
+          "title": "Vultures",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL21309267W",
+          "title": "Alaska",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL25135408W",
+          "title": "Artificial Intelligence",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28045003W",
+          "title": "Artificial Intelligence",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28828757W",
+          "title": "Artificial Intelligence",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21316989W",
+          "title": "Grand Canyon National Park",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28842247W",
+          "title": "Grand Canyon National Park",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21304948W",
+          "title": "Great Smoky Mountains National Park",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28842157W",
+          "title": "Great Smoky Mountains National Park",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20045103W",
+          "title": "Hippopotamuses",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL19748803W",
+          "title": "If you were a kid aboard the Titanic",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28846778W",
+          "title": "If You Were a Kid Aboard the Titanic",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL39186013W",
+          "title": "If You Were a Kid Aboard the Titanic",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20218868W",
+          "title": "If You Were a Kid Discovering Dinosaurs",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21329076W",
+          "title": "If You Were a Kid Discovering Dinosaurs",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28845260W",
+          "title": "If You Were a Kid Discovering Dinosaurs",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL18021944W",
+          "title": "If You Were A Kid Docking At The International Space Station",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20218982W",
+          "title": "If You Were a Kid Docking at the International Space Station",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28849364W",
+          "title": "If You Were a Kid Docking at the International Space Station",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20218396W",
+          "title": "If You Were a Kid In a Medieval Castle",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28840691W",
+          "title": "If You Were a Kid in a Medieval Castle",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL20218992W",
+          "title": "If You Were a Kid Surviving a Hurricane",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21329058W",
+          "title": "If You Were a Kid Surviving a Hurricane",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28848021W",
+          "title": "If You Were a Kid Surviving a Hurricane",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21300838W",
+          "title": "Illinois",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28769315W",
+          "title": "Illinois",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21309587W",
+          "title": "Michigan",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL24377481W",
+          "title": "Minecraft",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28818825W",
+          "title": "Minecraft",
+          "publication_years": [
+            2017,
+            2018
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL33752253W",
+          "title": "Minecraft",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL31325635W",
+          "title": "Minecraft Guide to Animals (21st Century Skills Innovation Library: Unofficial Guides)",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL31390347W",
+          "title": "Minecraft Guide to Building (21st Century Skills Innovation Library",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21299368W",
+          "title": "Muhammad Ali",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28845362W",
+          "title": "Muhammad Ali",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL19746239W",
+          "title": "Red pandas",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28045015W",
+          "title": "Robots",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28827438W",
+          "title": "Robots",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL21309545W",
+          "title": "Texas",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28837295W",
+          "title": "Texas",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28045059W",
+          "title": "Virtual Reality",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28826835W",
+          "title": "Virtual Reality",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL28048311W",
+          "title": "Animals in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28826420W",
+          "title": "Animals in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21335690W",
+          "title": "Arizona",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048340W",
+          "title": "Building in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28827653W",
+          "title": "Building in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL31505380W",
+          "title": "Building in Minecraft (Unofficial Guides Junior)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580196W",
+          "title": "Careers in Artificial Intelligence",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580197W",
+          "title": "Careers in Drone Technology",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL24862339W",
+          "title": "Careers in Robot Technology",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580174W",
+          "title": "Careers in Virtual Reality Technology",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580199W",
+          "title": "Combat in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048322W",
+          "title": "Combat in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28828982W",
+          "title": "Combat in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580198W",
+          "title": "Enchanting and Potions in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20642202W",
+          "title": "Fortnite. Weapons",
+          "publication_years": [
+            2018,
+            2019
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21302377W",
+          "title": "Grand Teton",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048265W",
+          "title": "How Minecraft Was Made",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28827657W",
+          "title": "How Minecraft Was Made",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL34707574W",
+          "title": "How Minecraft Was Made (Unofficial Guides Junior)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20176463W",
+          "title": "If You Were a Kid at the Iditarod",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20176451W",
+          "title": "If You Were a Kid During the California Gold Rush",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21340336W",
+          "title": "Kansas",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28923070W",
+          "title": "Kansas (a True Book: My United States)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580201W",
+          "title": "Minecon",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048298W",
+          "title": "Minecon",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28826419W",
+          "title": "Minecon",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL20580200W",
+          "title": "Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL25892375W",
+          "title": "Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048295W",
+          "title": "Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048327W",
+          "title": "Mining and Farming in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28828328W",
+          "title": "Mining and Farming in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21353251W",
+          "title": "Montana",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21322414W",
+          "title": "Nevada",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28853878W",
+          "title": "Nevada (a True Book: My United States)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21340061W",
+          "title": "Oregon",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28853897W",
+          "title": "Oregon (a True Book: My United States)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048332W",
+          "title": "Redstone and Transportation in Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28048317W",
+          "title": "Starter Guide to Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28828974W",
+          "title": "Starter Guide to Minecraft",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL34707571W",
+          "title": "Starter Guide to Minecraft (Unofficial Guides Junior)",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL21340656W",
+          "title": "Utah",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL24461321W",
+          "title": "Utah",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL19719441W",
+          "title": "Virtual reality",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL28572290W",
+          "title": "Virtual Reality",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL39187595W",
+          "title": "Animals in Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20516053W",
+          "title": "Attending Minecon",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28049798W",
+          "title": "Attending MINECON",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28825251W",
+          "title": "Attending MINECON",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL39185689W",
+          "title": "Building in Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL24831580W",
+          "title": "Fortnite",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28050022W",
+          "title": "Fortnite",
+          "publication_years": [
+            2019,
+            2020
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28825380W",
+          "title": "Fortnite",
+          "publication_years": [
+            2019,
+            2020
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL31685412W",
+          "title": "Fortnite",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL31658453W",
+          "title": "Fortnite Beginner's Guide (21st Century Skills Innovation Library: Unofficial Guides)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL31499056W",
+          "title": "Fortnite Combat (21st Century Skills Innovation Library: Unofficial Guides)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20642204W",
+          "title": "Fortnite. Beginner's guide",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20642201W",
+          "title": "Fortnite. Building",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20642199W",
+          "title": "Fortnite. Combat",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20642200W",
+          "title": "Fortnite. Healing items and potions",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20642207W",
+          "title": "Fortnite. Scavenging",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL39187667W",
+          "title": "How Minecraft Was Made",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28050035W",
+          "title": "Making of Fortnite",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28827956W",
+          "title": "Making of Fortnite",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL42548846W",
+          "title": "Making of Fortnite",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28049819W",
+          "title": "MMORPGs in Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28825901W",
+          "title": "MMORPGs in Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL34707620W",
+          "title": "MMORPGS in Minecraft (21st Century Skills Innovation Library: Unofficial Guides Junior)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20516052W",
+          "title": "Playing Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28049811W",
+          "title": "Playing Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28827182W",
+          "title": "Playing Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL21345889W",
+          "title": "Posting on Social Media",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL19350084W",
+          "title": "Posting on Social Media (True Books: Get Ready to Code)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL27634161W",
+          "title": "Revolutionary War (Cornerstones of Freedom)",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL21363443W",
+          "title": "Sound",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL39178437W",
+          "title": "Starter Guide to Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL20516054W",
+          "title": "Virtual Reality and Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28049793W",
+          "title": "Virtual Reality and Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL28825902W",
+          "title": "Virtual Reality and Minecraft",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL21334086W",
+          "title": "Why We Need Plants",
+          "publication_years": [
+            2019
+          ],
+          "first_publication_year": 2019
+        },
+        {
+          "work_id": "OL21872697W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL24539079W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570101W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28051302W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28830738W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836695W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL39180060W",
+          "title": "Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893282W",
+          "title": "Building in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28837972W",
+          "title": "Building in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893292W",
+          "title": "Building in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836880W",
+          "title": "Building in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL36706228W",
+          "title": "Building in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22164044W",
+          "title": "Careers in Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26574654W",
+          "title": "Careers in Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836883W",
+          "title": "Careers in Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893288W",
+          "title": "Characters in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28834625W",
+          "title": "Characters in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893299W",
+          "title": "Coding and Scripting in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28834630W",
+          "title": "Coding and Scripting in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL36706238W",
+          "title": "Coding and Scripting in Roblox Studio",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893280W",
+          "title": "Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22162265W",
+          "title": "Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570805W",
+          "title": "Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28833481W",
+          "title": "Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28837968W",
+          "title": "Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570795W",
+          "title": "Esports LIVE (Set)",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28837970W",
+          "title": "Esports LIVE (Set)",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22158532W",
+          "title": "Ethics and Legal Problems",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26572735W",
+          "title": "Ethics and Legal Problems",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28833480W",
+          "title": "Ethics and Legal Problems",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL20696091W",
+          "title": "Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570095W",
+          "title": "Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28830739W",
+          "title": "Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28837808W",
+          "title": "Fortnite",
+          "publication_years": [
+            2020,
+            2022
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL20696106W",
+          "title": "Fortnite Creative Mode",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL20696099W",
+          "title": "Fortnite World Cup",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893291W",
+          "title": "Fortnite's Island",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28829699W",
+          "title": "Fortnite's Island",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL20696089W",
+          "title": "Fortnite. Guide to the island",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893300W",
+          "title": "Games and Genres in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL24871446W",
+          "title": "Games and Genres in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28832209W",
+          "title": "Games and Genres in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893287W",
+          "title": "Healing Items and Potions in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28830986W",
+          "title": "Healing Items and Potions in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22162264W",
+          "title": "History of Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570789W",
+          "title": "History of Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28830981W",
+          "title": "History of Esports",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893296W",
+          "title": "How Fortnite Was Made",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836887W",
+          "title": "How Fortnite Was Made",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893294W",
+          "title": "How Roblox Was Made",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28833478W",
+          "title": "How Roblox Was Made",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22161324W",
+          "title": "Influencers and Streaming",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26576351W",
+          "title": "Influencers and Streaming",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28833483W",
+          "title": "Influencers and Streaming",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570089W",
+          "title": "Making of Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836691W",
+          "title": "Making of Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL39182497W",
+          "title": "Making of Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893293W",
+          "title": "Online Safety in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28829694W",
+          "title": "Online Safety in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893289W",
+          "title": "Playing Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836885W",
+          "title": "Playing Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893303W",
+          "title": "Playing Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28829701W",
+          "title": "Playing Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL22161326W",
+          "title": "Professional Esports Leagues",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570807W",
+          "title": "Professional Esports Leagues",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836881W",
+          "title": "Professional Esports Leagues",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893284W",
+          "title": "Scavenging in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28835764W",
+          "title": "Scavenging in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893286W",
+          "title": "Skins in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28836878W",
+          "title": "Skins in Fortnite",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25405025W",
+          "title": "The Making of Apex Legends",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL26570797W",
+          "title": "Unofficial Guides Junior (Set)",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL21893281W",
+          "title": "Using Robux in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL28834622W",
+          "title": "Using Robux in Roblox",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL25471486W",
+          "title": "Among Us",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813858W",
+          "title": "Among Us",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28831760W",
+          "title": "Among Us",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25451981W",
+          "title": "Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907803W",
+          "title": "Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813833W",
+          "title": "Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28830484W",
+          "title": "Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28836470W",
+          "title": "Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26807931W",
+          "title": "Battling in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28055473W",
+          "title": "Battling in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28831518W",
+          "title": "Battling in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25215369W",
+          "title": "Blacksmith",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907811W",
+          "title": "Blacksmith",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28835346W",
+          "title": "Blacksmith",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28838657W",
+          "title": "Blacksmith",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39180397W",
+          "title": "Building in Fortnite",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL24683254W",
+          "title": "Cheese Maker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907813W",
+          "title": "Cheese Maker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28830477W",
+          "title": "Cheese Maker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26807930W",
+          "title": "Collecting and Trading in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28056391W",
+          "title": "Collecting and Trading in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28838487W",
+          "title": "Collecting and Trading in Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25477618W",
+          "title": "Fall Guys",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813846W",
+          "title": "Fall Guys",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28835350W",
+          "title": "Fall Guys",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25465294W",
+          "title": "Florist",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907815W",
+          "title": "Florist",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813865W",
+          "title": "Florist",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28836477W",
+          "title": "Florist",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25451983W",
+          "title": "Glass Blower",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907804W",
+          "title": "Glass Blower",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813849W",
+          "title": "Glass Blower",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28831759W",
+          "title": "Glass Blower",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26807932W",
+          "title": "How Pokémon GO Was Made",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28056390W",
+          "title": "How Pokémon GO Was Made",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28836289W",
+          "title": "How Pokémon GO Was Made",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25471495W",
+          "title": "Leatherworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28831754W",
+          "title": "Leatherworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28838649W",
+          "title": "Leatherworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25477609W",
+          "title": "Makers and Artisans (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28830483W",
+          "title": "Makers and Artisans (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28835349W",
+          "title": "Makers and Artisans (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25471483W",
+          "title": "Making of Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813840W",
+          "title": "Making of Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28838652W",
+          "title": "Making of Animal Crossing",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL24779064W",
+          "title": "Pastry Chef",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907801W",
+          "title": "Pastry Chef",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813843W",
+          "title": "Pastry Chef",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28838654W",
+          "title": "Pastry Chef",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25893457W",
+          "title": "Playing Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26807933W",
+          "title": "Playing Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28837414W",
+          "title": "Playing Pokémon GO",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25483331W",
+          "title": "Potter",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813856W",
+          "title": "Potter",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28830481W",
+          "title": "Potter",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25444744W",
+          "title": "Unofficial Guides (Set)",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL21936837W",
+          "title": "Unofficial Guides Junior (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28837409W",
+          "title": "Unofficial Guides Junior (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25471493W",
+          "title": "Woodworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25907819W",
+          "title": "Woodworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26813864W",
+          "title": "Woodworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28836463W",
+          "title": "Woodworker",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25550155W",
+          "title": "Building a Gaming PC",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28843892W",
+          "title": "Building a Gaming PC",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL27560713W",
+          "title": "Fortnite",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28843957W",
+          "title": "Fortnite",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550085W",
+          "title": "History of PC Gaming",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28849557W",
+          "title": "History of PC Gaming",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550146W",
+          "title": "Legend of Zelda",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28843888W",
+          "title": "Legend of Zelda : Breath of the Wild",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550093W",
+          "title": "Maintaining and Upgrading a Gaming PC",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28842337W",
+          "title": "Maintaining and Upgrading a Gaming PC",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550096W",
+          "title": "Mario Kart",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28846848W",
+          "title": "Mario Kart",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL27053193W",
+          "title": "Minecraft Dungeons",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL27053196W",
+          "title": "Minecraft Dungeons",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28839058W",
+          "title": "Minecraft Dungeons",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28846902W",
+          "title": "Minecraft Dungeons",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550149W",
+          "title": "PC Gaming",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28845413W",
+          "title": "PC Gaming",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550060W",
+          "title": "Super Mario Party",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28849556W",
+          "title": "Super Mario Party",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL25550035W",
+          "title": "Super Smash Bros.",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28845419W",
+          "title": "Super Smash Bros.",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL27560761W",
+          "title": "Unofficial Guides (Set)",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28846904W",
+          "title": "Unofficial Guides (Set)",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39187713W",
+          "title": "Call of Duty",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34485976W",
+          "title": "Call of Duty Warzone",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34485895W",
+          "title": "Discover the Diplodocus",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34496165W",
+          "title": "League of Legends",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39189731W",
+          "title": "League of Legends",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34496159W",
+          "title": "Our Prehistoric World",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34485983W",
+          "title": "Overwatch",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39189770W",
+          "title": "Overwatch",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39180685W",
+          "title": "Pokemon",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34491145W",
+          "title": "Pokémon",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34491171W",
+          "title": "Rocket League",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39180642W",
+          "title": "Rocket League",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34485990W",
+          "title": "Streaming",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39185738W",
+          "title": "Streaming",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL34496164W",
+          "title": "Unofficial Guides (Set)",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37887375W",
+          "title": "AI",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37883308W",
+          "title": "AI in the Workplace",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881791W",
+          "title": "Discover the Brachiosaurus",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37883302W",
+          "title": "Discover the Coelophysis",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37883304W",
+          "title": "Discover the Coelophysis",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37884713W",
+          "title": "Discover the Ichthyosaur",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881790W",
+          "title": "Discover the Plateosaurus",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37884711W",
+          "title": "Discover the Spinosaurus",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37881764W",
+          "title": "Downside of AI",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37873232W",
+          "title": "Starter Guide to among Us",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38030071W",
+          "title": "Starter Guide to among Us",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37873228W",
+          "title": "Starter Guide to Animal Crossing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38027996W",
+          "title": "Starter Guide to Animal Crossing",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37871134W",
+          "title": "Starter Guide to Mario Kart",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38028441W",
+          "title": "Starter Guide to Mario Kart",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39184523W",
+          "title": "Starter Guide to Pokemon",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37875190W",
+          "title": "Starter Guide to Pokémon",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37875185W",
+          "title": "Starter Guide to Rocket League",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39176018W",
+          "title": "Starter Guide to Rocket League",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37867341W",
+          "title": "Starter Guide to Super Mario Party",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37935291W",
+          "title": "Starter Guide to Super Mario Party",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37874248W",
+          "title": "Starter Guide to Super Smash Bros",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39184084W",
+          "title": "Starter Guide to Super Smash Bros",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37873226W",
+          "title": "Starter Guide to the Legend of Zelda",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38027956W",
+          "title": "Starter Guide to the Legend of Zelda",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37886049W",
+          "title": "Training AI",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37883309W",
+          "title": "Trouble with Deepfakes",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37883279W",
+          "title": "Uses of AI",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42424076W",
+          "title": "Fortnite",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42425684W",
+          "title": "Genshin Impact",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42427152W",
+          "title": "If You Were a Kid at the March on Washington",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL34008943W",
+          "title": "Animals in Minecraft (21st Century Skills Innovation Library: Unofficial Guides Junior)",
+          "publication_years": [],
+          "first_publication_year": null
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Cherry Lake Publishing",
+      "authors": [
+        {
+          "author_id": "OL7544641A",
+          "author": "Virginia Loh-Hagan",
+          "number_of_books": 998
+        },
+        {
+          "author_id": "OL7771481A",
+          "author": "Jeff Bane",
+          "number_of_books": 403
+        },
+        {
+          "author_id": "OL1387874A",
+          "author": "Cecilia Minden",
+          "number_of_books": 399
+        },
+        {
+          "author_id": "OL6758573A",
+          "author": "Josh Gregory",
+          "number_of_books": 335
+        },
+        {
+          "author_id": "OL2775841A",
+          "author": "Katie Marsico",
+          "number_of_books": 299
+        },
+        {
+          "author_id": "OL7345932A",
+          "author": "Joyce Markovics",
+          "number_of_books": 178
+        },
+        {
+          "author_id": "OL1389241A",
+          "author": "Tamra Orr",
+          "number_of_books": 129
+        },
+        {
+          "author_id": "OL7529239A",
+          "author": "Samantha Bell",
+          "number_of_books": 128
+        },
+        {
+          "author_id": "OL578318A",
+          "author": "Susan Heinrichs Gray",
+          "number_of_books": 127
+        },
+        {
+          "author_id": "OL7771488A",
+          "author": "Julie Knutson",
+          "number_of_books": 123
+        },
+        {
+          "author_id": "OL5507363A",
+          "author": "Martin Gitlin",
+          "number_of_books": 109
+        },
+        {
+          "author_id": "OL221873A",
+          "author": "Wil Mara",
+          "number_of_books": 107
+        },
+        {
+          "author_id": "OL1345851A",
+          "author": "Jennifer Colby",
+          "number_of_books": 104
+        },
+        {
+          "author_id": "OL1430521A",
+          "author": "Kathleen Petelinsek",
+          "number_of_books": 97
+        },
+        {
+          "author_id": "OL7771479A",
+          "author": "Czeena Devera",
+          "number_of_books": 94
+        },
+        {
+          "author_id": "OL2775845A",
+          "author": "Tamra B. Orr",
+          "number_of_books": 92
+        },
+        {
+          "author_id": "OL20981A",
+          "author": "Dana Meachen Rau",
+          "number_of_books": 91
+        },
+        {
+          "author_id": "OL3122743A",
+          "author": "Ellen Labrecque",
+          "number_of_books": 89
+        },
+        {
+          "author_id": "OL7800328A",
+          "author": "Diane Lindsey Reeves",
+          "number_of_books": 86
+        },
+        {
+          "author_id": "OL3118709A",
+          "author": "Kristin Fontichiaro",
+          "number_of_books": 60
+        },
+        {
+          "author_id": "OL26377A",
+          "author": "Lucia Raatma",
+          "number_of_books": 59
+        },
+        {
+          "author_id": "OL7904576A",
+          "author": "Katlin Sarantou",
+          "number_of_books": 56
+        },
+        {
+          "author_id": "OL9630062A",
+          "author": "Lauren McCullough",
+          "number_of_books": 54
+        },
+        {
+          "author_id": "OL1388137A",
+          "author": "Barbara A. Somervill",
+          "number_of_books": 53
+        },
+        {
+          "author_id": "OL8365781A",
+          "author": "Julia Jaske",
+          "number_of_books": 53
+        },
+        {
+          "author_id": "OL8337703A",
+          "author": "Brooke Rowe",
+          "number_of_books": 52
+        },
+        {
+          "author_id": "OL3928274A",
+          "author": "Dustin Evans",
+          "number_of_books": 47
+        },
+        {
+          "author_id": "OL12472308A",
+          "author": "Elizabeth Scully",
+          "number_of_books": 44
+        },
+        {
+          "author_id": "OL5018892A",
+          "author": "Katie Marsico",
+          "number_of_books": 41
+        },
+        {
+          "author_id": "OL6992242A",
+          "author": "Mari Bolte",
+          "number_of_books": 40
+        },
+        {
+          "author_id": "OL7456247A",
+          "author": "Rebecca Felix",
+          "number_of_books": 40
+        },
+        {
+          "author_id": "OL3312539A",
+          "author": "Jason M. Burns",
+          "number_of_books": 38
+        },
+        {
+          "author_id": "OL7904577A",
+          "author": "Rachael McLean",
+          "number_of_books": 38
+        },
+        {
+          "author_id": "OL6472330A",
+          "author": "Matt Mullins",
+          "number_of_books": 36
+        },
+        {
+          "author_id": "OL7662505A",
+          "author": "Becky Down",
+          "number_of_books": 35
+        },
+        {
+          "author_id": "OL10459563A",
+          "author": "Timothy Cap",
+          "number_of_books": 35
+        },
+        {
+          "author_id": "OL10790447A",
+          "author": "Amanda Gebhardt",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL8536472A",
+          "author": "Emma E. Haldy",
+          "number_of_books": 32
+        },
+        {
+          "author_id": "OL7771485A",
+          "author": "Kate Roth",
+          "number_of_books": 31
+        },
+        {
+          "author_id": "OL7756443A",
+          "author": "Meeg Pincus",
+          "number_of_books": 27
+        },
+        {
+          "author_id": "OL7413822A",
+          "author": "Joseph Midthun",
+          "number_of_books": 26
+        },
+        {
+          "author_id": "OL5348082A",
+          "author": "Kevin Cunningham",
+          "number_of_books": 26
+        },
+        {
+          "author_id": "OL6270332A",
+          "author": "Samuel Hiti",
+          "number_of_books": 26
+        },
+        {
+          "author_id": "OL7332802A",
+          "author": "Emily Rose",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL8386430A",
+          "author": "Kelisa Wing",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL19654A",
+          "author": "Nancy Robinson Masters",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL3530876A",
+          "author": "Nel Yomtov",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL7704285A",
+          "author": "Tina Finn",
+          "number_of_books": 25
+        },
+        {
+          "author_id": "OL8536473A",
+          "author": "Felicia Macheske",
+          "number_of_books": 24
+        },
+        {
+          "author_id": "OL7689967A",
+          "author": "Kelly Calhoun",
+          "number_of_books": 24
+        },
+        {
+          "author_id": "OL3606944A",
+          "author": "Laura Gomez",
+          "number_of_books": 23
+        },
+        {
+          "author_id": "OL8122560A",
+          "author": "Leo Trinidad",
+          "number_of_books": 23
+        },
+        {
+          "author_id": "OL3481703A",
+          "author": "Adam Weber",
+          "number_of_books": 22
+        },
+        {
+          "author_id": "OL7904578A",
+          "author": "Carol Herring",
+          "number_of_books": 22
+        },
+        {
+          "author_id": "OL8078456A",
+          "author": "Sam Loman",
+          "number_of_books": 22
+        },
+        {
+          "author_id": "OL6762779A",
+          "author": "Jennifer Zeiger",
+          "number_of_books": 21
+        },
+        {
+          "author_id": "OL1515234A",
+          "author": "Vicky Franchino",
+          "number_of_books": 20
+        },
+        {
+          "author_id": "OL8152019A",
+          "author": "Tamara Ryan",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL7420707A",
+          "author": "Anna Jones",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL8474858A",
+          "author": "Jared Sams",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL5152350A",
+          "author": "Julie K. Lundgren",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL7162704A",
+          "author": "Rebecca Felix",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL6713985A",
+          "author": "Ann Truesdell",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL10677122A",
+          "author": "AnneMarie McClain",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL10677121A",
+          "author": "Lacey Hilliard",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL7653814A",
+          "author": "Helen Foster James",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL7340826A",
+          "author": "Jason Burns",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL7537037A",
+          "author": "Stephanie Feldstein",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL4453358A",
+          "author": "Christina Hill",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL7546329A",
+          "author": "Jenna Lee Gleisner",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL9618293A",
+          "author": "Lucy Neale",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL7771490A",
+          "author": "Adam Hellebuyck",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL2360494A",
+          "author": "Green, Robert",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL10677119A",
+          "author": "Kevin Winn",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL8363866A",
+          "author": "Leah Kaminski",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL7037325A",
+          "author": "Matt Chandler",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL7800329A",
+          "author": "Melissa Sherman Pearl",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL10677118A",
+          "author": "Nadia Gunawan",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL12472306A",
+          "author": "Renata García",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL12472296A",
+          "author": "Brenda Perez Mendoza",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL2764525A",
+          "author": "Graham Ross",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL10460968A",
+          "author": "Kevin M. Connolly",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL7771480A",
+          "author": "Sara Spiller",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL7000515A",
+          "author": "Adrienne Matteson",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7601770A",
+          "author": "Colleen Van Lent",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL1477134A",
+          "author": "Frank Murphy",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7800326A",
+          "author": "Virginia Loh-Hagan Edd",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7536718A",
+          "author": "Izzi Howell",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7616045A",
+          "author": "Jennifer Colby",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL9652899A",
+          "author": "June Thiele",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL28005A",
+          "author": "Linda Crotta Brennan",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7802587A",
+          "author": "Renae Gilles",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL6591352A",
+          "author": "Steve Evans",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL4954625A",
+          "author": "Steven Abrams",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL9654651A",
+          "author": "Tonya Walker",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7771494A",
+          "author": "Amber Lovett",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL21377A",
+          "author": "Charnan Simon",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL3257762A",
+          "author": "David A. Sherman",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL12480608A",
+          "author": "Eduardo Marticorena",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL6806597A",
+          "author": "Gil Conrad",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL13617182A",
+          "author": "Heather Bruegl",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL1412215A",
+          "author": "Heather Williams",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL8474812A",
+          "author": "Jake Nelson",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL10909099A",
+          "author": "Joseph Hatch",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL3876263A",
+          "author": "Josh Anderson",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL13618295A",
+          "author": "Katie Buckley",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL9613204A",
+          "author": "Kelsey Collings",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7800330A",
+          "author": "Kristin J. Russo",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL6575225A",
+          "author": "Nelson Yomtov",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL3875312A",
+          "author": "Olivia Williams",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL1389938A",
+          "author": "Pam Rosenberg",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL8386431A",
+          "author": "Shannon Stocker",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL9564447A",
+          "author": "Stephanie Loureiro",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL9342330A",
+          "author": "Turner Lange",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL10304713A",
+          "author": "V. C. Thompson",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL6609956A",
+          "author": "Ariel Kazunas",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL9320785A",
+          "author": "Connie Hansen",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL1389457A",
+          "author": "Joe Rhatigan",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL9290222A",
+          "author": "Laura Deimel",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL1921622A",
+          "author": "Ruth Bennett",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL10457266A",
+          "author": "Ryan Spaude",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL1429830A",
+          "author": "Sophie Lockwood",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL6697133A",
+          "author": "Suzy Rabbat",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL10457265A",
+          "author": "Timothy J. Whiteford",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL10677123A",
+          "author": "Alrick A. Brown",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL13533156A",
+          "author": "Andreana Boatta",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL20753A",
+          "author": "Ann Heinrichs",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL1388914A",
+          "author": "Christine Taylor-Butler",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL7116101A",
+          "author": "Daniel Hawkins",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL13204705A",
+          "author": "Echo Elise Gonzalez",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL1430753A",
+          "author": "Judy Young",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL3946456A",
+          "author": "Kathleen Manatt",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL34620A",
+          "author": "Michael Teitelbaum",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL13203711A",
+          "author": "Regina Osweiller",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL7701450A",
+          "author": "Steph Hinton",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL2918532A",
+          "author": "Alexander Lowe",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL9290221A",
+          "author": "Amy Quinn",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL9613205A",
+          "author": "Angela Edmonds",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL2833247A",
+          "author": "Annie Buckley",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL10677120A",
+          "author": "Ashley Dugan",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL580419A",
+          "author": "Barbara Keeler",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL8363542A",
+          "author": "Fleur Bradley",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL10457596A",
+          "author": "Gaetano Capici",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL33325A",
+          "author": "Joanne Mattern",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL9255118A",
+          "author": "Kevin P. Winn",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7484462A",
+          "author": "Lisa Colozza Cocca",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL1391009A",
+          "author": "Michael Shoulders",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL9131889A",
+          "author": "Nicole Evans",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL3875507A",
+          "author": "Petra Brown",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL12472299A",
+          "author": "Phillippa Corcutt",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL12472298A",
+          "author": "Rachael Corcutt",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7421264A",
+          "author": "Sherra G. Edgar",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL2713525A",
+          "author": "Thomas Sawyer",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL2788977A",
+          "author": "World Book",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL3287650A",
+          "author": "Beth Finke",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL241283A",
+          "author": "Darice Bailer",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL1054628A",
+          "author": "Elizabeth Thomas",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL2830897A",
+          "author": "Emily J. Dolbear",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL9149057A",
+          "author": "Emma E Haldy",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL3946455A",
+          "author": "Frank Muschal",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL9111939A",
+          "author": "Hedreich Nichols",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL981897A",
+          "author": "Jim Fitzpatrick",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6393574A",
+          "author": "Judy Alter",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7689871A",
+          "author": "Kathryn Beaton",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL1388138A",
+          "author": "Kevin Cunningham",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7651402A",
+          "author": "Kristy Stark",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7634250A",
+          "author": "Linda Ryden",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL3115602A",
+          "author": "Marcia Amidon Lusted",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8185004A",
+          "author": "Megan Higgins",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL3946457A",
+          "author": "Patricia Hynes",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6713988A",
+          "author": "Phyllis Cornwall",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7608614A",
+          "author": "Rena Hixon",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6463690A",
+          "author": "Thomas Kingsley Troupe",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL506748A",
+          "author": "William D. Adams",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7540246A",
+          "author": "Beth Bence Reinke",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL9625242A",
+          "author": "Christina Hil",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1425547A",
+          "author": "Christine Petersen",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8353311A",
+          "author": "Corey Anderson",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL28460A",
+          "author": "Denise Brennan-Nelson",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1388459A",
+          "author": "Devin Scillian",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2775782A",
+          "author": "Don Rauf",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL9613202A",
+          "author": "Emily Chiarello",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7642055A",
+          "author": "Erin Hawley",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL226785A",
+          "author": "G. S. Prentzas",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL10462528A",
+          "author": "J. E. Skinner",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL231058A",
+          "author": "James M. Flammang",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8537057A",
+          "author": "James Zeiger",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL9219107A",
+          "author": "Joshua Gregory",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8474857A",
+          "author": "Kate Tremaine",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7686849A",
+          "author": "Lauren Coss",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2421471A",
+          "author": "M. Weber",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL6575654A",
+          "author": "Marcia Amidon Lüsted",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL226952A",
+          "author": "Marty Kelley",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL8351897A",
+          "author": "Meghan Gottschall",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL13617183A",
+          "author": "Nakula Patel",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3685459A",
+          "author": "Rob Parkinson",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL5155314A",
+          "author": "Roberta Baxter",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1401317A",
+          "author": "Roberta Baxter",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1681958A",
+          "author": "Ruth Hammond",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7595683A",
+          "author": "Tammy Kennington",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3017884A",
+          "author": "Alex Wolf",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7530250A",
+          "author": "Amy Quinn",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL6546324A",
+          "author": "Carol Hand",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL10737348A",
+          "author": "Christine Taylor-Butler",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL26803A",
+          "author": "Christine Zuchora-Walske",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9569573A",
+          "author": "González, Echo Elise",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1426625A",
+          "author": "Heather Miller",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2733002A",
+          "author": "Julia Vogel",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL6748306A",
+          "author": "Julie Murphy",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7418699A",
+          "author": "Katherine Krieg",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7730815A",
+          "author": "Kelly Milner Halls",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9754091A",
+          "author": "Maxine Lee-Mackie",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7771492A",
+          "author": "Mike Medvinsky",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7048651A",
+          "author": "Nikole Brooks Bethea",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1238708A",
+          "author": "Pam Williams",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7689038A",
+          "author": "Rebecca Felix Rebecca Felix",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7636904A",
+          "author": "Robin Koontz",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7106758A",
+          "author": "Samantha Roslund",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1428525A",
+          "author": "Shirley Smith Duke",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL6781210A",
+          "author": "Susan Hindman",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1601721A",
+          "author": "Tim Bowers",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL539638A",
+          "author": "Trinka Hakes Noble",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9613203A",
+          "author": "Adrienne van der Valk",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7689088A",
+          "author": "Annabelle Tometich",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6984534A",
+          "author": "Annabelle Tometich",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10461517A",
+          "author": "Ben Rearick",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL12472302A",
+          "author": "Ben Trockman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5288488A",
+          "author": "Brian Howell",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL11047844A",
+          "author": "Cassie Meyer",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8474859A",
+          "author": "D. C. London",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2853189A",
+          "author": "Dana Sullivan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2970552A",
+          "author": "David M. Barker",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7604919A",
+          "author": "Dominique A. Didier",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9584936A",
+          "author": "Edward Kolodziej",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8786370A",
+          "author": "Ellen Range",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10672249A",
+          "author": "Erin Fisher",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2466556A",
+          "author": "Fredrik Liljeblad",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2805413A",
+          "author": "Gail B. Stewart",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6569115A",
+          "author": "Gary T. Chmielewski",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5140431A",
+          "author": "Ginger Rue",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10457495A",
+          "author": "Gino Francesconi",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL382200A",
+          "author": "Graeme Davis",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3577690A",
+          "author": "Heather Newman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL454869A",
+          "author": "Helen Foster James",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10142898A",
+          "author": "Jaxon Sydello",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13075938A",
+          "author": "Jeff de la Rosa",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8786369A",
+          "author": "Jeff McHugh",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6827496A",
+          "author": "Jennifer Sattler",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7637041A",
+          "author": "Jim Buckley",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7527911A",
+          "author": "Jo Angela Oehrli",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1011213A",
+          "author": "John Matthews",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6387319A",
+          "author": "John McKinney",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6509920A",
+          "author": "John Nestor",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10142899A",
+          "author": "Jonah Lyon",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7904579A",
+          "author": "Josh Gregory",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4382392A",
+          "author": "Josh Williams",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5487942A",
+          "author": "Julie Green",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2892969A",
+          "author": "K. C. Kelley",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7661262A",
+          "author": "Kayla Harren",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7310661A",
+          "author": "Kelli Hicks",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7800331A",
+          "author": "Kristin J Russo",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7415431A",
+          "author": "Kristin Marciniak",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7525665A",
+          "author": "Lauren Newman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7536731A",
+          "author": "Linda Vander Heyden",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7040226A",
+          "author": "Lisa Colozza Cocca",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6832624A",
+          "author": "Lisa Owings",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8157605A",
+          "author": "Marco Bucci",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6972923A",
+          "author": "Mark Friedman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9379032A",
+          "author": "Marsico Katie",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13078058A",
+          "author": "Maxine Lee-MacKie",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7531669A",
+          "author": "Meg Marquardt",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8143755A",
+          "author": "Michael Gillick",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7771491A",
+          "author": "Michael Medvinsky",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7689943A",
+          "author": "Mike Shoulders",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1429791A",
+          "author": "Monique Vescia",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8327664A",
+          "author": "Page Putnam Miller",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2973048A",
+          "author": "Pamela Williams",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10457282A",
+          "author": "Pat Kummer",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6508345A",
+          "author": "Patricia Newman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1516907A",
+          "author": "Patricia Newman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6938284A",
+          "author": "Patricia Wooster",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7641035A",
+          "author": "Peggy Caravantes",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7617758A",
+          "author": "Rachel A. Bailey",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7687311A",
+          "author": "Rebecca Hirsch",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL24969A",
+          "author": "Robin Michal Koontz",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10457475A",
+          "author": "Sandra Buczynski",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7108019A",
+          "author": "Sara Wilkie",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10457299A",
+          "author": "Sharon Nittinger",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7115166A",
+          "author": "Shauna Masura",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5160001A",
+          "author": "Sheila Griffin Llanas",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3246196A",
+          "author": "Stephanie Shaw",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5071316A",
+          "author": "Stephen Currie",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13619978A",
+          "author": "Susan H. Gray",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1430076A",
+          "author": "Suzanne Slade",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10273366A",
+          "author": "Tata Bobokhidze",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9972919A",
+          "author": "Terence O'Neill",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10304714A",
+          "author": "Tiernan Bertrand-Essington",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10489501A",
+          "author": "Tika Bobokhidze",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1390218A",
+          "author": "Trudi Strain Trueit",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7622799A",
+          "author": "Virginia Loh-hagan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2954742A",
+          "author": "Adam Schaefer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6783393A",
+          "author": "Alex Woolf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16036285A",
+          "author": "Alexandria Berry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7487828A",
+          "author": "Alexis Roumanis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9569765A",
+          "author": "Amy Lennex",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6881233A",
+          "author": "Amy Van Zee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7612072A",
+          "author": "Andrea Wang",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3787109A",
+          "author": "Andy Atkins",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3859078A",
+          "author": "Anita Cameron",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8337168A",
+          "author": "Annie Qaiser",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10459380A",
+          "author": "AnnMarie P. Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461521A",
+          "author": "AnnMarie Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034201A",
+          "author": "April Hart",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7613253A",
+          "author": "Audrey Huggett",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3097913A",
+          "author": "Barbara Somervill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10463395A",
+          "author": "Breanne LaCamera",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457780A",
+          "author": "Burney Le Boeuf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457267A",
+          "author": "Cameron Kippen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6538504A",
+          "author": "Carla Mooney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5152281A",
+          "author": "Carla Mooney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3118668A",
+          "author": "Carol A. Gordon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6758439A",
+          "author": "Carol Hand",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8786535A",
+          "author": "Carol S. Surges",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8164653A",
+          "author": "Celia Krampien",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6751191A",
+          "author": "Charles R. Severance",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8164652A",
+          "author": "Cheryl Keely",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL228699A",
+          "author": "Christin Ditchfield",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8158951A",
+          "author": "Christina Song",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8183759A",
+          "author": "Christopher D. Park",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8183758A",
+          "author": "Christopher D. Park",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461886A",
+          "author": "Christopher van Lent",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1476290A",
+          "author": "Chuck Berg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7758441A",
+          "author": "Claire Shorrock",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3162811A",
+          "author": "Clayton Anderson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457710A",
+          "author": "Cormack Gates",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3946855A",
+          "author": "Courtney Farrell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6467829A",
+          "author": "Courtney Sheinmel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2854790A",
+          "author": "Cyd Moore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8474860A",
+          "author": "D. C. London",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15008571A",
+          "author": "Dana Meachen Rau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6509948A",
+          "author": "David Barker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6839744A",
+          "author": "David Erik Nelson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10371872A",
+          "author": "David Kurtz Williams",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3523106A",
+          "author": "David Sattler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10001515A",
+          "author": "DeAnn Herringshaw",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6729720A",
+          "author": "Debbie Shoulders",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7310981A",
+          "author": "Deborah Melmon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8169909A",
+          "author": "Denise Brennan Nelson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2859001A",
+          "author": "Devra G. Kleiman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11500853A",
+          "author": "Dominique A Didier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106771A",
+          "author": "Doris Ettlinger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14724180A",
+          "author": "Echo Elise González",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457413A",
+          "author": "Ed Bangs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7904844A",
+          "author": "Elisa Paganelli",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6304650A",
+          "author": "Elizabeth Silverthorne",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL769017A",
+          "author": "Elizabeth Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7955171A",
+          "author": "Emiliano Migliardo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1746699A",
+          "author": "Emily Johnson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8641250A",
+          "author": "Emily Puckett Rodgers",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2714162A",
+          "author": "Eric Cook",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1515699A",
+          "author": "Erin Dealey",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9620111A",
+          "author": "Eyrn Briscoe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10671938A",
+          "author": "Fatima D. El-Mekki",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4229613A",
+          "author": "Gerald Kelley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9858341A",
+          "author": "Gigi Gonyea",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461523A",
+          "author": "Grace de Klerk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7594767A",
+          "author": "Greg Austic",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7963218A",
+          "author": "H. Dieter Steklis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL647666A",
+          "author": "Harold K. Voris",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9334089A",
+          "author": "Haydn Sonnad",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8834113A",
+          "author": "Heather Newman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8142485A",
+          "author": "Helle Urban",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11057468A",
+          "author": "Irene Barker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9313816A",
+          "author": "J E Skinner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL510267A",
+          "author": "J. Skinner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8156833A",
+          "author": "James Christopher Carroll",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8156832A",
+          "author": "James Christopher Carroll",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1016789A",
+          "author": "James Sullivan - undifferentiated",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7300098A",
+          "author": "Jamie Kallio",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7606800A",
+          "author": "Jamie Weil",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6729557A",
+          "author": "Jan Fields",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7592796A",
+          "author": "Jan Toth-Chernin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3489196A",
+          "author": "Jason Loeb",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7733368A",
+          "author": "Jason M Burns",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457709A",
+          "author": "Jeffrey S. Gehris",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13197707A",
+          "author": "Jennifer Kleiman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7603828A",
+          "author": "Jennifer L. Harner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7633510A",
+          "author": "Jessica Lanan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8339030A",
+          "author": "Jill Roesler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1398831A",
+          "author": "Jim Gigliotti",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7771493A",
+          "author": "Jimmy McLaren",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7554106A",
+          "author": "Joan M. Wolf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL771381A",
+          "author": "John Bendall-Brunello",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8173297A",
+          "author": "Jordi Solano",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8147818A",
+          "author": "Joseph Cowman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6511612A",
+          "author": "Joseph O'Neill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4758137A",
+          "author": "Joseph O'Neill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10463662A",
+          "author": "Joseph Todaro",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457497A",
+          "author": "Josh McHugh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5080776A",
+          "author": "Joyce L. Markovics",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10074870A",
+          "author": "K. A. Francis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461518A",
+          "author": "Kamya Sarma",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6995721A",
+          "author": "Kara Fribley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3339623A",
+          "author": "Katharine Anthony",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2805114A",
+          "author": "Kathy Allen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL222497A",
+          "author": "Kathy-jo Wargin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10062239A",
+          "author": "Katie Sharpe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3470916A",
+          "author": "Katy S. Duffield",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7634527A",
+          "author": "Keith Brockett",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9309707A",
+          "author": "Kelly Coleman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8792346A",
+          "author": "Kelly Coleman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10460930A",
+          "author": "Kelly Gunzehauser",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL530990A",
+          "author": "Kelly Milner Halls",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2703979A",
+          "author": "Kelly White",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8140484A",
+          "author": "Kent Culotta",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5518783A",
+          "author": "Kevin Barry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8183757A",
+          "author": "Kia Heise",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10460929A",
+          "author": "Kim Childress",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457638A",
+          "author": "Kim Shelden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL18738A",
+          "author": "Kurt Cyrus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7530909A",
+          "author": "Laura Perdew",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13111804A",
+          "author": "Lauren Kelliher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1428534A",
+          "author": "Lawrence J. Londino",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7422143A",
+          "author": "Leanne Currie-McGhee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9111940A",
+          "author": "Leigh Ann Erickson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2246555A",
+          "author": "Lily Newton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6807384A",
+          "author": "Linda Cernak",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7800327A",
+          "author": "Lindsay Slater",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7608668A",
+          "author": "Lisa Amstutz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6933033A",
+          "author": "Lisa J. Amstutz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7991040A",
+          "author": "LKsnipe24hrs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7596210A",
+          "author": "Lois Sepahban",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6586989A",
+          "author": "Lori Degman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457281A",
+          "author": "Lydia Bjonlund",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7903354A",
+          "author": "Lyn A. Sirota",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7605520A",
+          "author": "Lyz Luidens",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9241605A",
+          "author": "M Weber",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL829191A",
+          "author": "M. Brock Fenton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL53829A",
+          "author": "M. J. Cosson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8475564A",
+          "author": "Maggie Combs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7637938A",
+          "author": "Margaret Mincks",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7669213A",
+          "author": "Marie Powell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7416954A",
+          "author": "Marie Powell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7748673A",
+          "author": "Marty Rhodes Figley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457756A",
+          "author": "Mary J. Johnson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5118510A",
+          "author": "Mary Meinking",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7062535A",
+          "author": "Mary Reina",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL393441A",
+          "author": "Marybeth Lorbiecki",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3279541A",
+          "author": "Matt Zeysing",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14684914A",
+          "author": "Melissa Crawford",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15849107A",
+          "author": "Melissa Sherman Pearl,David A. Sherman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7771478A",
+          "author": "Michael Ulmer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11451292A",
+          "author": "Minden, Cecilia, Roth, Kate",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8535358A",
+          "author": "Nancy Benovich Gilby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7606772A",
+          "author": "Nancy E. Weiss",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15377179A",
+          "author": "naoma zimmerman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7906584A",
+          "author": "Nicole Tadgell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL537903A",
+          "author": "P. David Marshall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7536724A",
+          "author": "Pam Williams",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1425758A",
+          "author": "Peggy Caravantes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7605595A",
+          "author": "Pete Benson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10460068A",
+          "author": "Pete Benson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7771495A",
+          "author": "Peter Pasque",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2733219A",
+          "author": "Philip Brooks",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7340648A",
+          "author": "Phyllis Cornwell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457712A",
+          "author": "Professor David A. Andow",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457779A",
+          "author": "Professor Ken Pohlmann",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457781A",
+          "author": "Professor Roel R. Lopez",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457496A",
+          "author": "Professor Sue McDonnell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461161A",
+          "author": "Quenton Oakes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461520A",
+          "author": "Quincy de Klerk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6509949A",
+          "author": "Rebecca E. Hirsch",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5147321A",
+          "author": "Rebecca Rissman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6611577A",
+          "author": "Rebecca Rowell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11584447A",
+          "author": "Reeves, Diane Lindsey, Kelley, K C",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6971011A",
+          "author": "Renée Graef",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457414A",
+          "author": "Richard Covington",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2621595A",
+          "author": "Robert Green",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3928142A",
+          "author": "Ruth McNally Barshaw",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461522A",
+          "author": "Sage Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8786454A",
+          "author": "Sandy Buczynski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6119720A",
+          "author": "Sandy Ng",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL29692A",
+          "author": "Sarah De Capua",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457340A",
+          "author": "Scotford Lawrence",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7904341A",
+          "author": "Scott Brundage",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3793233A",
+          "author": "Sharon Gibson Palermo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8123520A",
+          "author": "Sharon Sordo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1393941A",
+          "author": "Sheryl Peterson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL24637A",
+          "author": "Stephen Currie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3140887A",
+          "author": "Stephen Timblin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1911451A",
+          "author": "Stuart Levine",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2629753A",
+          "author": "Susan Kathleen Hartung",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7550947A",
+          "author": "Tamra B Orr",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7527698A",
+          "author": "Tara Haelle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7594768A",
+          "author": "Terence O'Neill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1234858A",
+          "author": "Terry Johnson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7421817A",
+          "author": "Theo Zizka",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10457711A",
+          "author": "Tom Stehn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1388680A",
+          "author": "Toney Allman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461519A",
+          "author": "Tyler Hoff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6713984A",
+          "author": "Vicki Pascaretti",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7821790A",
+          "author": "Virginia Loh-Hagan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7821789A",
+          "author": "Virginia Loh-Hagan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7624920A",
+          "author": "Virginia Loh-Hagan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1965647A",
+          "author": "Willis, John",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10461887A",
+          "author": "Zoe Saldana",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

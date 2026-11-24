@@ -1,0 +1,525 @@
+{
+  "work_id": "OL45157865W",
+  "title": "Enterprise Software Selection Playbook",
+  "authors": [
+    {
+      "author_id": "OL13035438A",
+      "name": "Will Bachman"
+    }
+  ],
+  "genre_or_subjects": [
+    "Business"
+  ],
+  "publication_years": [
+    2026
+  ],
+  "first_publication_year": 2026,
+  "publishing_houses": [
+    "Umbrex Press"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL13035438A",
+      "name": "Will Bachman",
+      "works": [
+        {
+          "work_id": "OL36199482W",
+          "title": "500 Questions to Ask Your Parents",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37679510W",
+          "title": "Branding",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37763931W",
+          "title": "Customer Experience",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36854364W",
+          "title": "Executive Handover Playbook",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37759866W",
+          "title": "Product Management",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL37614113W",
+          "title": "Supply Chain",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36717697W",
+          "title": "Umbrex B2B Survey Question Bank",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36487645W",
+          "title": "Umbrex Consulting Skills Self-Assessment Toolkit",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36851497W",
+          "title": "Umbrex Email Deliverability Playbook",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36851941W",
+          "title": "Umbrex RFP Playbook",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36727050W",
+          "title": "Umbrex Voice of the Customer Interview Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL38674272W",
+          "title": "B2B Go-To-Market Strategy Handbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38661242W",
+          "title": "Build, Bryan, Build",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37868538W",
+          "title": "Business Analytics Diagnostic Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38659064W",
+          "title": "Busy Consultant's Guide to Mastering Microsoft Excel",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42457987W",
+          "title": "Career Services Guide to Consulting",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38383575W",
+          "title": "Chief Strategy Officer Handbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39204944W",
+          "title": "Company Culture Diagnostic Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42461206W",
+          "title": "Consulting Club Officer Handbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37944458W",
+          "title": "Create Your Own Internship",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38685212W",
+          "title": "Field Guide to Change Management Frameworks",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39183193W",
+          "title": "Field Guide to Strategy Concepts",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38045815W",
+          "title": "Guide to Writing a Business Plan",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42435609W",
+          "title": "How to Analyze a Healthcare Provider",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42453656W",
+          "title": "How to Analyze a Life Insurance Company",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42445617W",
+          "title": "How to Analyze a Metals & Mining Company",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42443784W",
+          "title": "How to Analyze a Retail Bank",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42435466W",
+          "title": "How to Analyze an Electricity Generation Company",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38391374W",
+          "title": "Search Engine Optimization Playbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37872873W",
+          "title": "Umbrex Competitive Intelligence Playbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37766424W",
+          "title": "Umbrex Guide to Influence Skills",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42457201W",
+          "title": "Umbrex Guide to Sending LinkedIn Connection Requests",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL41883483W",
+          "title": "Umbrex Library of Human Resources KPIs",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38042440W",
+          "title": "Umbrex Playbook for Corrective and Preventive Actions",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL38389269W",
+          "title": "Umbrex Strategic Planning Playbook",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37943414W",
+          "title": "What Is Management Consulting?",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL44617750W",
+          "title": "AI Primer",
+          "publication_years": [
+            2025,
+            2026
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44616234W",
+          "title": "Busy Consultant's Guide to Business Insurance",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44593344W",
+          "title": "Private Equity Directory",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45629155W",
+          "title": "Assortment Optimization & SKU Rationalization Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45926799W",
+          "title": "Behind the Throne",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45632590W",
+          "title": "Busy Consultant's Guide to Using Gemini in Google Sheets",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45923904W",
+          "title": "Busy Founders' Guide to Working with a Coach",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924416W",
+          "title": "Career Paths in Real Estate",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45155654W",
+          "title": "Data Governance Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45157827W",
+          "title": "Enterprise Asset Management System Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45920084W",
+          "title": "Forward Deployed Engineer Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45620462W",
+          "title": "Government Contractor Account-Based Selling Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45998495W",
+          "title": "Nonprofit Guide to Diversifying Revenue Streams",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45926595W",
+          "title": "Oil Shipping Primer",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45790513W",
+          "title": "Portfolio Career Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45926658W",
+          "title": "Product Lifecycle Management System Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45157864W",
+          "title": "Professional Services Automation System Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45787387W",
+          "title": "Returns Reduction & Reverse Logistics Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45153113W",
+          "title": "Successful Exit",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45153762W",
+          "title": "Supply Chain Planning System Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45924912W",
+          "title": "Switch to Consulting",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45787929W",
+          "title": "Vendor & CRO Selection Playbook",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Umbrex Press",
+      "authors": [
+        {
+          "author_id": "OL13035438A",
+          "author": "Will Bachman",
+          "number_of_books": 31
+        },
+        {
+          "author_id": "OL3489465A",
+          "author": "Shelley Seale",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL16280672A",
+          "author": "Wayne Lim",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

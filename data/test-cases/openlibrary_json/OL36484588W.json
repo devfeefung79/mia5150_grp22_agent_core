@@ -1,0 +1,775 @@
+{
+  "work_id": "OL36484588W",
+  "title": "Service Pool Trade Study Guide",
+  "authors": [
+    {
+      "author_id": "OL13109244A",
+      "name": "Robert Estell"
+    }
+  ],
+  "genre_or_subjects": [
+    "Architecture",
+    "Education"
+  ],
+  "publication_years": [
+    2023
+  ],
+  "first_publication_year": 2023,
+  "publishing_houses": [
+    "Square Publishing"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL13109244A",
+      "name": "Robert Estell",
+      "works": [
+        {
+          "work_id": "OL45627256W",
+          "title": "OSHA 29 CFR 1926_ July 2011 - Color",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL45621400W",
+          "title": "OSHA 29 CFR 1926_ July 2011 - Color & Highlighted",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL36487366W",
+          "title": "AIA 201 2017 General Conditions of the Contract for Construction",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL36485831W",
+          "title": "AIA 401 2018 Standard Form of Agreement Between Contractor and Subcontractor",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL36483971W",
+          "title": "AIA 701 2018 Instructions to Bidders",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL36483958W",
+          "title": "Air a Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484592W",
+          "title": "Air B Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36483814W",
+          "title": "Building Contractor Contract Administration & Project Management Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484577W",
+          "title": "Business & Finance Study Manual Test Taking Skills and Practice Exams",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36487373W",
+          "title": "Electrical Business and Finance Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484777W",
+          "title": "Florida Contractors Manual 2021 printed tabs & Highlight locations",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486752W",
+          "title": "General Contractor Contract Administration & Project Management Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484584W",
+          "title": "Gypsum Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484582W",
+          "title": "Irrigation Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36483968W",
+          "title": "Lighting Maintenance Contractor Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36485828W",
+          "title": "Limited Energy Contractor Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36483964W",
+          "title": "Marine Specialty Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36483438W",
+          "title": "Mechanical Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486988W",
+          "title": "NASCLA Commercial General Building Contractor Book Printed Tabs",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484595W",
+          "title": "Plumbing Trade Study Guide + Isometric Drawings",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36485741W",
+          "title": "Residential Contractor Contract Administration & Project Management Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484158W",
+          "title": "Residential Electrical  Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486984W",
+          "title": "Residential Pool Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36485248W",
+          "title": "Roofing Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486872W",
+          "title": "Sheet Metal  Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36483962W",
+          "title": "Sign Specialty Electrical Contractor Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484589W",
+          "title": "Solar Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486874W",
+          "title": "Specialty Structure Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36487537W",
+          "title": "Underground Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36484772W",
+          "title": "Unlimited Electrical Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36486347W",
+          "title": "Utility Line  Trade Study Guide",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL44615161W",
+          "title": "Service Pool Contractor Study Guide",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL44579048W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Alabama General 3rd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44608536W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Alabama Residential Construction 4th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44610414W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Arizona 7th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44577212W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Arkansas 8th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44613962W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Connecticut 6th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44606420W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Florida Counties 2nd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44617151W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Georgia Construction Industry Licensing Board 5th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44606418W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Georgia State Licensing Board for Residential and General Contractors 3rd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44612364W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Hawaii, 1st Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44615652W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Louisiana General Contractors 12th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44610410W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Louisiana Master Plumbers & Master Natural Gas Fitters, 2nd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44602267W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Maryland Home Improvement Commission 6th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44589267W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Maryland Home Improvement Commission 7th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44617242W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Maryland Home Improvement Salesperson, 6th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44586990W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Mississippi 6th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44606496W",
+          "title": "200 Practice Questions & Answers Based on NASCLA New Jersey 2nd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588485W",
+          "title": "200 Practice Questions & Answers Based on NASCLA North Carolina 10th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44610629W",
+          "title": "200 Practice Questions & Answers Based on NASCLA North Carolina Electrical, 13th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44608729W",
+          "title": "200 Practice Questions & Answers Based on NASCLA North Carolina Landscape Contractors' Licensing Board, 1st Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44612551W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Ohio Construction Industry Licensing Board, 4th",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44608725W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Oregon Construction Contractors, 2nd Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44577209W",
+          "title": "200 Practice Questions & Answers Based on NASCLA South Carolina-Commercial 9th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44579040W",
+          "title": "200 Practice Questions & Answers Based on NASCLA South Carolina-Residential 8th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44611287W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Tennessee 4th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44579045W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Virginia 10th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44610632W",
+          "title": "200 Practice Questions & Answers Based on NASCLA Virginia, 11th Edition",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588490W",
+          "title": "200 Preguntas y Respuestas de Práctica Basadas en NASCLA Contratistas de Construcción de Oregón, 2ª Edición",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44608722W",
+          "title": "200 Preguntas y Respuestas de Práctica Basadas en NASCLA Maryland Comisión de Mejoras de Viviendas, 7ª Edición",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44614128W",
+          "title": "200 Preguntas y Respuestas de Práctica Basadas en NASCLA Virginia, 11ª Edición",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44615164W",
+          "title": "Florida Sign Specialty Study Guide",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44598445W",
+          "title": "Garage Door Installation Study Guide",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44616719W",
+          "title": "Garage Door Installation Study Guide",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL45617432W",
+          "title": "Florida Marine Dock Work Contractor Study Guide",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45617426W",
+          "title": "Guía de Estudio para Contratistas de Plomería en Florida",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45612607W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Acero Estructural",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45617424W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Albañilería Estructural",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45614353W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Aluminio Estructural o Cerramientos de Malla",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45612609W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Energía Solar",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45619444W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Especialidades Marinas",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45613551W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Estructuras Especializadas",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45619446W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Hincado de Pilotes Marinos",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45613555W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre la Instalación de Calefacción Solar en Techos",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45613556W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre la Instalación de Ventanas y Puertas",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45612605W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Listones y Yeso",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45617551W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Láminas de Metal",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45619452W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Mecánica",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45614356W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Piscinas Residenciales",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45617553W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Servicios Públicos Subterráneos",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45617427W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Techado",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45619448W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Trabajo en Muelles Marinos",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45612613W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Vidrio y Acristalamiento",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45614351W",
+          "title": "Guía de Estudio para el Contratista de Florida Sobre Yeso",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45627258W",
+          "title": "Guía de Estudio para el Contratista de Sistemas de Alarma II",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45614346W",
+          "title": "Guía de Estudio para el Oficio de Aire Acondicionado Clase B de Florida",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45633260W",
+          "title": "NASCLA Accredited Commercial General Building Contractor Study Guide Vol.1",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        },
+        {
+          "work_id": "OL45620481W",
+          "title": "NASCLA Accredited Commercial General Building Contractor Study Guide Vol.2",
+          "publication_years": [
+            2026
+          ],
+          "first_publication_year": 2026
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Square Publishing",
+      "authors": [
+        {
+          "author_id": "OL13109244A",
+          "author": "Robert Estell",
+          "number_of_books": 89
+        },
+        {
+          "author_id": "OL10804894A",
+          "author": "Estell, Robert, Jr.",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL793538A",
+          "author": "American Institute of Architects.",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL16457995A",
+          "author": "robert estell",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL381427A",
+          "author": "Danny Schechter",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

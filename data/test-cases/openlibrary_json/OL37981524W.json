@@ -1,0 +1,2504 @@
+{
+  "work_id": "OL37981524W",
+  "title": "Barbie in The 1980s",
+  "authors": [
+    {
+      "author_id": "OL2716703A",
+      "name": "Elizabeth Andrews"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2024
+  ],
+  "first_publication_year": 2024,
+  "publishing_houses": [
+    "Pop!"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL2716703A",
+      "name": "Elizabeth Andrews",
+      "works": [
+        {
+          "work_id": "OL8148893W",
+          "title": "Ulster folklore",
+          "publication_years": [
+            1913,
+            1919,
+            1977,
+            2002
+          ],
+          "first_publication_year": 1913
+        },
+        {
+          "work_id": "OL8148892W",
+          "title": "A woman's work is never done",
+          "publication_years": [
+            1957,
+            2006
+          ],
+          "first_publication_year": 1957
+        },
+        {
+          "work_id": "OL8148886W",
+          "title": "It's better to be in love",
+          "publication_years": [
+            1958
+          ],
+          "first_publication_year": 1958
+        },
+        {
+          "work_id": "OL8148883W",
+          "title": "Ellen Elliott, a pioneer",
+          "publication_years": [
+            1972
+          ],
+          "first_publication_year": 1972
+        },
+        {
+          "work_id": "OL8148888W",
+          "title": "Muscle Management",
+          "publication_years": [
+            1991
+          ],
+          "first_publication_year": 1991
+        },
+        {
+          "work_id": "OL8148885W",
+          "title": "Healthy practice for musicians",
+          "publication_years": [
+            1997
+          ],
+          "first_publication_year": 1997
+        },
+        {
+          "work_id": "OL8148891W",
+          "title": "The essentials of McTimoney chiropractic",
+          "publication_years": [
+            1999
+          ],
+          "first_publication_year": 1999
+        },
+        {
+          "work_id": "OL8148890W",
+          "title": "Violence and intimidation at work",
+          "publication_years": [
+            1999
+          ],
+          "first_publication_year": 1999
+        },
+        {
+          "work_id": "OL8148887W",
+          "title": "Messages from a Misfit",
+          "publication_years": [
+            2002
+          ],
+          "first_publication_year": 2002
+        },
+        {
+          "work_id": "OL8148889W",
+          "title": "Muscle Management for Musicians",
+          "publication_years": [
+            2005
+          ],
+          "first_publication_year": 2005
+        },
+        {
+          "work_id": "OL8148884W",
+          "title": "Faeries and Folklore of the British Isles",
+          "publication_years": [
+            2006
+          ],
+          "first_publication_year": 2006
+        },
+        {
+          "work_id": "OL16668117W",
+          "title": "Presidents of the United States",
+          "publication_years": [
+            2009
+          ],
+          "first_publication_year": 2009
+        },
+        {
+          "work_id": "OL28615250W",
+          "title": "Ulster Folklore",
+          "publication_years": [
+            2011
+          ],
+          "first_publication_year": 2011
+        },
+        {
+          "work_id": "OL40496875W",
+          "title": "Ulster Folklore",
+          "publication_years": [
+            2014,
+            2015
+          ],
+          "first_publication_year": 2014
+        },
+        {
+          "work_id": "OL29647200W",
+          "title": "Cunning Man",
+          "publication_years": [
+            2016
+          ],
+          "first_publication_year": 2016
+        },
+        {
+          "work_id": "OL29695014W",
+          "title": "Anne Boleyn",
+          "publication_years": [
+            2017
+          ],
+          "first_publication_year": 2017
+        },
+        {
+          "work_id": "OL29715285W",
+          "title": "Haunting of Stoke Water",
+          "publication_years": [
+            2018
+          ],
+          "first_publication_year": 2018
+        },
+        {
+          "work_id": "OL34399721W",
+          "title": "Doll",
+          "publication_years": [
+            2020
+          ],
+          "first_publication_year": 2020
+        },
+        {
+          "work_id": "OL27846186W",
+          "title": "Beautiful Biomes (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28686510W",
+          "title": "Beautiful Biomes (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170961W",
+          "title": "Beautiful Biomes (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25321071W",
+          "title": "Brazilian Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169641W",
+          "title": "Brazilian Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25321020W",
+          "title": "Chinese Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166779W",
+          "title": "Chinese Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600188W",
+          "title": "Desert Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166130W",
+          "title": "Desert Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600256W",
+          "title": "Forest Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166930W",
+          "title": "Forest Biome ",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25520353W",
+          "title": "Freeing Medusa",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600284W",
+          "title": "Freshwater Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170245W",
+          "title": "Freshwater Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600294W",
+          "title": "Grassland Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170281W",
+          "title": "Grassland Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26511749W",
+          "title": "Haunted Art",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39167700W",
+          "title": "Haunted Art",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26511748W",
+          "title": "Haunted Dolls",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL27492140W",
+          "title": "Haunted Dolls",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166965W",
+          "title": "Haunted Dolls",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26524778W",
+          "title": "Haunted Homes",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170996W",
+          "title": "Haunted Homes",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600174W",
+          "title": "Haunted Jewels",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166136W",
+          "title": "Haunted Jewels ",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26519808W",
+          "title": "Haunted Places",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169126W",
+          "title": "Haunted Places",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26524779W",
+          "title": "Haunted Ships",
+          "publication_years": [
+            2021,
+            2022
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39167604W",
+          "title": "Haunted Ships",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL27846184W",
+          "title": "Hauntings (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28687378W",
+          "title": "Hauntings (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39171008W",
+          "title": "Hauntings (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600080W",
+          "title": "How Do Fish Breathe?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169692W",
+          "title": "How Do Fish Breathe?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600261W",
+          "title": "How Do Puppies Get Their Colors?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166087W",
+          "title": "How Do Puppies Get Their Colors?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600126W",
+          "title": "How Does a Body Heal?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39167027W",
+          "title": "How Does a Body Heal?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600175W",
+          "title": "How Does Plumbing Work?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169137W",
+          "title": "How Does Plumbing Work?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25321104W",
+          "title": "Indian Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166142W",
+          "title": "Indian Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL24784856W",
+          "title": "Jill Biden",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26815602W",
+          "title": "Jill Biden",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39168944W",
+          "title": "Jill Biden",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL24627361W",
+          "title": "Lebanese Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170768W",
+          "title": "Lebanese Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600249W",
+          "title": "Marine Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39170272W",
+          "title": "Marine Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL24444140W",
+          "title": "Mexican Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL34538633W",
+          "title": "Mexican Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25321031W",
+          "title": "Our Neighbors (Set Of 6)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28682642W",
+          "title": "Our Neighbors (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39168444W",
+          "title": "Our Neighbors (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25517625W",
+          "title": "Protecting Medusa",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL27846134W",
+          "title": "Science Questions Set 2 (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28680643W",
+          "title": "Science Questions Set 2 (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169691W",
+          "title": "Science Questions Set 2 (Set)",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL25321059W",
+          "title": "Somali Americans",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600143W",
+          "title": "Tundra Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39166154W",
+          "title": "Tundra Biome",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL35894973W",
+          "title": "Until There Was You",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600162W",
+          "title": "Why Do Volcanoes Erupt?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169752W",
+          "title": "Why Do Volcanoes Erupt?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL26600081W",
+          "title": "Why Does a Boat Float?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL39169087W",
+          "title": "Why Does a Boat Float?",
+          "publication_years": [
+            2021
+          ],
+          "first_publication_year": 2021
+        },
+        {
+          "work_id": "OL28898458W",
+          "title": "Ancient Chinese",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173940W",
+          "title": "Ancient Chinese",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28863011W",
+          "title": "Ancient Greeks",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34361617W",
+          "title": "Ancient Greeks",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171567W",
+          "title": "Ancient Greeks",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28886765W",
+          "title": "Ancient Romans",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173440W",
+          "title": "Ancient Romans",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28909246W",
+          "title": "Aztecs",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39172835W",
+          "title": "Aztecs",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28440251W",
+          "title": "Barn Owls",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39169847W",
+          "title": "Barn Owls",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28432948W",
+          "title": "Bears",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39169300W",
+          "title": "Bears",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28440250W",
+          "title": "Bobcats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39168337W",
+          "title": "Bobcats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28909255W",
+          "title": "Boston Terriers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173490W",
+          "title": "Boston Terriers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28875150W",
+          "title": "Calico Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39174493W",
+          "title": "Calico Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL41871633W",
+          "title": "Cats (Set)",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28440249W",
+          "title": "Chupacabra : Latin America's Bloodthirsty Predator",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39167598W",
+          "title": "Chupacabra : Latin America's Bloodthirsty Predator",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28930477W",
+          "title": "Dachshunds",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173426W",
+          "title": "Dachshunds",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28930470W",
+          "title": "French Bulldogs",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39174419W",
+          "title": "French Bulldogs",
+          "publication_years": [
+            2022,
+            2023
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28886764W",
+          "title": "Golden Retrievers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171036W",
+          "title": "Golden Retrievers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28886746W",
+          "title": "Great Danes",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34410573W",
+          "title": "Great Danes",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173946W",
+          "title": "Great Danes",
+          "publication_years": [
+            2022,
+            2023
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL26519811W",
+          "title": "Haunted Jewels ",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL26516024W",
+          "title": "Hauntings (Set Of 6)",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28863020W",
+          "title": "Inca",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34390193W",
+          "title": "Inca",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39174961W",
+          "title": "Inca",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28898449W",
+          "title": "Jill Biden",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39172828W",
+          "title": "Jill Biden : Educadora, Primera Dama de Los Estados Unidos",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28417405W",
+          "title": "Kitsune : Japan's Shapeshifting Tricksters",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39166326W",
+          "title": "Kitsune : Japan's Shapeshifting Tricksters",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28400329W",
+          "title": "Kraken : Gigantic Ocean Terror",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39170981W",
+          "title": "Kraken : Gigantic Ocean Terror",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28930495W",
+          "title": "Labrador Retrievers",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39174904W",
+          "title": "Labrador Retrievers",
+          "publication_years": [
+            2022,
+            2023
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28417403W",
+          "title": "Loch Ness Monster : Scotland's Sea Serpent",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39166203W",
+          "title": "Loch Ness Monster : Scotland's Sea Serpent",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28898477W",
+          "title": "Maine Coon Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171717W",
+          "title": "Maine Coon Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28920149W",
+          "title": "Mesopotamians",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39173445W",
+          "title": "Mesopotamians",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28432938W",
+          "title": "Moose",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39167070W",
+          "title": "Moose",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28425352W",
+          "title": "Opossums",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39170340W",
+          "title": "Opossums",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28940702W",
+          "title": "Persian Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39172237W",
+          "title": "Persian Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28432941W",
+          "title": "Phoenix : Ancient Egypt's Firebird",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39169293W",
+          "title": "Phoenix : Ancient Egypt's Firebird",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28920142W",
+          "title": "Ragdoll Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39172776W",
+          "title": "Ragdoll Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28930499W",
+          "title": "Scottish Fold Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171603W",
+          "title": "Scottish Fold Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28875144W",
+          "title": "Siamese Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL34376202W",
+          "title": "Siamese Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39174411W",
+          "title": "Siamese Cats",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28454168W",
+          "title": "Skunks",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39168319W",
+          "title": "Skunks",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017790W",
+          "title": "Understanding Boundaries",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39167046W",
+          "title": "Understanding Boundaries",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017769W",
+          "title": "Understanding Emotions",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171011W",
+          "title": "Understanding Emotions",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017717W",
+          "title": "Understanding Empathy",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39168376W",
+          "title": "Understanding Empathy",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017754W",
+          "title": "Understanding Integrity",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39167615W",
+          "title": "Understanding Integrity",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017732W",
+          "title": "Understanding Responsibility",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39168342W",
+          "title": "Understanding Responsibility",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28017725W",
+          "title": "Understanding Values",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28687544W",
+          "title": "Understanding Values",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39170416W",
+          "title": "Understanding Values",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL28400354W",
+          "title": "Wendigo : First Nation's Forest Feaster",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL39171019W",
+          "title": "Wendigo : First Nation's Forest Feaster",
+          "publication_years": [
+            2022
+          ],
+          "first_publication_year": 2022
+        },
+        {
+          "work_id": "OL36733903W",
+          "title": "Bon Festival",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39174162W",
+          "title": "Bon Festival",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39188001W",
+          "title": "Boston Terriers",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35276158W",
+          "title": "Buddhism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35750176W",
+          "title": "Christianity",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36474504W",
+          "title": "Christianity",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39171833W",
+          "title": "Cultural Celebrations Set 2 (Set)",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39178328W",
+          "title": "Dachshunds",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36742861W",
+          "title": "Diwali",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39173660W",
+          "title": "Diwali",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36742852W",
+          "title": "Earth Day",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39171338W",
+          "title": "Earth Day",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35988214W",
+          "title": "Easter",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39175168W",
+          "title": "Easter",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39182083W",
+          "title": "Golden Retrievers",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36729731W",
+          "title": "Hanukkah",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39171272W",
+          "title": "Hanukkah",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35904837W",
+          "title": "Harry Styles",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35766007W",
+          "title": "Harry Styles : Everyone's Favorite Performer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35288736W",
+          "title": "Hinduism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35425872W",
+          "title": "Hinduism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36742884W",
+          "title": "How Amphibians Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39173676W",
+          "title": "How Amphibians Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36739506W",
+          "title": "How Birds Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39171856W",
+          "title": "How Birds Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36731887W",
+          "title": "How Fish Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39173653W",
+          "title": "How Fish Evolved",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35765877W",
+          "title": "Islam",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36416926W",
+          "title": "Islam",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35750195W",
+          "title": "Judaism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36443647W",
+          "title": "Judaism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL43242786W",
+          "title": "Judaism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35934309W",
+          "title": "Jung Kook",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35765917W",
+          "title": "Jung Kook : BTS Singer and Beyond",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36731926W",
+          "title": "My Friend with ADHD",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39174553W",
+          "title": "My Friend with ADHD",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36739485W",
+          "title": "My Friend with Allergies",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39171911W",
+          "title": "My Friend with Allergies",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36731937W",
+          "title": "My Friend with Asthma",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39173630W",
+          "title": "My Friend with Asthma",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36737711W",
+          "title": "My Friend with Autism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39174589W",
+          "title": "My Friend with Autism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36737681W",
+          "title": "My Friend with Diabetes",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39173604W",
+          "title": "My Friend with Diabetes",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36739486W",
+          "title": "My Friend with Epilepsy",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39175128W",
+          "title": "My Friend with Epilepsy",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35943757W",
+          "title": "Olivia Rodrigo",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35770964W",
+          "title": "Olivia Rodrigo : Best-Selling Songwriter",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35971877W",
+          "title": "Pop Biographies",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35770939W",
+          "title": "Pop Biographies (Set)",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35953283W",
+          "title": "Sadie Sink",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35744695W",
+          "title": "Sadie Sink : Stranger Things Scene Stealer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36099427W",
+          "title": "Sadie Sink : Stranger Things Scene Stealer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35744756W",
+          "title": "Sikhism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35962700W",
+          "title": "Sikhism",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36733895W",
+          "title": "Spring Equinox",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL39174637W",
+          "title": "Spring Equinox",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35971891W",
+          "title": "Timothée Chalamet",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35765915W",
+          "title": "Timothée Chalamet : Dune's Leading Man",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35761180W",
+          "title": "VIPs and History Makers",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35962712W",
+          "title": "World Religions",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35780904W",
+          "title": "World Religions (Set)",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35924734W",
+          "title": "Zendaya",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL35760943W",
+          "title": "Zendaya : Emmy-Winning Entertainer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL36113603W",
+          "title": "Zendaya : Emmy-Winning Entertainer",
+          "publication_years": [
+            2023
+          ],
+          "first_publication_year": 2023
+        },
+        {
+          "work_id": "OL42424561W",
+          "title": "Asteroids & Meteors",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39174253W",
+          "title": "Barbie in The 1960s",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39171941W",
+          "title": "Barbie in The 1970s",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL37975841W",
+          "title": "Barbie in The 1970s (Set)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39174583W",
+          "title": "Barbie in The 1980s",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39171953W",
+          "title": "Barbie in The 1990s",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39172488W",
+          "title": "Barbie in The 2000s",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39172578W",
+          "title": "Barbie Through the Decades (Set)",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39174644W",
+          "title": "Barbie Today",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42429106W",
+          "title": "Cheetahs",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42429109W",
+          "title": "Cougars",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42424580W",
+          "title": "Hindu Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39189528W",
+          "title": "How Amphibians Evolved",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39189919W",
+          "title": "How Birds Evolved",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL39185684W",
+          "title": "How Fish Evolved",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42426066W",
+          "title": "Jaguars",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42426064W",
+          "title": "Leopards",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42426124W",
+          "title": "Lions",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42426761W",
+          "title": "Moon",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42426847W",
+          "title": "Norse Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42429148W",
+          "title": "Slavic Mythology",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42424527W",
+          "title": "Sun",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL42427774W",
+          "title": "Tigers",
+          "publication_years": [
+            2024
+          ],
+          "first_publication_year": 2024
+        },
+        {
+          "work_id": "OL44585278W",
+          "title": "Aquarius",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44582138W",
+          "title": "Aries",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44580465W",
+          "title": "Cancer",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44585272W",
+          "title": "Capricorn",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44580472W",
+          "title": "Gemini",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44585283W",
+          "title": "Leo",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588279W",
+          "title": "Libra",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44577027W",
+          "title": "Pisces",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44586811W",
+          "title": "Sagittarius",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44588237W",
+          "title": "Scorpio",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44578844W",
+          "title": "Taurus",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL44578722W",
+          "title": "Virgo",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Pop!",
+      "authors": [
+        {
+          "author_id": "OL2716703A",
+          "author": "Elizabeth Andrews",
+          "number_of_books": 224
+        },
+        {
+          "author_id": "OL7898063A",
+          "author": "Emma Bassier",
+          "number_of_books": 177
+        },
+        {
+          "author_id": "OL7647825A",
+          "author": "Martha London",
+          "number_of_books": 148
+        },
+        {
+          "author_id": "OL7413907A",
+          "author": "Grace Hansen",
+          "number_of_books": 97
+        },
+        {
+          "author_id": "OL7486446A",
+          "author": "Meg Gaertner",
+          "number_of_books": 85
+        },
+        {
+          "author_id": "OL7647813A",
+          "author": "Golriz Golkar",
+          "number_of_books": 50
+        },
+        {
+          "author_id": "OL10391246A",
+          "author": "Julie Murray",
+          "number_of_books": 48
+        },
+        {
+          "author_id": "OL9573735A",
+          "author": "Tyler Gieseke",
+          "number_of_books": 40
+        },
+        {
+          "author_id": "OL2667243A",
+          "author": "Brendan Flynn",
+          "number_of_books": 31
+        },
+        {
+          "author_id": "OL6808997A",
+          "author": "Robert Cooper",
+          "number_of_books": 21
+        },
+        {
+          "author_id": "OL7647820A",
+          "author": "Charly Haley",
+          "number_of_books": 19
+        },
+        {
+          "author_id": "OL7487751A",
+          "author": "Marne Ventura",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL7538064A",
+          "author": "Teddy Borth",
+          "number_of_books": 18
+        },
+        {
+          "author_id": "OL7647818A",
+          "author": "Debbie Vilardi",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL1432176A",
+          "author": "Tammy Gagne",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL8258417A",
+          "author": "Richard Sebra",
+          "number_of_books": 15
+        },
+        {
+          "author_id": "OL3572923A",
+          "author": "Amy C. Rea",
+          "number_of_books": 13
+        },
+        {
+          "author_id": "OL7647819A",
+          "author": "Penelope S. Nelson",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7297812A",
+          "author": "Arnold Ringstad",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL2733030A",
+          "author": "Candice Ransom",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7800083A",
+          "author": "Matt Lilley",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7800080A",
+          "author": "Claire Vanden Branden",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL7647812A",
+          "author": "Ellis M. Reed",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL5118510A",
+          "author": "Mary Meinking",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL13653618A",
+          "author": "N. C. Barnes",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL7537554A",
+          "author": "Patricia Hutchison",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL12931418A",
+          "author": "Piper Fohlder",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL7858660A",
+          "author": "Sophie Geister-Jones",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL33325A",
+          "author": "Joanne Mattern",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL8173314A",
+          "author": "Katie Chanez",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL10617472A",
+          "author": "Abdo Staff",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8173315A",
+          "author": "Aubrey Zalewski",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7800081A",
+          "author": "Bradley Cole",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL6478506A",
+          "author": "Candice F. Ransom",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3514964A",
+          "author": "Christopher Forest",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL6964999A",
+          "author": "Matt Scheff",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7647823A",
+          "author": "Rachel Hamby",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3927754A",
+          "author": "Susan E. Hamen",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1513850A",
+          "author": "Allan Morey",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7647785A",
+          "author": "Gail Terp",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13905189A",
+          "author": "Joanne Mattern",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL231190A",
+          "author": "Lisa Bullard",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL8178961A",
+          "author": "Ryan Gale",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7647834A",
+          "author": "Sue Gagliardi",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL786496A",
+          "author": "Susan Rose Simms",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7647814A",
+          "author": "Brittany Cesky",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7537551A",
+          "author": "Christy Mihaly",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3609978A",
+          "author": "Marie Pearson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3557196A",
+          "author": "Marie-Therese Miller",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7487964A",
+          "author": "Susan E Hamen",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10391251A",
+          "author": "Amy Rea",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3279625A",
+          "author": "Christina Black",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3788306A",
+          "author": "Christine Platt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9316063A",
+          "author": "Department of Government Brendan Flynn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15401135A",
+          "author": "Khurshid Ahmad ",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9991141A",
+          "author": "Lily Loye",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL381465A",
+          "author": "Margaret Davidson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2812916A",
+          "author": "Not Available",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7800082A",
+          "author": "Penelope S Nelson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7833704A",
+          "author": "Phillip Hoose",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7771685A",
+          "author": "Rebecca Koehn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7901317A",
+          "author": "Sarah Cords",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8074302A",
+          "author": "Wendy H. Lanier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7527912A",
+          "author": "Wendy Hinote Lanier",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}

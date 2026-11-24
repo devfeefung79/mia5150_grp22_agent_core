@@ -1,0 +1,4609 @@
+{
+  "work_id": "OL42438986W",
+  "title": "William Shakespeare's the Phantom of Menace",
+  "authors": [
+    {
+      "author_id": "OL15004598A",
+      "name": "Ian Doescher"
+    }
+  ],
+  "genre_or_subjects": [],
+  "publication_years": [
+    2025
+  ],
+  "first_publication_year": 2025,
+  "publishing_houses": [
+    "Insight Editions"
+  ],
+  "other_works_by_author": [
+    {
+      "author_id": "OL15004598A",
+      "name": "Ian Doescher",
+      "works": [
+        {
+          "work_id": "OL42432138W",
+          "title": "William Shakespeare's Jedi the Last",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42432129W",
+          "title": "William Shakespeare's the Clone Army Attacketh",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42432035W",
+          "title": "William Shakespeare's the Empire Striketh Back",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42434533W",
+          "title": "William Shakespeare's the Force Doth Awaken",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42441026W",
+          "title": "William Shakespeare's the Jedi Doth Return",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42432148W",
+          "title": "William Shakespeare's the Merry Rise of Skywalker",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        },
+        {
+          "work_id": "OL42439051W",
+          "title": "William Shakespeare's Tragedy of the Sith's Revenge",
+          "publication_years": [
+            2025
+          ],
+          "first_publication_year": 2025
+        }
+      ]
+    }
+  ],
+  "publisher_analysis": [
+    {
+      "publisher": "Insight Editions",
+      "authors": [
+        {
+          "author_id": "OL12321082A",
+          "author": "Insight Insight Editions",
+          "number_of_books": 122
+        },
+        {
+          "author_id": "OL9344201A",
+          "author": "Insights",
+          "number_of_books": 97
+        },
+        {
+          "author_id": "OL8357472A",
+          "author": "Insight Insight Kids",
+          "number_of_books": 45
+        },
+        {
+          "author_id": "OL9924722A",
+          "author": "To Come",
+          "number_of_books": 33
+        },
+        {
+          "author_id": "OL2875727A",
+          "author": "Jody Revenson",
+          "number_of_books": 32
+        },
+        {
+          "author_id": "OL1401131A",
+          "author": "Matthew Reinhart",
+          "number_of_books": 17
+        },
+        {
+          "author_id": "OL248618A",
+          "author": "Daniel Wallace",
+          "number_of_books": 16
+        },
+        {
+          "author_id": "OL2821068A",
+          "author": "Blizzard Entertainment",
+          "number_of_books": 14
+        },
+        {
+          "author_id": "OL2943997A",
+          "author": "Matthew K. Manning",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL951608A",
+          "author": "Trevor Smith",
+          "number_of_books": 12
+        },
+        {
+          "author_id": "OL7652155A",
+          "author": "Andrew Farago",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7795737A",
+          "author": "Victoria Rosenthal",
+          "number_of_books": 11
+        },
+        {
+          "author_id": "OL7351301A",
+          "author": "Catherine Leblanc",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL9363328A",
+          "author": "Marc Sumerak",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL9606903A",
+          "author": "S. T. Bende",
+          "number_of_books": 10
+        },
+        {
+          "author_id": "OL7109352A",
+          "author": "Chelsea Monroe-Cassel",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL8005196A",
+          "author": "Mary Nhin",
+          "number_of_books": 9
+        },
+        {
+          "author_id": "OL30402A",
+          "author": "Art Wolfe",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL7601943A",
+          "author": "Cassandra Reeder",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL15004598A",
+          "author": "Ian Doescher",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL3106373A",
+          "author": "Insight Editions",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL1513685A",
+          "author": "James Mottram",
+          "number_of_books": 8
+        },
+        {
+          "author_id": "OL7638808A",
+          "author": "Brooke Vitale",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL9627276A",
+          "author": "iSeek",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL2864492A",
+          "author": "Marc Sumerak",
+          "number_of_books": 7
+        },
+        {
+          "author_id": "OL9477851A",
+          "author": ". Warner Bros. Consumer Products Inc.",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL597463A",
+          "author": "Guillermo del Toro",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7608820A",
+          "author": "Ian Shive",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL765752A",
+          "author": "Jerry Beck",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7609649A",
+          "author": "Lisa Kingsley",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL43672A",
+          "author": "Matt Groening",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL3489046A",
+          "author": "Ramin Zahed",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL243132A",
+          "author": "Rick Barba",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL7037362A",
+          "author": "Tanis Gray",
+          "number_of_books": 6
+        },
+        {
+          "author_id": "OL3835874A",
+          "author": "B. G. Sharma",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL41450A",
+          "author": "Barbara Bazaldua",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7670088A",
+          "author": "Bungie",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7502037A",
+          "author": "Gina McIntyre",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8284777A",
+          "author": "Jenn Fujikawa",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7904824A",
+          "author": "Julie Tremaine",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL2976352A",
+          "author": "Mandala Publishing",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL2776214A",
+          "author": "Manuel Martinez",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7904934A",
+          "author": "Mike Avila",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL451771A",
+          "author": "Scott Campbell",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7640029A",
+          "author": "Tara Theoharis",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL7668531A",
+          "author": "Tom Gilliland",
+          "number_of_books": 5
+        },
+        {
+          "author_id": "OL8328812A",
+          "author": ". AMC",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL1755839A",
+          "author": "Alfred Wertheimer",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2900917A",
+          "author": "Dana Goldberg",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL217252A",
+          "author": "David Hawcock",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7332926A",
+          "author": "Erik Burnham",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL13066A",
+          "author": "H. G. Wells",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2655203A",
+          "author": "Insight",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL10013959A",
+          "author": "Jarrett Melendez",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3107906A",
+          "author": "Jennifer Peterson",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7574633A",
+          "author": "Jeremy Holt",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7661410A",
+          "author": "Kate B. Jerome",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7654291A",
+          "author": "Khoa Le",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2658057A",
+          "author": "Lynette Evans",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL7987477A",
+          "author": "Minerva Siegel",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL6821013A",
+          "author": "Radhanath Swami",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2833010A",
+          "author": "Romio Shrestha",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL3599859A",
+          "author": "Samwise Didier",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL9604001A",
+          "author": "Swami B. P. Puri",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2797428A",
+          "author": "Trevor Smith",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL446521A",
+          "author": "Warren Dotz",
+          "number_of_books": 4
+        },
+        {
+          "author_id": "OL2853047A",
+          "author": "Andrea Robinson",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL77666A",
+          "author": "Anna Johansson",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2838759A",
+          "author": "Bethesda Softworks",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1478263A",
+          "author": "D. B. Weiss",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL8590260A",
+          "author": "Danny Graydon",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1393226A",
+          "author": "David Benioff",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9123754A",
+          "author": "David Etien",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1386286A",
+          "author": "Dayton Ward",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2825724A",
+          "author": "Dobbs",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9630594A",
+          "author": "Elena Craig",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL13106813A",
+          "author": "Erin Kwong",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL245839A",
+          "author": "Frans Lanting",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1239615A",
+          "author": "Gered Mankowitz",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9976867A",
+          "author": "Guillermo del Toro",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7220748A",
+          "author": "Harrison, J. J.",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9606387A",
+          "author": "IncrediBuilds",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3104628A",
+          "author": "Indra Sharma",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9604457A",
+          "author": "J. B. Djian",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2563668A",
+          "author": "James Cameron",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1431113A",
+          "author": "Joshua M. Greene",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9619299A",
+          "author": "Kelly Knox",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9083347A",
+          "author": "Lee Sartori",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL250494A",
+          "author": "Mark Cotta Vaz",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL3947613A",
+          "author": "Matt Singer",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL347347A",
+          "author": "Matthew Manning",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1396427A",
+          "author": "Micol Ostow",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7795735A",
+          "author": "Olivier Legrand",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1421911A",
+          "author": "Paul Ruditis",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1388356A",
+          "author": "Ralph Cosentino",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7504232A",
+          "author": "Richard Ashley Hamilton",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7338849A",
+          "author": "Roland Garrigue",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9310202A",
+          "author": "Rovio",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL245608A",
+          "author": "Ryder Windham",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL1422766A",
+          "author": "S. D. Perry",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7024220A",
+          "author": "Scott Beatty",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL435831A",
+          "author": "Sheri Safran",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL9599416A",
+          "author": "Sideshow",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL8367256A",
+          "author": "Swami B. B. Bodhayan",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7758763A",
+          "author": "Teresa Bonaddio",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2790637A",
+          "author": "Trace Moroney",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7638340A",
+          "author": "Ubisoft",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL222567A",
+          "author": "Uma Silbey",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL7522655A",
+          "author": "Vrinda Sheth",
+          "number_of_books": 3
+        },
+        {
+          "author_id": "OL2638445A",
+          "author": null,
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5297394A",
+          "author": "A. M. Robinson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7305182A",
+          "author": "Alan Robert",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1389263A",
+          "author": "Amy Sterling Casil",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7795732A",
+          "author": "Arianna Irwin",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9538800A",
+          "author": "B. B. Bodhayan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13826024A",
+          "author": "Barbara Robertson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8134216A",
+          "author": "Beth Sotelo",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9602866A",
+          "author": "Bhagavan &quot;Doc&quot; Antle",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL230355A",
+          "author": "Brian Froud",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL475982A",
+          "author": "Brian Sibley",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4203877A",
+          "author": "Caitlin Scholl",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2811910A",
+          "author": "Carlos Santana",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7904578A",
+          "author": "Carol Herring",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10374509A",
+          "author": "Cecilia Messina",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8349205A",
+          "author": "Chris Allcock",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL772149A",
+          "author": "Chris Murray",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7300397A",
+          "author": "Chris Reiff",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10380732A",
+          "author": "Clayton Sandell",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7495622A",
+          "author": "Cole Horton",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7520686A",
+          "author": "Daniel Siwek",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL439120A",
+          "author": "David Burnett",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7335809A",
+          "author": "David Frangioni",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4801356A",
+          "author": "David S. Cohen",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9609091A",
+          "author": "Deborah Riley",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7608160A",
+          "author": "Dennis Culver",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9629184A",
+          "author": "Earth Aware Kids",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3160569A",
+          "author": "Emma Brownjohn",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL12933470A",
+          "author": "Emma Carlson Berne",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3500809A",
+          "author": "Francesca D'Ottavi",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3106368A",
+          "author": "Frank Stefanko",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3070567A",
+          "author": "Gareth Hanrahan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8507874A",
+          "author": "Gemma Jackson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1083917A",
+          "author": "Gerald Scarfe",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9556756A",
+          "author": "Henry Barajas",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7482057A",
+          "author": "Henry Winkler",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7549477A",
+          "author": "Jacob Murray",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6869807A",
+          "author": "James Franco",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5108187A",
+          "author": "James Norbury",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9928237A",
+          "author": "Jay Glennie",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3145171A",
+          "author": "Jean-Luc Istin",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3063298A",
+          "author": "Jeffrey Armstrong",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3030816A",
+          "author": "Jennifer Carroll",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8176649A",
+          "author": "Jenny Dorsey",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13637751A",
+          "author": "Jermaine McLaughlin",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2658845A",
+          "author": "Jerome",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7310677A",
+          "author": "Jerry Schmitz",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3126406A",
+          "author": "Jessica Denay",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL4767360A",
+          "author": "Jessica Ward",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7071488A",
+          "author": "Jia Lu",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL10634032A",
+          "author": "Jim Festante",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7107180A",
+          "author": "Joel Gomez",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7633525A",
+          "author": "Joshua Pruett",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3133620A",
+          "author": "Kamla K. Kapur",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7528395A",
+          "author": "Kassandra Reinhardt",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7875174A",
+          "author": "Kay Austin",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL458146A",
+          "author": "Ken Regan",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL36575A",
+          "author": "Kevin J. Anderson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7651054A",
+          "author": "Kim Smith",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL242582A",
+          "author": "Kimball Livingston",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3727687A",
+          "author": "Kosa Ely",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8158869A",
+          "author": "Krishna Dharma",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7940373A",
+          "author": "Kyko Duarte",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2820780A",
+          "author": "Lee Montgomery",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9619524A",
+          "author": "Little Bridges",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9612475A",
+          "author": "Little Little Bridges",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7883011A",
+          "author": "Louie Schwartzberg",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8288076A",
+          "author": "Mandala Mandala Publishing",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9630735A",
+          "author": "MandalaEarth",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL13912921A",
+          "author": "Martin Cahill",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6611800A",
+          "author": "Matt Hurwitz",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5785974A",
+          "author": "Matthew Miller",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3031525A",
+          "author": "Michael Allred",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5878087A",
+          "author": "Michael Goldman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7288925A",
+          "author": "Michael Kogge",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2005058A",
+          "author": "Michael Mallory",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7904930A",
+          "author": "Michele Clapton",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6877217A",
+          "author": "Micky Neilson",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9110375A",
+          "author": "MUTI",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3014385A",
+          "author": "Neil Peart",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL936512A",
+          "author": "Owen, David",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7488266A",
+          "author": "Pat Shand",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL3808584A",
+          "author": "Paul Daviz",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7521498A",
+          "author": "Peggy Paul Casella",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL224417A",
+          "author": "Quentin Tarantino",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6195799A",
+          "author": "Ram Dass",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7015338A",
+          "author": "Richard Bienstock",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL5112509A",
+          "author": "Richard Hamilton",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7306955A",
+          "author": "Robert Abele",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9595055A",
+          "author": "Robert L. Cunningham",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2684935A",
+          "author": "Roger Steffens",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1608128A",
+          "author": "Sara Miller",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7904854A",
+          "author": "Sarah Conradsen",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8182298A",
+          "author": "Sarah Gualtieri",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL6782054A",
+          "author": "Simcha Whitehill",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9604458A",
+          "author": "Simon Abrams",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9594125A",
+          "author": "Sony Pictures Entertainment",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8654217A",
+          "author": "Sora Medina",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2837788A",
+          "author": "Stella Caldwell",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8359198A",
+          "author": "Steph Lew",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL32494A",
+          "author": "Steven Hartov",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9839613A",
+          "author": "Swami B. B. Tirtha Maharaja",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL1273503A",
+          "author": "Thomas Schumacher",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7970055A",
+          "author": "Tomás Hijo",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL16036095A",
+          "author": "Tricia Bergman",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7632568A",
+          "author": "Veronica Hinke",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2932153A",
+          "author": "Weldon Owen",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL2785618A",
+          "author": "William Stout",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7618829A",
+          "author": "Willow Rosenberg",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL7654184A",
+          "author": "WWE",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL8083934A",
+          "author": "Zack Keller",
+          "number_of_books": 2
+        },
+        {
+          "author_id": "OL9489797A",
+          "author": ". 2th Century Fox",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8246399A",
+          "author": ". Disney Publishing Worldwide",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599391A",
+          "author": ". Naughty Dog",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8240008A",
+          "author": ". New Line Cinema",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9597808A",
+          "author": ". Sideshow Collectibles",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7689102A",
+          "author": "2K Games",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15009315A",
+          "author": "Aabria Iyengar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7669452A",
+          "author": "Abigail Larson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7727071A",
+          "author": "Adam Kline",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9727757A",
+          "author": "Adrian Covert",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034444A",
+          "author": "Agatha Harkness",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3069017A",
+          "author": "Agni Deva",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3500927A",
+          "author": "Alan Cowsill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3096314A",
+          "author": "Alan Hahn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599865A",
+          "author": "Alan S. Parker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9509869A",
+          "author": "Alba Cardona",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7655079A",
+          "author": "Alec Byrne",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6834575A",
+          "author": "Alex Bernasconi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3323097A",
+          "author": "Alex Horley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2632256A",
+          "author": "Alex Irvine",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3927896A",
+          "author": "Alex Kurtzman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13516727A",
+          "author": "Alex Segura",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8114442A",
+          "author": "Alexis Sentenac",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15058224A",
+          "author": "Alistair McArthur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106375A",
+          "author": "Allan Tannenbaum",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7593416A",
+          "author": "Allison Robicelli",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL382182A",
+          "author": "Alvin Schwartz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8413850A",
+          "author": "Amanda Yee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8550962A",
+          "author": "Amos Clifford",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7836685A",
+          "author": "Amrit Birdi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10184296A",
+          "author": "Amy Buetens",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8183274A",
+          "author": "Amy Croushorn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3840369A",
+          "author": "Ana Miralles",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7419986A",
+          "author": "Andrea Hannah",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL397866A",
+          "author": "Andrew Kimbrell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6775108A",
+          "author": "Andrew Shaffer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7766005A",
+          "author": "Andrew Weil MD",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3087139A",
+          "author": "Andrew Williamson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7758784A",
+          "author": "André Darlington",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13014977A",
+          "author": "Andy Lunique",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6468140A",
+          "author": "Angela Cartwright",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3121901A",
+          "author": "Angela Cartwright",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034667A",
+          "author": "Ann McCalla",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8349624A",
+          "author": "Anna Rud",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9520459A",
+          "author": "Anna Van Slee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8099743A",
+          "author": "Anna-Maria Jung",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7904825A",
+          "author": "Anne Murlowski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL529142A",
+          "author": "Anodea Judith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9602466A",
+          "author": "Anthony Marinese",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2750548A",
+          "author": "Anthony Taylor",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3133617A",
+          "author": "April Higashi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7603754A",
+          "author": "Ariane Resnick",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1391428A",
+          "author": "Arin Murphy-Hiscock",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10341239A",
+          "author": "Art Wolfe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10104813A",
+          "author": "Austin Baechle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15838564A",
+          "author": "Azuki,Barbara Rossi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6968014A",
+          "author": "B. J. Gallagher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9511838A",
+          "author": "B. P. Puri",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10726792A",
+          "author": "Barbara Rossi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7314680A",
+          "author": "Barry Bland",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6815324A",
+          "author": "Barry Hutchison",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605573A",
+          "author": "Beatrice van Slee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9727962A",
+          "author": "Becca Zerkin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7135354A",
+          "author": "Becky Matheson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9609147A",
+          "author": "Ben Croll",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1408221A",
+          "author": "Ben Page",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16278718A",
+          "author": "Ben Wilgus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795733A",
+          "author": "Bhagavan \"Doc\" Antle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7010802A",
+          "author": "Bhagavan Antle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL233950A",
+          "author": "Bibi Jordan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4931053A",
+          "author": "Bill Morrison",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4620254A",
+          "author": "Bill Robinson - undifferentiated",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL716023A",
+          "author": "Bill Walton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3202469A",
+          "author": "Birgit Krols",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8093216A",
+          "author": "Blizzard Entertainment Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4849919A",
+          "author": "Bob Fisher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7598681A",
+          "author": "Bob Minkin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604672A",
+          "author": "Bobby Moynihan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6440093A",
+          "author": "Brad Bird",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14043830A",
+          "author": "Brad Pitt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7522805A",
+          "author": "Brandon Easton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2770431A",
+          "author": "Brandon T. Snider",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5325318A",
+          "author": "Brendan Kirby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2880023A",
+          "author": "Brett Morgen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2838738A",
+          "author": "Brett Rector",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4888816A",
+          "author": "Brian Andreas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7521695A",
+          "author": "Brian Levant",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2691726A",
+          "author": "Brian Murphy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106372A",
+          "author": "Brian Oglesbee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8362186A",
+          "author": "Briana Volk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2927581A",
+          "author": "Britt Salvesen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9516880A",
+          "author": "Brooks Peck",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL233264A",
+          "author": "Bruce Springsteen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3321418A",
+          "author": "Bruno MacDonald",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1519253A",
+          "author": "Bryan Michael Stoller",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL759624A",
+          "author": "Byron Preiss",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5261635A",
+          "author": "Cameron Crowe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9501587A",
+          "author": "Campbell, Scott, Jr.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9812617A",
+          "author": "Cancelled",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9626528A",
+          "author": "Caribay M. Benavides",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3067035A",
+          "author": "Carl Palmer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2974283A",
+          "author": "Caroline Hall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8886580A",
+          "author": "Caroline Hennessy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL339765A",
+          "author": "Caroline Jones",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13571466A",
+          "author": "Carrie Nuttall-Peart",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10033203A",
+          "author": "Casey Gilly",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8364455A",
+          "author": "Cast of Critical Role",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7651666A",
+          "author": "Catherine Ard",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15058222A",
+          "author": "Charles Luckmann",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15006580A",
+          "author": "Charlie Borovsky",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8558770A",
+          "author": "Charlie Carillo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1427800A",
+          "author": "Charlie Price",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5199033A",
+          "author": "Chris Butler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1433629A",
+          "author": "Chris Hedges",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7519077A",
+          "author": "Chris Meledandri",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7307615A",
+          "author": "Chris Prince",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL528959A",
+          "author": "Chris Rainier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13536857A",
+          "author": "Chris Ruz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2675722A",
+          "author": "Chris Trevas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2977591A",
+          "author": "Christina Ward",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3100795A",
+          "author": "Christophe Bec",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6729692A",
+          "author": "Christopher Farnsworth",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3471230A",
+          "author": "Christopher Hastings",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7064814A",
+          "author": "Christopher Nolan (screenwriter)",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9632406A",
+          "author": "Christy Rupp",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9104831A",
+          "author": "Claire-France Thévenon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL247613A",
+          "author": "Clark, Roger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604561A",
+          "author": "Clay B. Moore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605227A",
+          "author": "Clementine Gendron",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106371A",
+          "author": "Cody Maverick",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7323523A",
+          "author": "Coleen Christian Burke",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9592392A",
+          "author": "Connie Imboden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7485798A",
+          "author": "Corinna Bechko",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13519700A",
+          "author": "Cryssy Cheung",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2793925A",
+          "author": "D. Watkins",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7530053A",
+          "author": "Damon Lindelof",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15061750A",
+          "author": "Dan Hsu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8367971A",
+          "author": "Dan Shoening",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2837828A",
+          "author": "Daniel Bukszpan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8182043A",
+          "author": "Danny Lore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7502065A",
+          "author": "Dave Seeley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7513855A",
+          "author": "David Bowie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL858999A",
+          "author": "David Burnett undifferentiated",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4706433A",
+          "author": "David Connolly",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3104632A",
+          "author": "David Fenton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2666272A",
+          "author": "David James",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7689664A",
+          "author": "David S Cohen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7527424A",
+          "author": "David S. Cohen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL381036A",
+          "author": "David Simon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1513507A",
+          "author": "David Taylor",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9725657A",
+          "author": "David Willardson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034590A",
+          "author": "Daytona Danielsen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8193523A",
+          "author": "Daytona Strong",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2710839A",
+          "author": "DC Comics",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8106143A",
+          "author": "Dean Kotz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2838733A",
+          "author": "Dean Takahashi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL712113A",
+          "author": "Deborah E. Lipstadt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL385636A",
+          "author": "Deborah Norville",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5262437A",
+          "author": "Dennis O'Neil",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7231234A",
+          "author": "Derek Fridolfs",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7670321A",
+          "author": "Desirée de Fez",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL386762A",
+          "author": "Diana Landau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9219681A",
+          "author": "Dimitris Yeros",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605354A",
+          "author": "Doc Antle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL922099A",
+          "author": "Don Hunstein",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL398175A",
+          "author": "Donald Trump",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6884186A",
+          "author": "Doogie Horner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7668878A",
+          "author": "Dr. Egon Spengler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7668877A",
+          "author": "Dr. Ray Stantz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8307095A",
+          "author": "Dragan Kordic",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3092960A",
+          "author": "Dylan Cole",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6726172A",
+          "author": "Earl Kress",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15001899A",
+          "author": "Earth Aware Earth Aware Editions",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9626527A",
+          "author": "Earth Aware Earth Aware Kids",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7627779A",
+          "author": "Ed Leimbacher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9531323A",
+          "author": "Eduardo Mello",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL977882A",
+          "author": "Eduardo Morales",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL341986A",
+          "author": "Edward Albee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2827603A",
+          "author": "Edward Gross",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL141176A",
+          "author": "Edward Osborne Wilson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8006882A",
+          "author": "El Primo Ramón",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8301386A",
+          "author": "Elena Iarussi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12920239A",
+          "author": "Elena P. Craig",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15005599A",
+          "author": "Elena Pons Craig",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2882536A",
+          "author": "Elisabeth Vincentelli",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13538316A",
+          "author": "Elizabeth Fish",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7635191A",
+          "author": "Ella Schwartz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605020A",
+          "author": "Ellen Wolff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10209609A",
+          "author": "Ellie Goldwine",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2805596A",
+          "author": "Emma Bernay",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3074575A",
+          "author": "Epic",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8117093A",
+          "author": "Epic Games Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9593673A",
+          "author": "Eric Buterbaugh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3120751A",
+          "author": "Eric Corbeyran",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9519732A",
+          "author": "Eric Gargiulo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5695222A",
+          "author": "Eric Guillon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7303060A",
+          "author": "Eric Kripke",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3102997A",
+          "author": "Eric Meola",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5537110A",
+          "author": "Eric Singer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15005657A",
+          "author": "Erik Burnham",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7903992A",
+          "author": "Erin Hunting",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3012833A",
+          "author": "Ernest Wilkins",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2733960A",
+          "author": "Eugenia Bone",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7608572A",
+          "author": "Eva Kolenko",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13538776A",
+          "author": "Fabien Labbé",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10009974A",
+          "author": "Fifty-Nine Fifty-Nine Parks",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12932541A",
+          "author": "Flaviu Pop",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9362500A",
+          "author": "Florin Rotar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3011909A",
+          "author": "Flynn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13822397A",
+          "author": "Fox, Fred, Jr.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9593163A",
+          "author": "Frank Ockenfels",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2864379A",
+          "author": "Frank Tieri",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12933955A",
+          "author": "Gabriel &quot;Gator&quot; Guilbeau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1438705A",
+          "author": "Gail Simone",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795731A",
+          "author": "Gardner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1278758A",
+          "author": "Gareth Edwards",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7495341A",
+          "author": "Gary K. Wolfe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7517417A",
+          "author": "Gavin Hood",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3021242A",
+          "author": "Geoffrey Bonnycastle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1206255A",
+          "author": "Gerry Badger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7975253A",
+          "author": "Gianluca Maconi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL397771A",
+          "author": "Giles Sparrow",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9619695A",
+          "author": "Giuseppe Di Maio",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9632257A",
+          "author": "Giuseppe DiMaio",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL474827A",
+          "author": "Glenn O'Brien",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10303226A",
+          "author": "Graeme Green",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2812812A",
+          "author": "Graham Nash",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9519003A",
+          "author": "Greg Anzalone",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL916117A",
+          "author": "Greg Long",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7540283A",
+          "author": "Greg MacGillivray",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9601834A",
+          "author": "Greg Menzie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL22429A",
+          "author": "Greg Rucka",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2934808A",
+          "author": "Gregory Green",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13610679A",
+          "author": "Grieg Fraser",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8350477A",
+          "author": "Guilllermo de Toro",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7525737A",
+          "author": "Guy Davis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2919478A",
+          "author": "Guy Troughton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9476843A",
+          "author": "Guy Webster",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3069018A",
+          "author": "Hans Christian of Rasa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL197474A",
+          "author": "Hansen, Eric",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9381169A",
+          "author": "Hart",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7589102A",
+          "author": "Hawk Ostby",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2821114A",
+          "author": "HBO",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605553A",
+          "author": "Heidi Kuhn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1387821A",
+          "author": "Henry Winkler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL650914A",
+          "author": "Himanshu Prabha Ray",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8169453A",
+          "author": "Horacio Cassinelli",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3760447A",
+          "author": "Horst M. Rechelbacher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8613956A",
+          "author": "Howard Ungerleider",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13699540A",
+          "author": "Hugh Francis Anderson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3150205A",
+          "author": "Iain McCaig",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106376A",
+          "author": "Iain Mccaig",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7299417A",
+          "author": "Ian Flynn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3394005A",
+          "author": "Ian Nathan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9728203A",
+          "author": "Ian Somerhalder",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15058223A",
+          "author": "Ian Yolles",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599322A",
+          "author": "Inc Striker Entertainment",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9607519A",
+          "author": "Insight Comics",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15803826A",
+          "author": "Insight Editions",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15058556A",
+          "author": "insight editions",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9602711A",
+          "author": "Insight Edtions",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15859412A",
+          "author": "Insight Insight Editions,Andrea Robinson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604684A",
+          "author": "Insight Kids",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9608375A",
+          "author": "Insight Luminaries",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1434497A",
+          "author": "Ira Rosen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8072073A",
+          "author": "Iris Compiet",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7890566A",
+          "author": "Irma Kniivila",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16232720A",
+          "author": "iSeek Ltd",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7640366A",
+          "author": "Ivan Cohen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9603053A",
+          "author": "Ivan Koritarev",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1509466A",
+          "author": "J. E. Bright",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL220530A",
+          "author": "J. Gregory Keyes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7475303A",
+          "author": "J. J. Llewellyn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8268356A",
+          "author": "J. Phillip Jones",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1394659A",
+          "author": "J. W. Rinzler",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8654092A",
+          "author": "J.H Wyman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12231296A",
+          "author": "Jack Black",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12931492A",
+          "author": "Jada Yuan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2980552A",
+          "author": "Jake Black",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8183838A",
+          "author": "Jake S. Friedman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7296009A",
+          "author": "James Asmus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7463690A",
+          "author": "James Cameron",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1397865A",
+          "author": "James Diaz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1437246A",
+          "author": "James H. Bae",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2926128A",
+          "author": "James Hetfield",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7621720A",
+          "author": "Jamie Evans",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL581347A",
+          "author": "Jane Wilsher",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3104635A",
+          "author": "Janice Gates",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6627310A",
+          "author": "Jason Felix",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3056254A",
+          "author": "Jason Felix",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9597724A",
+          "author": "Jason Mewes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9498692A",
+          "author": "Jay Blakesburg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7139342A",
+          "author": "Jay Harman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3048689A",
+          "author": "Jean Dufaux",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8654646A",
+          "author": "Jean-Paul Bordier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6283882A",
+          "author": "Jeff Harvey",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1395001A",
+          "author": "Jeff Mariotte",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8654093A",
+          "author": "Jeff Pinkner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7654792A",
+          "author": "Jeff Sullivan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1237197A",
+          "author": "Jeff Tamarkin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5884104A",
+          "author": "Jeffrey Richardson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12931332A",
+          "author": "Jeffrey Zornow",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6788064A",
+          "author": "Jenna Helland",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8477237A",
+          "author": "Jennifer Prugh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795738A",
+          "author": "Jerome Brunet",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11543013A",
+          "author": "JERRY BECK",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12630951A",
+          "author": "Jess Barber",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13240450A",
+          "author": "Jessie Hassett",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7591525A",
+          "author": "Jia Lu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8184622A",
+          "author": "Jim Charlier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7689291A",
+          "author": "Jim Henneman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2864343A",
+          "author": "Jim Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6899171A",
+          "author": "Jim Marshall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1468987A",
+          "author": "Jim McDermott",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7609271A",
+          "author": "Jim Shedden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16036239A",
+          "author": "Jim Viscardi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2943973A",
+          "author": "Jock",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8365419A",
+          "author": "Jody Eddy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3079967A",
+          "author": "Joe Funk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2667453A",
+          "author": "Joel Bernstein",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3627716A",
+          "author": "Joel Meadows",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL26661A",
+          "author": "Joel Selvin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7040335A",
+          "author": "Joey L.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16037113A",
+          "author": "Joey Logano",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2910157A",
+          "author": "John Carter Cash",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3842009A",
+          "author": "John Cash",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12285726A",
+          "author": "John Cassar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL473596A",
+          "author": "John Davison",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL38528A",
+          "author": "John Dean",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL73005A",
+          "author": "John R. Mullaney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7482877A",
+          "author": "John Reppion",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3274204A",
+          "author": "John Rhett Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL46578A",
+          "author": "John Wood",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106369A",
+          "author": "Jon Cassar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6779377A",
+          "author": "Jon Robinson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9125542A",
+          "author": "Jon-Paul Harrison",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL775495A",
+          "author": "Jonathon Porritt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8369084A",
+          "author": "Jordan Alsaqa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12275447A",
+          "author": "Josh Brolin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9510395A",
+          "author": "Josh Gowdy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6400347A",
+          "author": "Joshua Greene",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9606187A",
+          "author": "Joshua Sky",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL19446A",
+          "author": "Judi Barrett",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13637136A",
+          "author": "Juli Anne",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7300491A",
+          "author": "Julie Plec",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10184295A",
+          "author": "Julie Weinstein",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7319610A",
+          "author": "Justin Erickson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7919659A",
+          "author": "Justin Hernandez",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7307431A",
+          "author": "Justin Stangel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9610998A",
+          "author": "Kamla Kapur",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9624944A",
+          "author": "Kara Mickelson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3766318A",
+          "author": "Karen Falk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7883900A",
+          "author": "Karl Johnsson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL243527A",
+          "author": "Kate Jerome",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599586A",
+          "author": "Kate York",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7349782A",
+          "author": "Kathi Burns",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3966531A",
+          "author": "Katja Centomo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7787433A",
+          "author": "Keegan Kuhn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4992909A",
+          "author": "Keith McDonald",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10455642A",
+          "author": "Kelly Crandall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9231744A",
+          "author": "Kenny Porter",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604920A",
+          "author": "Kerry Sanders",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2813035A",
+          "author": "Kevin Crossley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7067637A",
+          "author": "Kevin Smith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5268514A",
+          "author": "Kevin Williamson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5303929A",
+          "author": "Kevin Wilson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605601A",
+          "author": "Kiké J. Díaz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7334618A",
+          "author": "Kim Laidlaw",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106378A",
+          "author": "Kinuko Y. Craft",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7787432A",
+          "author": "Kip Andersen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7145343A",
+          "author": "Kirk Demarais",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599010A",
+          "author": "Kirk West",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1484637A",
+          "author": "Krishna Das",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9630595A",
+          "author": "Kristen Mulrooney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2864401A",
+          "author": "Kyle Hotz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10380733A",
+          "author": "Kyle Thomas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7012103A",
+          "author": "Landry Q. Walker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL976669A",
+          "author": "Larry Hama",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3065428A",
+          "author": "Laura Allred",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3324808A",
+          "author": "Laura J. Shapiro",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034426A",
+          "author": "Lauren Lauren Roberts",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6935136A",
+          "author": "Lauren Wilson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7646743A",
+          "author": "Leah Moore",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11790296A",
+          "author": "Leah Parker",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6618251A",
+          "author": "LeBron James",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9619504A",
+          "author": "Leo Carver",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7203318A",
+          "author": "Leonard Maltin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL386517A",
+          "author": "Leonard Maltin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3105853A",
+          "author": "Les Claypool",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9308518A",
+          "author": "Les Spink",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2274078A",
+          "author": "Liam O'Brien",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL459789A",
+          "author": "Linda Sunshine",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2930848A",
+          "author": "Linda Wolf",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7201092A",
+          "author": "Lisa Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2854820A",
+          "author": "Lisa Rojany",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7322057A",
+          "author": "Livio Ramondelli",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106366A",
+          "author": "Lorne Peterson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9521502A",
+          "author": "Lorne Resnick",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL249574A",
+          "author": "Louise Simonson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL583766A",
+          "author": "Lucas, John",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2790713A",
+          "author": "Lucinda Dickens Hawksley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13534102A",
+          "author": "Lukasz Liszko",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11343365A",
+          "author": "Lunique",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL657523A",
+          "author": "Lynn Goldsmith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3863500A",
+          "author": "M. Zachary Sherman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9260396A",
+          "author": "Ma Yi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8158469A",
+          "author": "Mahaveer Swami",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16036240A",
+          "author": "Mallory Murphy Viscardi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4371444A",
+          "author": "Mandakranta Bose",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605912A",
+          "author": "Mandala Publshing Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9141281A",
+          "author": "Marc Aumont",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8613865A",
+          "author": "Marc Borstel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9606250A",
+          "author": "Marc Hadrien",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL834303A",
+          "author": "Marc Scott Zicree",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8065561A",
+          "author": "Marcus To",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9608284A",
+          "author": "Marianna Linz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7589101A",
+          "author": "Mark Fergus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2342828A",
+          "author": "Mark Salisbury",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3235723A",
+          "author": "Mark Sumerak",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL192203A",
+          "author": "Mark Verheiden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL186023A",
+          "author": "Mark Weiss",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599728A",
+          "author": "Markus Pansegrau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL386398A",
+          "author": "Marshall, Jim",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2876099A",
+          "author": "Marsheila Rockwell",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2632101A",
+          "author": "Marvel Comics",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15003244A",
+          "author": "Maryna Kostiushko",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605850A",
+          "author": "Mathieu Moreau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7903419A",
+          "author": "Mathieu Reynes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL548736A",
+          "author": "Matt Zoller Seitz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7310224A",
+          "author": "Matthew Dow Smith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL594686A",
+          "author": "Matthew Welch",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12580800A",
+          "author": "Matthieu Pinon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6402654A",
+          "author": "Maureen O'Hara",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7652299A",
+          "author": "Meagan Marie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12933710A",
+          "author": "Melendez",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16034668A",
+          "author": "Mercenary of Dunna",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7493705A",
+          "author": "Michael Berenbaum",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2776327A",
+          "author": "Michael Bush",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL844659A",
+          "author": "Michael Dougherty",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106367A",
+          "author": "Michael Franti",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8735519A",
+          "author": "Michael J. Komarck",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2727358A",
+          "author": "Michael Klastorin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3477047A",
+          "author": "Michael Morpurgo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7652021A",
+          "author": "Michael Owen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2921486A",
+          "author": "Michael Penick",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL539266A",
+          "author": "Michael Pollan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL459403A",
+          "author": "Michael R. Goldman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8612834A",
+          "author": "Mickey Neilson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8267932A",
+          "author": "Mikael Hed",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL845432A",
+          "author": "Mike Lang",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9603420A",
+          "author": "Mike Sass",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2466424A",
+          "author": "Miran Kim",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795700A",
+          "author": "Miranda Macpherson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7313496A",
+          "author": "Mirco Pierfederici",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3878626A",
+          "author": "Misha Gordin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9531162A",
+          "author": "Molly Kempf Hodgins",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16037404A",
+          "author": "Mona May",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7905237A",
+          "author": "Mondo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10862770A",
+          "author": "Monica Corcoran Harel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1435157A",
+          "author": "Monique Peterson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11266717A",
+          "author": "Morgan English",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13537581A",
+          "author": "Morgan Ormond",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15727818A",
+          "author": "Morgan Shaver",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL530548A",
+          "author": "Morton Beebe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8286626A",
+          "author": "Nadia Oxford",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2752400A",
+          "author": "Nana Visitor",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8665874A",
+          "author": "Naoki Yoshida",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7591535A",
+          "author": "Narada Michael Walden",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10551735A",
+          "author": "Natalie Rizzo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7795730A",
+          "author": "Nate Olson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3207285A",
+          "author": "New Line Cinema",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4768717A",
+          "author": "Nicholas Knight",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7319754A",
+          "author": "Nick Carpenter",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7674826A",
+          "author": "Nick Nunziata",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3966537A",
+          "author": "Nicolas Jarry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16458251A",
+          "author": "Nikolaj Coster-Waldau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7523838A",
+          "author": "Nilah Magruder",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL407240A",
+          "author": "Noel Hynd",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5327875A",
+          "author": "Noel Murray",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9624812A",
+          "author": "Nyanyika Banda",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7625581A",
+          "author": "Olivier Peru",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7519407A",
+          "author": "Oscar Isaac",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7903516A",
+          "author": "Our Place Our Place World Heritage",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6602685A",
+          "author": "Pablo Andrés",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6111173A",
+          "author": "Paolo Hewitt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL255519A",
+          "author": "Paolo Hewitt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9594704A",
+          "author": "Paramount Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7604493A",
+          "author": "Parvati Markus",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9623689A",
+          "author": "Patricia Hooning",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL46949A",
+          "author": "Paul Dini",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL69890A",
+          "author": "Paul Eschbach",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7059397A",
+          "author": "Paul Koudounaris",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1606875A",
+          "author": "Paul Saltzman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL532136A",
+          "author": "Paul Stamets",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4956945A",
+          "author": "Paul Terry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9728204A",
+          "author": "Paul Wesley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7670263A",
+          "author": "Paula M Block",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2747570A",
+          "author": "Paula M. Block",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7308249A",
+          "author": "Pepe Le Pew",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2935627A",
+          "author": "Peter Beren",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL48494A",
+          "author": "Peter Berg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL368973A",
+          "author": "Peter Cowie",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9142922A",
+          "author": "Peter Markowski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9509868A",
+          "author": "Peter Pantazis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9362499A",
+          "author": "Peter S Temes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1420528A",
+          "author": "Peter Simon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL14747792A",
+          "author": "Philippe Bunel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL540629A",
+          "author": "Pico Iyer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8294751A",
+          "author": "Poppy O'Neill",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10392708A",
+          "author": "Prakriti Goswami",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9611225A",
+          "author": "Printed in Printed in Blood",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2956000A",
+          "author": "Rachel Fuller",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9520458A",
+          "author": "Rachel Roubicek",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7607591A",
+          "author": "Radhanath Swami",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8104668A",
+          "author": "Ralph Consentino",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2631311A",
+          "author": "Randall Frakes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10303225A",
+          "author": "Ray Cappo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL21868A",
+          "author": "Ray Richmond",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8168059A",
+          "author": "Rebecca Coffindaffer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7358785A",
+          "author": "Rebecca Sugar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605495A",
+          "author": "Reenita Malhorta Hora",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3145492A",
+          "author": "Regnault",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9611754A",
+          "author": "Renny Castellan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9986262A",
+          "author": "Ria Maria Lee",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9611960A",
+          "author": "Rich Davies",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8065632A",
+          "author": "Richard Beinstock",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL321567A",
+          "author": "Richard Evans Schultes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9253470A",
+          "author": "Richard Makin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3863191A",
+          "author": "Richard Pace",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL506406A",
+          "author": "Richard Panchyk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7324732A",
+          "author": "Richard Von Busack",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2741756A",
+          "author": "Richie Unterberger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8099899A",
+          "author": "Ricky Lovas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9597358A",
+          "author": "Rob Auten",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7898913A",
+          "author": "Rob Halford",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7035045A",
+          "author": "Robb Pearlman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2702059A",
+          "author": "Robert Duvall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1426498A",
+          "author": "Robert Greenberger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13206068A",
+          "author": "Robert Greenberger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5171536A",
+          "author": "Robert Knight",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6864192A",
+          "author": "Robert M. Knight",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16050394A",
+          "author": "Robert Stromberg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3927895A",
+          "author": "Roberto Orci",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1028066A",
+          "author": "Rodger Smith",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7883013A",
+          "author": "Roland Griffiths PHD",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7903999A",
+          "author": "Romina Tempest",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3088270A",
+          "author": "Ron van der Meer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2650601A",
+          "author": "Rosenthal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9595958A",
+          "author": "Rovio Entertainment Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2750969A",
+          "author": "Roy Disney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10521557A",
+          "author": "Rui Ricardo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8042392A",
+          "author": "Rusty Long",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3690664A",
+          "author": "Ryan Quinn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13534103A",
+          "author": "Ryan Valle",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8185104A",
+          "author": "Sabrina Weiss",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9619374A",
+          "author": "Sadhvi Bhagawati Saraswati",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2678787A",
+          "author": "Saito",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9607887A",
+          "author": "Samuel C. Spitale",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11355252A",
+          "author": "Sandra Rosner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL12931306A",
+          "author": "Sandy K. Snugly",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7415904A",
+          "author": "Sara B. Elfgren",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4319883A",
+          "author": "Sarah Madsen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL713824A",
+          "author": "Scott Gutterman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604132A",
+          "author": "Scott Kester",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7589103A",
+          "author": "Scott Mitchell Rosenberg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2677807A",
+          "author": "Scott Snyder",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1571495A",
+          "author": "Sean O'Hagan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7652298A",
+          "author": "Sebastian Haley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9135716A",
+          "author": "SEGA",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9615929A",
+          "author": "Sergio Gómez Silván",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7483064A",
+          "author": "Shabda Kahn",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9605509A",
+          "author": "Shane Roeschlein",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5526216A",
+          "author": "Shane White",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3006511A",
+          "author": "Sharon Gannon",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9126905A",
+          "author": "Sheila O'Malley",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL402744A",
+          "author": "Sheri Tan",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10390179A",
+          "author": "Siddha",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9610636A",
+          "author": "Sideshow Collectibles",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8114322A",
+          "author": "Sideshow Collectibles Staff",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9519002A",
+          "author": "Sideshow Sideshow Collectibles",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2678417A",
+          "author": "Sidney Perkowitz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8077650A",
+          "author": "Simon Arizpe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2793664A",
+          "author": "Simon Guerrier",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL232944A",
+          "author": "Singer, Michael",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599585A",
+          "author": "Sonya Jasinski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8168606A",
+          "author": "Sophie Griotto",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9520075A",
+          "author": "Srila Bhakti Promode Puri Maharaj",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9594085A",
+          "author": "Srila Jagadananda Pandita",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2863987A",
+          "author": "Stan Williams",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8349625A",
+          "author": "Steffi Walthall",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL231965A",
+          "author": "Stephen Fry",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8041879A",
+          "author": "Stephen Mooney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9498691A",
+          "author": "Stetson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL547214A",
+          "author": "Steve Daly",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3857949A",
+          "author": "Steve Horton",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2965934A",
+          "author": "Steve O'Brien",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2903101A",
+          "author": "Steve Oedekerk",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9606142A",
+          "author": "Steven Lefcourt",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2872080A",
+          "author": "Stewart Copeland",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4912842A",
+          "author": "Storm Thorgerson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8654644A",
+          "author": "Stéphane Bileau",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8601545A",
+          "author": "Stéphanie Chaptal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604487A",
+          "author": "Sumerak",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9125541A",
+          "author": "Susan Alkaitis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10786880A",
+          "author": "Susana Polo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7883012A",
+          "author": "Suzanne Simard",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7313591A",
+          "author": "Suzi Eszterhas",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10391591A",
+          "author": "Swami B. B. Bodhayen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7651572A",
+          "author": "Tanya Carroll Richardson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8126207A",
+          "author": "Tanya Lapointe",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6789489A",
+          "author": "Tara Bennett",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106365A",
+          "author": "Tara Lynda Guber",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9613371A",
+          "author": "Teo Skaffa",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10692016A",
+          "author": "Terry Garcia",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7670264A",
+          "author": "Terry J Erdmann",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8653256A",
+          "author": "Thibaud Villanova",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13636784A",
+          "author": "Thibauld Villanova",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1023260A",
+          "author": "Thierry Smolderen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7098264A",
+          "author": "Thomas Gerbasi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL110879A",
+          "author": "Thomas L. Kelly",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2669159A",
+          "author": "Tim Daniel",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5097036A",
+          "author": "Tim Flach",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7528448A",
+          "author": "Tim League",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7635382A",
+          "author": "Tim MacWelch",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3764280A",
+          "author": "Tim Palen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL11337614A",
+          "author": "Tim Rita",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8141551A",
+          "author": "Tim Schafer",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1392479A",
+          "author": "Tim Waggoner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8311964A",
+          "author": "Titus Welliver",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13537582A",
+          "author": "Toby Sharp",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8613864A",
+          "author": "Todd Warger",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1662101A",
+          "author": "Tom Carroll",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8345237A",
+          "author": "Tom E. Sniegoski",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15064134A",
+          "author": "Tom Gerbasi",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL234288A",
+          "author": "Tom Grimm",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1079623A",
+          "author": "Tom Hardy",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL369392A",
+          "author": "Tom Jackson",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9604347A",
+          "author": "Tom McLaren",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3050861A",
+          "author": "Tom McWeeney",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL5009774A",
+          "author": "Tom Shone",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1394196A",
+          "author": "Tom Shone",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10391530A",
+          "author": "Tomas Hijo",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7318282A",
+          "author": "Tracey Miller-Zarneke",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL4996763A",
+          "author": "Tracey Miller-Zarneke",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL67633A",
+          "author": "Tracey West",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1425372A",
+          "author": "Trisha Biggar",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7655294A",
+          "author": "Troy Benjamin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9625159A",
+          "author": "Tugce Audoire",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8697994A",
+          "author": "Tyrael",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16597450A",
+          "author": "Valérie Prieur-Côté",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1399640A",
+          "author": "Van Burnham",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1400878A",
+          "author": "Vernon Mahabal",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8123856A",
+          "author": "Vic Malhotra",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6820910A",
+          "author": "Vicente Cifuentes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15854201A",
+          "author": "Victor Fusté,Zack Rosenberg",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7935438A",
+          "author": "Vincent Zhao",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL10033253A",
+          "author": "Virpi Mikkonen",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15842586A",
+          "author": "Vish Chatterji,Yogrishi Vishvketu",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7535420A",
+          "author": "Von Diaz",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL216984A",
+          "author": "W. Haden Blackman",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL232673A",
+          "author": "Wade Davis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3446650A",
+          "author": "Waggoner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7305770A",
+          "author": "Warner Bros Entertainment",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8307151A",
+          "author": "Warner Bros.",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3236999A",
+          "author": "Warren Haynes",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL3106370A",
+          "author": "Wendy Froud",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL15058225A",
+          "author": "Wendy Pieh",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL6589609A",
+          "author": "Wilford H. Welch",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7539677A",
+          "author": "Will Dennis",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL224084A",
+          "author": "Will Eisner",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL22936A",
+          "author": "William Joyce",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7883014A",
+          "author": "William RIchards PHD",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL1757985A",
+          "author": "William Service",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL340058A",
+          "author": "Wilson, Brian",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9623688A",
+          "author": "Woods Hole Woods Hole Oceanographic Institution",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL13016673A",
+          "author": "Wooga",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL7653697A",
+          "author": "Zahed Ramin",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL16036178A",
+          "author": "Zee Chang",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL8140220A",
+          "author": "zenescope",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9575414A",
+          "author": "Zé Carlos",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL9599936A",
+          "author": "Élian Black'Mor",
+          "number_of_books": 1
+        },
+        {
+          "author_id": "OL2262560A",
+          "author": "Κωνσταντίνος Καβάφης",
+          "number_of_books": 1
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "genre_or_subjects contains Open Library subject labels; Open Library does not have one consistently normalized genre field.",
+    "Publisher names are kept exactly as they appear in Edition records.",
+    "number_of_books counts distinct Open Library Works, not Editions."
+  ],
+  "source_dumps": {
+    "authors": "ol_dump_authors_2026-09-30.txt.gz",
+    "works": "ol_dump_works_2026-09-30.txt.gz",
+    "editions": "ol_dump_editions_2026-09-30.txt.gz"
+  }
+}
