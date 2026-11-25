@@ -20,9 +20,9 @@ Confusion matrix (rows=actual, columns=predicted):
      2      1      2      1
 
 Usage and timing across completed responses:
-  input_tokens: no values
-  output_tokens: no values
-  total_tokens: no values
+  input_tokens: total=217799, average=8711.96 (n=25)
+  output_tokens: total=10950, average=438.00 (n=25)
+  total_tokens: total=228749, average=9149.96 (n=25)
   thoughts_tokens: no values
   time_to_first_output_ms: no values
   time_to_completion_ms: total=516270, average=20650.80 (n=25)

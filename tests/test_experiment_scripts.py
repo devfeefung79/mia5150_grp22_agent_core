@@ -169,3 +169,20 @@ def test_evaluator_excludes_invalid_completions_from_classification_metrics(
 	assert 'Invalid matched completions: 1' in report
 	assert 'Macro-F1: 0.3333' in report
 	assert report_file.read_text(encoding='utf-8').startswith('Experiment: agent\n')
+
+
+def test_evaluator_reads_tokens_from_usage_or_metrics() -> None:
+	records = {
+		'OL1': {'response': {'usage': {'prompt_tokens': 100, 'completion_tokens': 10}}},
+		'OL2': {
+			'response': {
+				'metrics': {'input_tokens': 300, 'output_tokens': 30, 'tool_calls': 2}
+			}
+		},
+	}
+
+	lines = evaluate_experiments.response_metrics(records)
+
+	assert '  input_tokens: total=400, average=200.00 (n=2)' in lines
+	assert '  output_tokens: total=40, average=20.00 (n=2)' in lines
+	assert '  tool_calls: total=2, average=2.00 (n=1)' in lines

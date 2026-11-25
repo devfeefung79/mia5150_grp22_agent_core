@@ -145,8 +145,9 @@ def response_metrics(records: dict[str, dict[str, Any]]) -> list[str]:
 			'tool_calls': ('tool_calls',),
 		}
 		for field, candidates in aliases.items():
-			source = (
-				metrics
+			# The baseline reports tokens in `usage`; the agent reports them in `metrics`.
+			sources = (
+				(metrics,)
 				if field
 				in {
 					'time_to_first_output_ms',
@@ -155,17 +156,21 @@ def response_metrics(records: dict[str, dict[str, Any]]) -> list[str]:
 					'llm_calls',
 					'tool_calls',
 				}
-				else usage
+				else (usage, metrics)
 			)
-			for candidate in candidates:
-				value = source.get(candidate)
-				if (
-					isinstance(value, (int, float))
+			value = next(
+				(
+					value
+					for source in sources
+					for candidate in candidates
+					if isinstance(value := source.get(candidate), (int, float))
 					and not isinstance(value, bool)
 					and math.isfinite(value)
-				):
-					fields[field].append(value)
-					break
+				),
+				None,
+			)
+			if value is not None:
+				fields[field].append(value)
 		if metrics.get('budget_exhausted') is True:
 			budget_exhausted_count += 1
 
