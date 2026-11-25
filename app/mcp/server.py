@@ -1,16 +1,24 @@
 from fastmcp import FastMCP
 
-from app.tools.book_search_tools import search_book_by_isbn
-from app.tools.isbn_tools import validate_isbn
+from app.tools.bibliographic_tools import (
+	search_crossref_publication_metadata,
+	search_google_books_editions,
+	search_library_of_congress_digitized_books,
+	search_openalex_scholarly_works,
+)
+from app.tools.isbn_lookup import inspect_open_library_work_editions_and_check_isbn
 from app.tools.open_library_tools import search_open_library
 from app.tools.web import read_webpage, search_web
 
 mcp = FastMCP('Book Legitimacy MCP Server')
 
 # Register tools with the MCP server
-mcp.tool(validate_isbn)
-mcp.tool(search_book_by_isbn)
 mcp.tool(search_open_library)
+mcp.tool(search_google_books_editions)
+mcp.tool(search_crossref_publication_metadata)
+mcp.tool(search_openalex_scholarly_works)
+mcp.tool(search_library_of_congress_digitized_books)
+mcp.tool(inspect_open_library_work_editions_and_check_isbn)
 # search_web and read_webpage are LangChain tools; register their underlying coroutines so MCP
 # exposes the same names, docstrings and type hints.
 mcp.tool(search_web.coroutine, name='search_web')

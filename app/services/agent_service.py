@@ -123,6 +123,7 @@ def _summarize(
 			name=call['name'],
 			args=call.get('args') or {},
 			ok=results[call['id']].status != 'error' if call.get('id') in results else None,
+			output=results[call['id']].content if call.get('id') in results else None,
 		)
 		for message in ai_messages
 		for call in message.tool_calls

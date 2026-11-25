@@ -14,6 +14,7 @@ from app.schemas.book import (
 class ToolCallRecord(BaseModel):
 	name: str
 	args: dict[str, Any] = Field(default_factory=dict)
+	output: Any | None = None
 	# False when the tool returned an error; None when no result was recorded (for example, the
 	# step budget ran out before the call finished).
 	ok: bool | None = None

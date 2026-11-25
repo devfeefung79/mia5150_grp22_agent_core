@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 	app_name: str = 'Agent Core'
 
 	# common settings
-	# Output token cap shared by the baseline and the agent (env: MAX_TOKENS). The proposal's trial used 2,000; the structured output now holds six evidence notes plus a rationale, so the cap leaves room for it. Report the value used. 
+	# Output token cap shared by the baseline and the agent (env: MAX_TOKENS). The proposal's trial used 2,000; the structured output now holds six evidence notes plus a rationale, so the cap leaves room for it. Report the value used.
 	max_tokens: int = 24000
 	system_prompt: str = SYSTEM_PROMPT
 	top_k: int = 10
@@ -45,6 +45,7 @@ class Settings(BaseSettings):
 
 	# Tavily web search
 	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
+	google_books_api_key: SecretStr | None = Field(default=None, alias='GOOGLE_BOOKS_API_KEY')
 
 	# Langfuse tracing (disabled when either key is unset)
 	langfuse_public_key: SecretStr | None = Field(default=None, alias='LANGFUSE_PUBLIC_KEY')
