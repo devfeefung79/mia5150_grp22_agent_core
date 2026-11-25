@@ -19,6 +19,28 @@ def load_script(module_name: str):
 
 evaluate_experiments = load_script('evaluate_experiments')
 run_experiment = load_script('run_experiment')
+prepare_small_set = load_script('prepare_small_set')
+
+
+def test_small_set_rows_keep_report_and_add_top_level_work_id(tmp_path: Path) -> None:
+	report = {'work': {'work_id': 'OL2W', 'title': 'Two'}, 'authors': [], 'notes': ['n']}
+	(tmp_path / 'OL2W.json').write_text(json.dumps(report), encoding='utf-8')
+	(tmp_path / 'OL1W.json').write_text(json.dumps({'work': {'work_id': 'OL1W'}}), encoding='utf-8')
+	output_file = tmp_path / 'out' / 'set.jsonl'
+
+	prepare_small_set.write_jsonl(prepare_small_set.prepare_rows(tmp_path), output_file)
+
+	rows = [json.loads(line) for line in output_file.read_text(encoding='utf-8').splitlines()]
+	assert [row['work_id'] for row in rows] == ['OL1W', 'OL2W']
+	assert rows[1] == {'work_id': 'OL2W', **report}
+	assert run_experiment.load_test_data(output_file)[1]['work_id'] == 'OL2W'
+
+
+def test_small_set_rejects_work_id_that_does_not_match_file_name(tmp_path: Path) -> None:
+	(tmp_path / 'OL1W.json').write_text(json.dumps({'work': {'work_id': 'OL9W'}}), encoding='utf-8')
+
+	with pytest.raises(ValueError, match='does not match file name'):
+		prepare_small_set.prepare_rows(tmp_path)
 
 
 @pytest.mark.parametrize(

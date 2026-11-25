@@ -167,6 +167,27 @@ server by default, so the baseline and agent use the same model configuration.
    "unknown" labels. Langfuse tracing remains optional and uses the existing `.env`
    credentials described above.
 
+#### Running on `data/small_sets`
+
+`data/small_sets/dev_set` and `test_set` hold one Open Library report per book in the
+`{work, authors, publishers, notes}` shape, labeled in `data/dev_ground_truth.csv` and
+`data/test_ground_truth.csv`. Build the experiment input, then run and score each system
+with separate result files so the test-cases checkpoints are not reused:
+
+```bash
+python scripts/prepare_small_set.py --set dev_set      # writes data/small_sets/dev_set.jsonl
+python scripts/run_experiment.py --system baseline \
+  --input data/small_sets/dev_set.jsonl --output data/experiments/dev_baseline.jsonl
+python scripts/run_experiment.py --system agent \
+  --input data/small_sets/dev_set.jsonl --output data/experiments/dev_agent.jsonl
+python scripts/evaluate_experiments.py --system baseline --ground-truth data/dev_ground_truth.csv \
+  --results data/experiments/dev_baseline.jsonl --report data/experiments/dev_baseline_report.txt
+python scripts/evaluate_experiments.py --system agent --ground-truth data/dev_ground_truth.csv \
+  --results data/experiments/dev_agent.jsonl --report data/experiments/dev_agent_report.txt
+```
+
+Replace `dev` with `test` throughout for the test set.
+
 ### Tests
 
 ```bash
