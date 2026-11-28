@@ -49,7 +49,6 @@ def trace_operation(settings: object, name: str, input: object, **metadata: obje
 		name=name,
 		input=input,
 		metadata=metadata,
-		tags=['book-classification'],
 	) as span:
 		yield span
 
