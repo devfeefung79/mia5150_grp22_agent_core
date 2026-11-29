@@ -45,7 +45,6 @@ class Settings(BaseSettings):
 
 	# Tavily web search
 	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
-	google_books_api_key: SecretStr | None = Field(default=None, alias='GOOGLE_BOOKS_API_KEY')
 
 	# Langfuse tracing (disabled when either key is unset)
 	langfuse_public_key: SecretStr | None = Field(default=None, alias='LANGFUSE_PUBLIC_KEY')

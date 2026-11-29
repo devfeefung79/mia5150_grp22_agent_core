@@ -9,14 +9,8 @@ from app.services.agent_service import AgentService
 from tests.fakes import ScriptedToolModel, final_answer, make_request, make_settings, tool_call
 
 EXPECTED_TOOLS = {
-	'search_google_books_editions',
-	'search_crossref_publication_metadata',
-	'search_openalex_scholarly_works',
-	'search_library_of_congress_digitized_books',
-	'inspect_open_library_work_editions_and_check_isbn',
 	'search_open_library',
 	'search_web',
-	'read_webpage',
 }
 
 
@@ -31,18 +25,18 @@ def test_build_connection_uses_url_when_set() -> None:
 	assert build_connection(url) == {'transport': 'streamable_http', 'url': url}
 
 
-def test_stdio_server_exposes_all_tools() -> None:
+def test_stdio_server_exposes_only_search_tools() -> None:
 	tools = asyncio.run(MCPClient().get_tools())
 	assert {tool.name for tool in tools} == EXPECTED_TOOLS
 
 
-def test_agent_calls_tool_through_stdio_server() -> None:
+def test_agent_calls_search_tool_through_stdio_server() -> None:
 	model = ScriptedToolModel(
 		messages=iter(
 			[
 				tool_call(
-					'inspect_open_library_work_editions_and_check_isbn',
-					{'isbn': '123'},
+					'search_web',
+					{'query': ''},
 					'call_1',
 				),
 				final_answer('call_2', flag='red', label=1),
@@ -55,7 +49,7 @@ def test_agent_calls_tool_through_stdio_server() -> None:
 	assert response.result.label == Label.ILLEGITIMATE
 	assert response.metrics.tool_calls == 1
 	assert [(call.name, call.ok) for call in response.tool_trace] == [
-		('inspect_open_library_work_editions_and_check_isbn', True)
+		('search_web', True)
 	]
-	assert response.tool_trace[0].output
+	assert 'Query must be 1-350 characters.' in str(response.tool_trace[0].output)
 	assert response.metrics.mcp_startup_ms > 0
