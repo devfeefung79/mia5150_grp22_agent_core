@@ -100,6 +100,15 @@ Traces include the book metadata sent to the model and the resulting classificat
 not include personal or confidential information in book metadata unless it is approved
 for transmission to your model provider and Langfuse project.
 
+When Langfuse tracing is enabled in the API and the same keys are available to the experiment
+runner, each experiment run also downloads its Langfuse observations to a local JSONL file
+while leaving Cloud ingestion enabled. The runner prints the experiment run ID for filtering
+traces in Cloud. The local file defaults to `<result-name>.traces.jsonl` beside the result
+file; use `--trace-output` to choose another path. Each line contains one trace and all its
+observations, including inputs/outputs and run, work, and trace IDs. If export fails, rerunning
+the experiment retries saved trace IDs without rerunning completed classifications. Protect
+this file like the Langfuse project data.
+
 ### Agent (LangChain)
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
@@ -139,8 +148,10 @@ if the tool returned an error.
 
 ### Running baseline and agent experiments
 
-The labeled test set is `data/test-cases/test_data.jsonl` with labels in
-`data/test-cases/ground_truth.csv`. Both experiments use the same Google provider and API
+The labeled test set is `data/simplified_data_sets/test_set.jsonl` with labels in
+`data/simplified_data_sets/test_ground_truth.csv`. The development set is
+`data/simplified_data_sets/dev_set.jsonl` with labels in
+`data/simplified_data_sets/dev_ground_truth.csv`. Both experiments use the same Google provider and API
 server by default, so the baseline and agent use the same model configuration.
 
 1. Configure the model and tool credentials in `.env`, then start the API:
@@ -156,9 +167,26 @@ server by default, so the baseline and agent use the same model configuration.
    python scripts/run_experiment.py --system agent
    ```
 
+   To compare the dev set from `small_sets` and `simplified_data_sets`, run:
+
+   ```bash
+   bash scripts/run_experiments.sh
+   ```
+
+   It runs both baseline and agent on each input, saving results in a unique
+   `data/experiments/dev_comparison_<timestamp>` directory. When Langfuse is
+   configured, each result's trace export is saved beside it with a `.traces.jsonl`
+   suffix.
+
+   With Langfuse credentials configured, direct commands also write an observation
+   export alongside the results (for example, `agent.traces.jsonl`). The wrapper
+   gives each run a matching unique trace filename. For direct commands, override
+   the trace location with `--trace-output`.
+
    The scripts call `/api/v1/foundation/book/verify` and `/api/v1/agent/book/verify`,
-   respectively. They resume from their own JSONL checkpoint files:
-   `data/experiments/baseline.jsonl` and `data/experiments/agent.jsonl`. Set
+   respectively. Direct commands without `--output` resume from their default JSONL
+   checkpoint files: `data/experiments/baseline.jsonl` and
+   `data/experiments/agent.jsonl`. Set
    `BOOK_VERIFY_API_BASE_URL` if the server is not at `http://127.0.0.1:8000`. The
    baseline provider can be changed with `BOOK_VERIFY_FOUNDATION_PROVIDER`; the agent
    currently supports Google only. Use `--output` to start a separate run rather than
