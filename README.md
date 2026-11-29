@@ -1,4 +1,19 @@
-# Agent
+# Book Legitimacy Auditing Agent
+
+## Overview
+
+This is a Python 3.11+ book-legitimacy classification API. FastAPI wraps two verification
+flows and exposes them as JSON endpoints:
+
+- `POST /api/v1/foundation/book/verify` sends the book metadata to a selected foundation-model
+  provider (OpenAI, Anthropic, or Google) and returns a structured classification.
+- `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini. The agent can
+  call an MCP server over stdio for `search_open_library` and `search_web` evidence.
+
+Pydantic models validate requests and define response schemas. Settings are loaded from
+environment variables and `.env`; request and provider activity is logged, and Langfuse
+tracing is optional. The experiment scripts call the HTTP API, save JSONL results, and compare
+predictions against labeled data.
 
 ## Setup
 
@@ -106,9 +121,8 @@ Two outcomes are not genuine answers and should be counted separately when evalu
 - A response that does not match the schema fails with HTTP 502, in both systems.
 
 Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
-subprocess for each book (no separate process to run). It exposes `validate_isbn`,
-`search_book_by_isbn`, `search_open_library`, `search_web` and `read_webpage`. The web tools
-need `TAVILY_API_KEY` in `.env`.
+subprocess for each book (no separate process to run). It exposes `search_open_library` and
+`search_web`. The web search tool needs `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
