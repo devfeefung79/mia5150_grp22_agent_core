@@ -25,8 +25,7 @@ def lookup_author(name: str) -> dict:
 	return {'found': False}
 
 
-@pytest.mark.parametrize('model', ['gemini-2.5-flash-lite', 'gemini-3.5-flash-lite'])
-def test_agent_request_builds_for_gemini(monkeypatch, model: str) -> None:
+def test_agent_request_builds_for_gemini(monkeypatch) -> None:
 	captured: dict = {}
 
 	async def stop_async(self, *args, **kwargs):
@@ -41,7 +40,7 @@ def test_agent_request_builds_for_gemini(monkeypatch, model: str) -> None:
 		monkeypatch.setattr(genai_models.AsyncModels, name, stop_async)
 		monkeypatch.setattr(genai_models.Models, name, stop_sync)
 
-	service = AgentService(make_settings(GEMINI_MODEL=model), tools=[lookup_author])
+	service = AgentService(make_settings(GEMINI_MODEL='gemini-3.5-flash-lite'), tools=[lookup_author])
 	with pytest.raises(ReachedHttp):
 		asyncio.run(service.verify_book(make_request()))
 

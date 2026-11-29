@@ -29,6 +29,14 @@ class GoogleAIService:
 			prompt = f'{self.settings.system_prompt}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
 			started_at = perf_counter()
 			first_output_at: float | None = None
+			generation_config = {
+				'max_output_tokens': self.settings.max_tokens,
+				'thinking_summaries': 'none',
+				'tool_choice': 'none',
+			}
+			# Same thinking level as the agent (GEMINI_THINKING_LEVEL); unset leaves Gemini's default.
+			if self.settings.gemini_thinking_level:
+				generation_config['thinking_level'] = self.settings.gemini_thinking_level
 			with trace_generation(
 				self.settings,
 				'generate-classification',
@@ -47,11 +55,7 @@ class GoogleAIService:
 						api_version='v1beta',
 						model=f'models/{self.settings.gemini_model}',
 						input=prompt,
-						generation_config={
-							'max_output_tokens': self.settings.max_tokens,
-							'thinking_summaries': 'none',
-							'tool_choice': 'none',
-						},
+						generation_config=generation_config,
 						response_format=BookClassifierResult.model_json_schema(),
 						response_mime_type='application/json',
 						stream=False,
