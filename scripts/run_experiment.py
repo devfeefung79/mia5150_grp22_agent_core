@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent
-DEFAULT_INPUT_FILE = PROJECT_DIR / 'data' / 'test-cases' / 'test_data.jsonl'
+DEFAULT_INPUT_FILE = PROJECT_DIR / 'data' / 'simplified_data_sets' / 'test_set.jsonl'
 DEFAULT_OUTPUT_DIR = PROJECT_DIR / 'data' / 'experiments'
 ENDPOINTS = {
 	'baseline': '/api/v1/foundation/book/verify',
@@ -170,6 +170,24 @@ def _fetch_trace_observations_once(
 			auth=(public_key, secret_key),
 			timeout=30,
 		)
+		if getattr(response, 'status_code', None) == 429:
+			retry_after = response.headers.get('Retry-After')
+			if retry_after is None:
+				response.raise_for_status()
+			try:
+				delay_seconds = float(retry_after)
+			except ValueError as error:
+				raise ValueError(
+					f'Langfuse returned an invalid Retry-After value: {retry_after!r}'
+				) from error
+			if not math.isfinite(delay_seconds) or delay_seconds < 0:
+				raise ValueError(
+					f'Langfuse returned an invalid Retry-After value: {retry_after!r}'
+				)
+			delay_seconds = max(delay_seconds, 1.0)
+			print(f'Langfuse rate limit reached; retrying in {delay_seconds:g}s')
+			sleep(delay_seconds)
+			continue
 		response.raise_for_status()
 		payload: Any = response.json()
 		if not isinstance(payload, dict) or not isinstance(payload.get('data'), list):
@@ -217,10 +235,11 @@ def export_langfuse_traces(
 	public_key: str,
 	secret_key: str,
 ) -> int:
-	records = []
-	for work_id, trace_id, experiment_run_id in traces:
-		records.append(
-			{
+	output_file.parent.mkdir(parents=True, exist_ok=True)
+	record_count = 0
+	with output_file.open('a', encoding='utf-8', newline='\n') as output:
+		for work_id, trace_id, experiment_run_id in traces:
+			record = {
 				'experiment_run_id': experiment_run_id,
 				'work_id': work_id,
 				'trace_id': trace_id,
@@ -228,13 +247,10 @@ def export_langfuse_traces(
 					trace_id, base_url, public_key, secret_key
 				),
 			}
-		)
-
-	output_file.parent.mkdir(parents=True, exist_ok=True)
-	with output_file.open('a', encoding='utf-8', newline='\n') as output:
-		for record in records:
 			output.write(json.dumps(record, ensure_ascii=False) + '\n')
-	return len(records)
+			output.flush()
+			record_count += 1
+	return record_count
 
 
 def run_experiment(

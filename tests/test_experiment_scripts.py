@@ -20,6 +20,7 @@ def load_script(module_name: str):
 evaluate_experiments = load_script('evaluate_experiments')
 run_experiment = load_script('run_experiment')
 prepare_small_set = load_script('prepare_small_set')
+prepare_simplified_data_set = load_script('prepare_simplified_data_set')
 
 
 def test_small_set_rows_keep_report_and_add_top_level_work_id(tmp_path: Path) -> None:
@@ -43,6 +44,58 @@ def test_small_set_rejects_work_id_that_does_not_match_file_name(tmp_path: Path)
 		prepare_small_set.prepare_rows(tmp_path)
 
 
+def test_simplified_set_prepares_dev_set_with_new_shape(tmp_path: Path) -> None:
+	report = {
+		'work': {'work_id': 'OL2W', 'title': 'Two'},
+		'authors': [],
+		'publishers': [],
+		'notes': ['n'],
+	}
+	(tmp_path / 'OL2W.json').write_text(json.dumps(report), encoding='utf-8')
+
+	row = prepare_simplified_data_set.prepare_rows(tmp_path)[0]
+
+	assert row == {'work_id': 'OL2W', **report}
+
+
+def test_simplified_set_rejects_work_id_that_does_not_match_file_name(
+	tmp_path: Path,
+) -> None:
+	(tmp_path / 'OL1W.json').write_text(
+		json.dumps({'work': {'work_id': 'OL9W'}}),
+		encoding='utf-8',
+	)
+
+	with pytest.raises(ValueError, match='does not match file name'):
+		prepare_simplified_data_set.prepare_rows(tmp_path)
+
+
+def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) -> None:
+	dev_directory = tmp_path / 'dev_set'
+	test_directory = tmp_path / 'test_set'
+	dev_directory.mkdir()
+	test_directory.mkdir()
+	(dev_directory / 'OL1W.json').write_text(
+		json.dumps({'work': {'work_id': 'OL1W'}}),
+		encoding='utf-8',
+	)
+	(test_directory / 'OL2W.json').write_text(
+		json.dumps({'work': {'work_id': 'OL2W'}}),
+		encoding='utf-8',
+	)
+	monkeypatch.setattr(
+		prepare_simplified_data_set,
+		'SIMPLIFIED_DATA_SETS_DIR',
+		tmp_path,
+	)
+
+	prepare_simplified_data_set.prepare_set('dev_set')
+	prepare_simplified_data_set.prepare_set('test_set')
+
+	assert (tmp_path / 'dev_set.jsonl').is_file()
+	assert (tmp_path / 'test_set.jsonl').is_file()
+
+
 @pytest.mark.parametrize(
 	('system', 'endpoint'),
 	[
@@ -55,7 +108,7 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 ) -> None:
 	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
 	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
-	input_file = tmp_path / 'test_data.jsonl'
+	input_file = tmp_path / 'test_set.jsonl'
 	input_file.write_text(
 		'{"work_id":"OL1","title":"One"}\n{"work_id":"OL2","title":"Two"}\n',
 		encoding='utf-8',
@@ -102,7 +155,7 @@ def test_experiment_runner_can_select_one_work_id(
 ) -> None:
 	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
 	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
-	input_file = tmp_path / 'test_data.jsonl'
+	input_file = tmp_path / 'test_set.jsonl'
 	input_file.write_text(
 		'{"work_id":"OL1","title":"One"}\n{"work_id":"OL2","title":"Two"}\n',
 		encoding='utf-8',
@@ -145,7 +198,7 @@ def test_experiment_runner_exports_cloud_observations_to_separate_jsonl(
 	monkeypatch.setenv('LANGFUSE_PUBLIC_KEY', 'public-test')
 	monkeypatch.setenv('LANGFUSE_SECRET_KEY', 'secret-test')
 	monkeypatch.setenv('LANGFUSE_BASE_URL', 'https://langfuse.example')
-	input_file = tmp_path / 'test_data.jsonl'
+	input_file = tmp_path / 'test_set.jsonl'
 	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
 	output_file = tmp_path / 'agent.jsonl'
 	trace_output_file = tmp_path / 'agent-traces.jsonl'
@@ -239,12 +292,83 @@ def test_experiment_runner_exports_cloud_observations_to_separate_jsonl(
 	assert result_record['experiment_run_id'] == run_id
 
 
+def test_langfuse_trace_fetch_retries_after_rate_limit(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	responses = iter(
+		[
+			SimpleNamespace(
+				status_code=429,
+				headers={'Retry-After': '12'},
+				raise_for_status=lambda: None,
+			),
+			SimpleNamespace(
+				status_code=200,
+				headers={},
+				raise_for_status=lambda: None,
+				json=lambda: {
+					'data': [{'id': 'root', 'traceId': 'trace-1'}],
+					'meta': {},
+				},
+			),
+		]
+	)
+	delays = []
+	requests_made = []
+
+	def get(url, params, auth, timeout):
+		requests_made.append((url, params, auth, timeout))
+		return next(responses)
+
+	monkeypatch.setattr(run_experiment.requests, 'get', get)
+	monkeypatch.setattr(run_experiment, 'sleep', delays.append)
+
+	observations = run_experiment._fetch_trace_observations_once(
+		'trace-1',
+		'https://langfuse.example',
+		'public-test',
+		'secret-test',
+	)
+
+	assert [observation['id'] for observation in observations] == ['root']
+	assert delays == [12.0]
+	assert len(requests_made) == 2
+
+
+def test_langfuse_trace_export_keeps_completed_traces_on_later_failure(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	output_file = tmp_path / 'traces.jsonl'
+
+	def fetch(trace_id, base_url, public_key, secret_key):
+		if trace_id == 'trace-2':
+			raise RuntimeError('temporary export failure')
+		return [{'id': 'root', 'traceId': trace_id}]
+
+	monkeypatch.setattr(run_experiment, 'fetch_trace_observations', fetch)
+
+	with pytest.raises(RuntimeError, match='temporary export failure'):
+		run_experiment.export_langfuse_traces(
+			[
+				('OL1', 'trace-1', 'run-1'),
+				('OL2', 'trace-2', 'run-1'),
+			],
+			output_file,
+			'https://langfuse.example',
+			'public-test',
+			'secret-test',
+		)
+
+	records = [json.loads(line) for line in output_file.read_text(encoding='utf-8').splitlines()]
+	assert [record['trace_id'] for record in records] == ['trace-1']
+
+
 def test_experiment_runner_retries_saved_trace_export_without_reclassifying(
 	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
 	monkeypatch.setenv('LANGFUSE_PUBLIC_KEY', 'public-test')
 	monkeypatch.setenv('LANGFUSE_SECRET_KEY', 'secret-test')
-	input_file = tmp_path / 'test_data.jsonl'
+	input_file = tmp_path / 'test_set.jsonl'
 	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
 	output_file = tmp_path / 'agent.jsonl'
 	trace_output_file = tmp_path / 'agent.traces.jsonl'
