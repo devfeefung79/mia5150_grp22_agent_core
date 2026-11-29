@@ -1,10 +1,10 @@
 import logging
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
 
 from app.core.config import Settings, get_settings
-from app.core.observability import log_duration, trace_operation
+from app.core.observability import experiment_trace_metadata, log_duration, trace_operation
 from app.schemas.book import BookClassifierRequest, BookClassifierResponse, LLMProviderEnum
 from app.services.anthropic_ai_service import AnthropicAIService
 from app.services.google_ai_service import GoogleAIService
@@ -22,6 +22,8 @@ logger = logging.getLogger(__name__)
 )
 def classify_book(
 	request: BookClassifierRequest,
+	http_request: Request,
+	http_response: Response,
 	settings: Annotated[Settings, Depends(get_settings)],
 ) -> BookClassifierResponse:
 	try:
@@ -37,6 +39,7 @@ def classify_book(
 			{'book': request.book_metadata},
 			provider=request.provider.value,
 			feature='foundation',
+			**experiment_trace_metadata(http_request.headers),
 		) as trace:
 			with log_duration(
 				logger,
@@ -47,6 +50,7 @@ def classify_book(
 				response = service.classify_book(request)
 			if trace is not None:
 				trace.update(output=response.result.model_dump(mode='json'))
+				http_response.headers['X-Langfuse-Trace-ID'] = trace.trace_id
 			return response
 	except Exception as exc:
 		logger.exception(

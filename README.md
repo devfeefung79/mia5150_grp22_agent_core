@@ -85,6 +85,15 @@ Traces include the book metadata sent to the model and the resulting classificat
 not include personal or confidential information in book metadata unless it is approved
 for transmission to your model provider and Langfuse project.
 
+When Langfuse tracing is enabled in the API and the same keys are available to the experiment
+runner, each experiment run also downloads its Langfuse observations to a local JSONL file
+while leaving Cloud ingestion enabled. The runner prints the experiment run ID for filtering
+traces in Cloud. The local file defaults to `<result-name>.traces.jsonl` beside the result
+file; use `--trace-output` to choose another path. Each line contains one trace and all its
+observations, including inputs/outputs and run, work, and trace IDs. If export fails, rerunning
+the experiment retries saved trace IDs without rerunning completed classifications. Protect
+this file like the Langfuse project data.
+
 ### Agent (LangChain)
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
@@ -141,6 +150,10 @@ server by default, so the baseline and agent use the same model configuration.
    python scripts/run_experiment.py --system baseline
    python scripts/run_experiment.py --system agent
    ```
+
+   With Langfuse credentials configured, each command also writes a separate observation
+   export, such as `data/experiments/agent.traces.jsonl`. Override its location with
+   `--trace-output data/experiments/agent-cloud-traces.jsonl`.
 
    The scripts call `/api/v1/foundation/book/verify` and `/api/v1/agent/book/verify`,
    respectively. They resume from their own JSONL checkpoint files:

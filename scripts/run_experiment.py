@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 from time import sleep
 from typing import Any
+from uuid import uuid4
 
 import requests
 from dotenv import load_dotenv
@@ -18,6 +19,8 @@ ENDPOINTS = {
 	'agent': '/api/v1/agent/book/verify',
 }
 CLASS_LABELS = {0, 1, 2}
+TRACE_FIELDS = 'core,basic,time,io,metadata,model,usage,prompt,metrics,trace_context'
+TRACE_FETCH_ATTEMPTS = 6
 
 load_dotenv(PROJECT_DIR / '.env')
 
@@ -85,6 +88,155 @@ def load_completed_ids(output_file: Path) -> set[str]:
 	return work_ids
 
 
+def load_saved_trace_requests(output_file: Path) -> list[tuple[str, str, str]]:
+	if not output_file.exists():
+		return []
+
+	traces = []
+	with output_file.open(encoding='utf-8') as file:
+		for line_number, line in enumerate(file, start=1):
+			if not line.strip():
+				continue
+			record: Any = json.loads(line)
+			trace_id = record.get('trace_id')
+			if not trace_id:
+				continue
+			experiment_run_id = record.get('experiment_run_id')
+			work_id = record.get('work_id')
+			if not isinstance(trace_id, str) or not isinstance(experiment_run_id, str):
+				raise ValueError(
+					f'Invalid trace identifiers in {output_file} on line {line_number}'
+				)
+			if not isinstance(work_id, str):
+				raise ValueError(f'Invalid trace work_id in {output_file} on line {line_number}')
+			traces.append((work_id, trace_id, experiment_run_id))
+	return traces
+
+
+def load_exported_trace_ids(trace_file: Path) -> set[str]:
+	if not trace_file.exists():
+		return set()
+
+	trace_ids = set()
+	with trace_file.open(encoding='utf-8') as file:
+		for line_number, line in enumerate(file, start=1):
+			if not line.strip():
+				continue
+			try:
+				record: Any = json.loads(line)
+			except json.JSONDecodeError as error:
+				raise ValueError(f'Invalid JSON in {trace_file} on line {line_number}') from error
+			if (
+				not isinstance(record, dict)
+				or not isinstance(record.get('trace_id'), str)
+				or not isinstance(record.get('observations'), list)
+			):
+				raise ValueError(f'Invalid trace record in {trace_file} on line {line_number}')
+			trace_ids.add(record['trace_id'])
+	return trace_ids
+
+
+def langfuse_export_config() -> tuple[str, str, str] | None:
+	public_key = os.getenv('LANGFUSE_PUBLIC_KEY', '').strip()
+	secret_key = os.getenv('LANGFUSE_SECRET_KEY', '').strip()
+	if not public_key and not secret_key:
+		return None
+	if not public_key or not secret_key:
+		raise ValueError('Set both LANGFUSE_PUBLIC_KEY and LANGFUSE_SECRET_KEY to export traces')
+	base_url = os.getenv('LANGFUSE_BASE_URL', 'https://cloud.langfuse.com').rstrip('/')
+	return base_url, public_key, secret_key
+
+
+def _fetch_trace_observations_once(
+	trace_id: str,
+	base_url: str,
+	public_key: str,
+	secret_key: str,
+) -> list[dict[str, Any]]:
+	url = f'{base_url}/api/public/v2/observations'
+	params: dict[str, str | int] = {
+		'traceId': trace_id,
+		'fields': TRACE_FIELDS,
+		'expandMetadata': 'experiment_run_id,experiment_work_id,experiment_system',
+		'limit': 1000,
+	}
+	observations = []
+	seen_cursors = set()
+
+	while True:
+		response = requests.get(
+			url,
+			params=params,
+			auth=(public_key, secret_key),
+			timeout=30,
+		)
+		response.raise_for_status()
+		payload: Any = response.json()
+		if not isinstance(payload, dict) or not isinstance(payload.get('data'), list):
+			raise ValueError(f'Unexpected Langfuse observations response for trace {trace_id}')
+		for observation in payload['data']:
+			if not isinstance(observation, dict) or observation.get('traceId') != trace_id:
+				raise ValueError(f'Invalid observation returned for Langfuse trace {trace_id}')
+			observations.append(observation)
+
+		meta = payload.get('meta') or {}
+		cursor = meta.get('cursor') if isinstance(meta, dict) else None
+		if not cursor:
+			return observations
+		if cursor in seen_cursors:
+			raise ValueError(f'Langfuse repeated a pagination cursor for trace {trace_id}')
+		seen_cursors.add(cursor)
+		params['cursor'] = cursor
+
+
+def fetch_trace_observations(
+	trace_id: str,
+	base_url: str,
+	public_key: str,
+	secret_key: str,
+) -> list[dict[str, Any]]:
+	previous_snapshot: str | None = None
+	for attempt in range(TRACE_FETCH_ATTEMPTS):
+		observations = _fetch_trace_observations_once(trace_id, base_url, public_key, secret_key)
+		observations.sort(key=lambda item: str(item['id']))
+		snapshot = json.dumps(observations, sort_keys=True, ensure_ascii=False)
+		if observations and snapshot == previous_snapshot:
+			return observations
+		previous_snapshot = snapshot
+		if attempt + 1 < TRACE_FETCH_ATTEMPTS:
+			sleep(1)
+	raise RuntimeError(
+		f'Langfuse observations for trace {trace_id} did not become available and stable'
+	)
+
+
+def export_langfuse_traces(
+	traces: list[tuple[str, str, str]],
+	output_file: Path,
+	base_url: str,
+	public_key: str,
+	secret_key: str,
+) -> int:
+	records = []
+	for work_id, trace_id, experiment_run_id in traces:
+		records.append(
+			{
+				'experiment_run_id': experiment_run_id,
+				'work_id': work_id,
+				'trace_id': trace_id,
+				'observations': fetch_trace_observations(
+					trace_id, base_url, public_key, secret_key
+				),
+			}
+		)
+
+	output_file.parent.mkdir(parents=True, exist_ok=True)
+	with output_file.open('a', encoding='utf-8', newline='\n') as output:
+		for record in records:
+			output.write(json.dumps(record, ensure_ascii=False) + '\n')
+	return len(records)
+
+
 def run_experiment(
 	system: str,
 	input_file: Path,
@@ -94,6 +246,7 @@ def run_experiment(
 	timeout: float,
 	work_ids: set[str] | None = None,
 	delay_seconds: float = 2.0,
+	trace_output_file: Path | None = None,
 ) -> tuple[int, int]:
 	if system not in ENDPOINTS:
 		raise ValueError(f'Unsupported system {system!r}; choose baseline or agent')
@@ -101,6 +254,9 @@ def run_experiment(
 		raise ValueError('The LangChain agent currently supports only the google provider')
 	if not math.isfinite(delay_seconds) or delay_seconds < 0:
 		raise ValueError('Request delay must be a non-negative number of seconds')
+	langfuse_config = langfuse_export_config()
+	if trace_output_file is not None and langfuse_config is None:
+		raise ValueError('Langfuse trace export requires both Langfuse API keys')
 
 	rows = load_test_data(input_file)
 	if work_ids:
@@ -115,8 +271,21 @@ def run_experiment(
 	pending_rows = [row for row in rows if row['work_id'] not in completed_ids]
 	endpoint = f'{base_url.rstrip("/")}{ENDPOINTS[system]}'
 	output_file.parent.mkdir(parents=True, exist_ok=True)
+	trace_file = trace_output_file or output_file.with_name(f'{output_file.stem}.traces.jsonl')
+	trace_requests: dict[str, tuple[str, str, str]] = {}
+	if langfuse_config is not None:
+		exported_trace_ids = load_exported_trace_ids(trace_file)
+		trace_requests.update(
+			(trace_id, (work_id, trace_id, run_id))
+			for work_id, trace_id, run_id in load_saved_trace_requests(output_file)
+			if trace_id not in exported_trace_ids
+		)
 	response_count = 0
 	failed_count = 0
+	experiment_run_id = uuid4().hex
+	missing_trace_ids: list[str] = []
+	if langfuse_config is not None and pending_rows:
+		print(f'Langfuse experiment run ID: {experiment_run_id}')
 
 	with output_file.open('a', encoding='utf-8', newline='\n') as output:
 		for request_index, row in enumerate(pending_rows):
@@ -124,8 +293,18 @@ def run_experiment(
 				print(f'Waiting {delay_seconds:g}s before the next request')
 				sleep(delay_seconds)
 			request_body = {'provider': provider, 'book_metadata': row}
+			headers = {
+				'X-Experiment-Run-ID': experiment_run_id,
+				'X-Experiment-Work-ID': row['work_id'],
+				'X-Experiment-System': system,
+			}
 			try:
-				response = requests.post(endpoint, json=request_body, timeout=timeout)
+				response = requests.post(
+					endpoint,
+					json=request_body,
+					headers=headers,
+					timeout=timeout,
+				)
 				response.raise_for_status()
 				payload: Any = response.json()
 			except requests.RequestException as error:
@@ -145,21 +324,44 @@ def run_experiment(
 			if isinstance(label, bool) or not isinstance(label, int) or label not in CLASS_LABELS:
 				raise ValueError(f'Expected a class label (0, 1, or 2) for {row["work_id"]}')
 
+			trace_id = getattr(response, 'headers', {}).get('X-Langfuse-Trace-ID')
 			metrics = payload.get('metrics')
 			budget_exhausted = isinstance(metrics, dict) and metrics.get('budget_exhausted') is True
 			record = {
 				'work_id': row['work_id'],
 				'label': label,
 				'valid': not budget_exhausted,
+				'experiment_run_id': experiment_run_id,
 				'response': payload,
 			}
+			if trace_id:
+				record['trace_id'] = trace_id
+				if langfuse_config is not None:
+					trace_requests[trace_id] = (row['work_id'], trace_id, experiment_run_id)
 			output.write(json.dumps(record, ensure_ascii=False) + '\n')
 			output.flush()
+			if langfuse_config is not None and not trace_id:
+				missing_trace_ids.append(row['work_id'])
 			response_count += 1
 			print(f'Completed {row["work_id"]}: label={label}')
 
 	print(f'Wrote {response_count} responses to {output_file}')
 	print(f'{len(completed_ids)} previously completed; {failed_count} requests failed')
+	if langfuse_config is not None and trace_requests:
+		base_url, public_key, secret_key = langfuse_config
+		trace_count = export_langfuse_traces(
+			list(trace_requests.values()),
+			trace_file,
+			base_url,
+			public_key,
+			secret_key,
+		)
+		print(f'Exported {trace_count} Langfuse traces to {trace_file}')
+	if missing_trace_ids:
+		raise RuntimeError(
+			'Langfuse credentials are set but the API response did not include trace IDs for: '
+			+ ', '.join(missing_trace_ids)
+		)
 	return response_count, failed_count
 
 
@@ -192,6 +394,11 @@ def main(default_system: str = 'baseline') -> None:
 		help='Per-request timeout in seconds.',
 	)
 	parser.add_argument(
+		'--trace-output',
+		type=Path,
+		help='Local Langfuse observations JSONL path (default: <output>.traces.jsonl).',
+	)
+	parser.add_argument(
 		'--request-delay-seconds',
 		type=float,
 		default=float(os.getenv('BOOK_VERIFY_REQUEST_DELAY_SECONDS', '2')),
@@ -208,6 +415,7 @@ def main(default_system: str = 'baseline') -> None:
 		args.timeout,
 		set(args.work_ids) if args.work_ids else None,
 		args.request_delay_seconds,
+		args.trace_output,
 	)
 
 

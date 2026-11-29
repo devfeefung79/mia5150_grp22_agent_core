@@ -33,3 +33,21 @@ def test_trace_operation_uses_supported_langfuse_observation_arguments(monkeypat
 		'input': {'work_id': 'OL1'},
 		'metadata': {'provider': 'google'},
 	}
+
+
+def test_experiment_trace_metadata_uses_runner_headers() -> None:
+	assert observability.experiment_trace_metadata(
+		{
+			'X-Experiment-Run-ID': 'run-1',
+			'X-Experiment-Work-ID': 'OL1',
+			'X-Experiment-System': 'agent',
+		}
+	) == {
+		'experiment_run_id': 'run-1',
+		'experiment_work_id': 'OL1',
+		'experiment_system': 'agent',
+	}
+
+
+def test_experiment_trace_metadata_omits_unsupplied_headers() -> None:
+	assert observability.experiment_trace_metadata({}) == {}

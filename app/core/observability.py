@@ -1,5 +1,6 @@
 import logging
 import time
+from collections.abc import Mapping
 from contextlib import contextmanager
 from contextvars import ContextVar
 from functools import lru_cache
@@ -73,6 +74,20 @@ def langfuse_callback(settings: object):
 	from langfuse.langchain import CallbackHandler
 
 	return CallbackHandler()
+
+
+def experiment_trace_metadata(headers: Mapping[str, str]) -> dict[str, str]:
+	"""Copy experiment identifiers into trace metadata when supplied by the runner."""
+	header_fields = {
+		'X-Experiment-Run-ID': 'experiment_run_id',
+		'X-Experiment-Work-ID': 'experiment_work_id',
+		'X-Experiment-System': 'experiment_system',
+	}
+	return {
+		metadata_key: value
+		for header, metadata_key in header_fields.items()
+		if (value := headers.get(header))
+	}
 
 
 class ApplicationFormatter(logging.Formatter):
