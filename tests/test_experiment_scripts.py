@@ -1,5 +1,5 @@
-import json
 import importlib.util
+import json
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -129,6 +129,40 @@ def test_experiment_runner_can_select_one_work_id(
 
 	assert requested_work_ids == ['OL2']
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
+
+
+def test_experiment_runner_sends_openai_provider_for_baseline(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	input_file = tmp_path / 'dev_set.jsonl'
+	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
+	output_file = tmp_path / 'openai-baseline.jsonl'
+	requests = []
+
+	def post(url, json, timeout):
+		requests.append(json)
+		return SimpleNamespace(
+			raise_for_status=lambda: None,
+			json=lambda: {
+				'book': {'work_id': json['book_metadata']['work_id']},
+				'result': {'label': 1},
+				'metrics': {},
+			},
+		)
+
+	monkeypatch.setattr(run_experiment.requests, 'post', post)
+	run_experiment.run_experiment(
+		'baseline',
+		input_file,
+		output_file,
+		'http://localhost:8000',
+		'openai',
+		30,
+		delay_seconds=0,
+	)
+
+	assert requests[0]['provider'] == 'openai'
+	assert json.loads(output_file.read_text(encoding='utf-8'))['label'] == 1
 
 
 def test_evaluator_excludes_invalid_completions_from_classification_metrics(
