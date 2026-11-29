@@ -42,7 +42,8 @@ Codebook: assess each criterion with a red, green or neutral flag.
 
 6. Independent book recognition
    Red: no matching record in WorldCat or other major library catalogues, and no evidence of
-   distribution through established bookstores beyond online marketplace listings.
+   distribution through established bookstores (such as indigo.ca) beyond online marketplace 
+   listings.
    Green: the book appears in library catalogues, is held by libraries, or is demonstrably
    stocked by established physical bookstores.
 
