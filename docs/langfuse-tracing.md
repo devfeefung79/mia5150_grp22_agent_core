@@ -24,10 +24,17 @@ trace; agent requests create a `verify-book-agent` trace.
 
 ## 2. Start the API
 
-From the repository root in PowerShell:
+From the repository root in PowerShell (Windows):
 
 ```powershell
 .\venv\Scripts\Activate.ps1
+uvicorn app.main:app --reload
+```
+
+Or in a terminal on Linux:
+
+```bash
+source venv/bin/activate
 uvicorn app.main:app --reload
 ```
 
@@ -59,6 +66,26 @@ $response = Invoke-RestMethod `
 $response.result
 ```
 
+On Linux, use `curl` from another terminal:
+
+```bash
+curl --fail-with-body -sS \
+    -X POST 'http://localhost:8000/api/v1/foundation/book/verify' \
+    -H 'Content-Type: application/json' \
+    -d '{
+        "provider": "google",
+        "book_metadata": {
+            "title": "Example Book",
+            "authors": ["Example Author"],
+            "publication_years": [2020],
+            "subjects": ["History"],
+            "publishers": ["Example Press"]
+        }
+    }' | python3 -m json.tool
+```
+
+The classification is in the `result` field of the JSON response.
+
 The agent endpoint can also be traced. It currently accepts only the Google provider:
 
 ```powershell
@@ -78,6 +105,24 @@ Invoke-RestMethod `
     -Uri 'http://localhost:8000/api/v1/agent/book/verify' `
     -ContentType 'application/json' `
     -Body $body
+```
+
+On Linux:
+
+```bash
+curl --fail-with-body -sS \
+    -X POST 'http://localhost:8000/api/v1/agent/book/verify' \
+    -H 'Content-Type: application/json' \
+    -d '{
+        "provider": "google",
+        "book_metadata": {
+            "title": "Example Book",
+            "authors": ["Example Author"],
+            "publication_years": [2020],
+            "subjects": ["History"],
+            "publishers": ["Example Press"]
+        }
+    }' | python3 -m json.tool
 ```
 
 ## 4. Find and inspect the trace
