@@ -29,9 +29,6 @@ class GoogleAIService:
 			prompt = f'{self.settings.system_prompt}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
 			started_at = perf_counter()
 			first_output_at: float | None = None
-			completed_at: float | None = None
-			output_parts: list[str] = []
-			meta = None
 			with trace_generation(
 				self.settings,
 				'generate-classification',
@@ -44,7 +41,7 @@ class GoogleAIService:
 					provider='google',
 					model=self.settings.gemini_model,
 				):
-					stream = self.client.interactions.create(
+					interaction = self.client.interactions.create(
 						# response_mime_type (needed with response_format) is only accepted on v1beta,
 						# and newer google-genai releases default to v1.
 						api_version='v1beta',
@@ -57,22 +54,32 @@ class GoogleAIService:
 						},
 						response_format=BookClassifierResult.model_json_schema(),
 						response_mime_type='application/json',
-						stream=True,
+						stream=False,
 					)
-
-					for event in stream:
-						event_type = getattr(event, 'event_type', None)
-						if event_type == 'error':
-							raise RuntimeError('Gemini interaction stream returned an error event.')
-						if event_type == 'step.delta':
-							delta = getattr(event, 'delta', None)
-							if getattr(delta, 'type', None) == 'text':
-								if first_output_at is None:
-									first_output_at = perf_counter()
-								output_parts.append(delta.text)
-						elif event_type == 'interaction.completed':
-							completed_at = perf_counter()
-							meta = getattr(getattr(event, 'interaction', None), 'usage', None)
+				completed_at = perf_counter()
+				status = getattr(interaction, 'status', None)
+				if status != 'completed':
+					error_messages = []
+					for error in getattr(interaction, 'errors', None) or []:
+						if isinstance(error, dict):
+							error_code = error.get('code')
+							error_message = error.get('message')
+						else:
+							error_code = getattr(error, 'code', None)
+							error_message = getattr(error, 'message', None)
+						if error_code or error_message:
+							error_messages.append(
+								': '.join(
+									part
+									for part in (error_code, error_message)
+									if isinstance(part, str) and part
+								)
+							)
+					details = '; '.join(error_messages) or 'provider did not include error details'
+					raise RuntimeError(
+						f'Gemini interaction ended with status {status!r}: {details}'
+					)
+				meta = getattr(interaction, 'usage', None)
 				usage = GoogleUsageMetadata(
 					prompt_tokens=getattr(meta, 'total_input_tokens', None),
 					completion_tokens=getattr(meta, 'total_output_tokens', None),
@@ -82,9 +89,7 @@ class GoogleAIService:
 					completion_tokens_details=getattr(meta, 'output_tokens_by_modality', None),
 				)
 
-				if completed_at is None:
-					raise ValueError('Google AI interaction stream ended before completion.')
-				output_text = ''.join(output_parts)
+				output_text = getattr(interaction, 'output_text', None)
 				if not output_text:
 					raise ValueError('Google AI returned no book classification content.')
 				result = BookClassifierResult.model_validate_json(output_text)
