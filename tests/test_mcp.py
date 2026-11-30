@@ -11,6 +11,7 @@ from tests.fakes import ScriptedToolModel, final_answer, make_request, make_sett
 EXPECTED_TOOLS = {
 	'search_open_library',
 	'search_web',
+	'search_bookstores',
 }
 
 

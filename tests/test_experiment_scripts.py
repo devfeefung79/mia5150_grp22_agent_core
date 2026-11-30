@@ -44,18 +44,53 @@ def test_small_set_rejects_work_id_that_does_not_match_file_name(tmp_path: Path)
 		prepare_small_set.prepare_rows(tmp_path)
 
 
-def test_simplified_set_prepares_dev_set_with_new_shape(tmp_path: Path) -> None:
+def test_simplified_set_compresses_nested_rows(tmp_path: Path) -> None:
 	report = {
-		'work': {'work_id': 'OL2W', 'title': 'Two'},
-		'authors': [],
-		'publishers': [],
+		'work': {
+			'work_id': 'OL2W',
+			'title': 'Two',
+			'subjects': ['History'],
+			'edition_years': [2022, 2024],
+			'first_publish_year': 2022,
+		},
+		'authors': [
+			{
+				'author_id': 'OL1A',
+				'name': 'Author One',
+				'output': {'total_works': 12},
+				'sample_titles': ['A book', 'Another book'],
+				'profile': {'bio': 'dropped from the simplified row'},
+			}
+		],
+		'publishers': [
+			{
+				'name': 'Publisher One',
+				'distinct_authors': 42,
+				'top_authors': [['Author One', 5]],
+			}
+		],
 		'notes': ['n'],
 	}
 	(tmp_path / 'OL2W.json').write_text(json.dumps(report), encoding='utf-8')
 
 	row = prepare_simplified_data_set.prepare_rows(tmp_path)[0]
 
-	assert row == {'work_id': 'OL2W', **report}
+	assert row == {
+		'work_id': 'OL2W',
+		'title': 'Two',
+		'authors': [{'author_id': 'OL1A', 'name': 'Author One'}],
+		'genre_or_subjects': ['History'],
+		'other_works_by_author_count': {'OL1A': 12},
+		'sample_other_works_by_author': [
+			{'author_id': 'OL1A', 'author': 'Author One', 'title': 'A book'},
+			{'author_id': 'OL1A', 'author': 'Author One', 'title': 'Another book'},
+		],
+		'publication_years': [2022, 2024],
+		'first_publication_year': 2022,
+		'publisher': 'Publisher One',
+		'publisher_authors_count': 42,
+		'publisher_top_authors': [{'author': 'Author One', 'number_of_books': 5}],
+	}
 
 
 def test_simplified_set_rejects_work_id_that_does_not_match_file_name(
@@ -71,29 +106,49 @@ def test_simplified_set_rejects_work_id_that_does_not_match_file_name(
 
 
 def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) -> None:
-	dev_directory = tmp_path / 'dev_set'
-	test_directory = tmp_path / 'test_set'
-	dev_directory.mkdir()
+	source_directory = tmp_path / 'small_sets'
+	output_directory = tmp_path / 'simplified_data_sets'
+	dev_directory = source_directory / 'dev_set'
+	test_directory = source_directory / 'test_set'
+	dev_directory.mkdir(parents=True)
 	test_directory.mkdir()
 	(dev_directory / 'OL1W.json').write_text(
-		json.dumps({'work': {'work_id': 'OL1W'}}),
+		json.dumps({'work': {'work_id': 'OL1W'}, 'authors': [], 'publishers': []}),
 		encoding='utf-8',
 	)
 	(test_directory / 'OL2W.json').write_text(
-		json.dumps({'work': {'work_id': 'OL2W'}}),
+		json.dumps({'work': {'work_id': 'OL2W'}, 'authors': [], 'publishers': []}),
 		encoding='utf-8',
 	)
 	monkeypatch.setattr(
 		prepare_simplified_data_set,
+		'SMALL_SETS_DIR',
+		source_directory,
+	)
+	monkeypatch.setattr(
+		prepare_simplified_data_set,
 		'SIMPLIFIED_DATA_SETS_DIR',
-		tmp_path,
+		output_directory,
 	)
 
 	prepare_simplified_data_set.prepare_set('dev_set')
 	prepare_simplified_data_set.prepare_set('test_set')
 
-	assert (tmp_path / 'dev_set.jsonl').is_file()
-	assert (tmp_path / 'test_set.jsonl').is_file()
+	assert (output_directory / 'dev_set.jsonl').is_file()
+	assert (output_directory / 'test_set.jsonl').is_file()
+	assert json.loads((output_directory / 'dev_set.jsonl').read_text(encoding='utf-8')) == {
+		'work_id': 'OL1W',
+		'title': None,
+		'authors': [],
+		'genre_or_subjects': None,
+		'other_works_by_author_count': {},
+		'sample_other_works_by_author': [],
+		'publication_years': None,
+		'first_publication_year': None,
+		'publisher': None,
+		'publisher_authors_count': 0,
+		'publisher_top_authors': [],
+	}
 
 
 @pytest.mark.parametrize(
@@ -199,6 +254,42 @@ def test_experiment_runner_can_select_one_work_id(
 
 	assert requested_work_ids == ['OL2']
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
+
+
+def test_experiment_runner_allows_openai_for_agent(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
+	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
+	input_file = tmp_path / 'test_set.jsonl'
+	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
+	output_file = tmp_path / 'agent.jsonl'
+	requests = []
+
+	def post(url, json, headers, timeout):
+		requests.append((url, json))
+		return SimpleNamespace(
+			raise_for_status=lambda: None,
+			headers={},
+			json=lambda: {
+				'book': {'work_id': json['book_metadata']['work_id']},
+				'result': {'label': 0},
+				'metrics': {},
+			},
+		)
+
+	monkeypatch.setattr(run_experiment.requests, 'post', post)
+	run_experiment.run_experiment(
+		'agent', input_file, output_file, 'http://localhost:8000', 'openai', 30, delay_seconds=0
+	)
+
+	assert requests == [
+		(
+			'http://localhost:8000/api/v1/agent/book/verify',
+			{'provider': 'openai', 'book_metadata': {'work_id': 'OL1', 'title': 'One'}},
+		)
+	]
+	assert json.loads(output_file.read_text(encoding='utf-8'))['provider'] == 'openai'
 
 
 def test_experiment_runner_exports_cloud_observations_to_separate_jsonl(

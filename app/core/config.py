@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
 	# LLM API keys and models
 	openai_api_key: SecretStr = Field(alias='OPENAI_API_KEY')
-	openai_model: str = Field(default='gpt-4o-mini', alias='OPENAI_MODEL')
+	openai_model: str = Field(default='gpt-4.1-mini', alias='OPENAI_MODEL')
 	gemini_api_key: SecretStr = Field(alias='GEMINI_API_KEY')
 	gemini_model: str = Field(default='gemini-3.5-flash-lite', alias='GEMINI_MODEL')
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
@@ -46,6 +46,10 @@ class Settings(BaseSettings):
 	# LangGraph recursion limit. Each tool round trip uses about 2 steps, so 20 allows roughly
 	# 9 tool calls before the run stops and the book is labeled unknown.
 	agent_max_steps: int = Field(default=20, alias='AGENT_MAX_STEPS')
+	# Tools the agent may call, as comma-separated MCP tool names, for tool ablations. Unset gives
+	# the agent every tool the MCP server provides; 'none' runs it without tools and with the
+	# baseline's prompt.
+	agent_tools: str | None = Field(default=None, alias='AGENT_TOOLS')
 
 	# Tavily web search
 	tavily_api_key: SecretStr | None = Field(default=None, alias='TAVILY_API_KEY')
@@ -63,6 +67,27 @@ class Settings(BaseSettings):
 			value = value.strip().lower()
 			return value or None
 		return value
+
+	@field_validator('agent_tools', mode='before')
+	@classmethod
+	def _normalize_agent_tools(cls, value: object) -> object:
+		# ' Search_Web, search_open_library ' becomes 'search_open_library,search_web'; empty
+		# means unset (every tool).
+		if not isinstance(value, str):
+			return value
+		names = sorted({name.strip().lower() for name in value.split(',') if name.strip()})
+		if 'none' in names and len(names) > 1:
+			raise ValueError("AGENT_TOOLS cannot combine 'none' with tool names")
+		return ','.join(names) or None
+
+	@property
+	def agent_tool_names(self) -> frozenset[str] | None:
+		"""Tool names from AGENT_TOOLS: None means every tool, an empty set means no tools."""
+		if self.agent_tools is None:
+			return None
+		if self.agent_tools == 'none':
+			return frozenset()
+		return frozenset(self.agent_tools.split(','))
 
 
 @lru_cache
