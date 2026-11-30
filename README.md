@@ -195,7 +195,7 @@ server by default, so the baseline and agent use the same model configuration.
    `data/experiments/agent.jsonl`. Set
    `BOOK_VERIFY_API_BASE_URL` if the server is not at `http://127.0.0.1:8000`. The
    baseline provider can be changed with `BOOK_VERIFY_FOUNDATION_PROVIDER`; the agent
-   currently supports Google only. Use `--output` to start a separate run rather than
+   supports Google and OpenAI. Use `--output` to start a separate run rather than
    continuing the existing checkpoint. To run or retry specific cases only, pass
    `--work-id OL36484588W` (repeat the option to select multiple cases). Requests are
    separated by a two-second pause by default; change it with `--request-delay-seconds`.

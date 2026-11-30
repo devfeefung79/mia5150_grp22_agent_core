@@ -25,10 +25,10 @@ async def verify_book(
 	http_response: Response,
 	settings: Annotated[Settings, Depends(get_settings)],
 ) -> AgentBookVerifyResponse:
-	if request.provider != LLMProviderEnum.GOOGLE:
+	if request.provider not in (LLMProviderEnum.GOOGLE, LLMProviderEnum.OPENAI):
 		raise HTTPException(
 			status_code=status.HTTP_400_BAD_REQUEST,
-			detail='The agent currently supports only the google provider.',
+			detail='The agent supports only the google and openai providers.',
 		)
 	try:
 		service = AgentService(settings)

@@ -7,6 +7,12 @@ from app.services import open_ai_service
 from tests.fakes import assessment, make_request, make_settings
 
 
+def test_openai_model_defaults_to_gpt_4_1_mini(monkeypatch: pytest.MonkeyPatch) -> None:
+	monkeypatch.delenv('OPENAI_MODEL', raising=False)
+
+	assert make_settings().openai_model == 'gpt-4.1-mini'
+
+
 def test_openai_service_returns_classification_response(monkeypatch: pytest.MonkeyPatch) -> None:
 	captured = {}
 	result = BookClassifierResult.model_validate(assessment(label=1))

@@ -101,9 +101,9 @@ if (-not (Test-Path $DataFile)) { python scripts/prepare_test_data.py }  # build
 
 ## Step 3: Run and score an OpenAI baseline on the dev set
 
-The agent currently supports only Google. To run OpenAI on the dev set, use the baseline
-system and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env` before
-starting the API in step 1.
+The agent supports Google and OpenAI. To run OpenAI on the dev set, use the baseline system
+and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env` before starting
+the API in step 1. To run the agent with OpenAI instead, select `--system agent --provider openai`.
 
 On Linux:
 
@@ -172,7 +172,7 @@ The output folder will contain `baseline.jsonl`, `agent.jsonl`, `baseline_report
 `agent_report.txt`.
 
 If the API is not at `http://127.0.0.1:8000`, set `BOOK_VERIFY_API_BASE_URL`. The agent
-supports only the Google provider. The baseline also defaults to Google, so keep
+supports Google and OpenAI. The baseline also defaults to Google, so keep
 `BOOK_VERIFY_FOUNDATION_PROVIDER` unset or set to `google` to compare the two on the same
 provider.
 
@@ -195,10 +195,10 @@ Restart the API after changing a setting; `--reload` does not apply changes to `
 
 | Setting | Applies to | Default if unset |
 |---|---|---|
-| `OPENAI_MODEL` | OpenAI baseline | `gpt-4o-mini` |
+| `OPENAI_MODEL` | OpenAI baseline and agent | `gpt-4.1-mini` |
 | `GEMINI_MODEL` | Google baseline and agent | `gemini-3.5-flash-lite` |
 | `CLAUDE_API_MODEL` | Anthropic baseline | `claude-haiku-4-5-20251001` |
-| `MAX_TOKENS` | All providers | `24000` (OpenAI caps at 16,384 for `gpt-4o-mini`) |
+| `MAX_TOKENS` | All providers | `24000` (OpenAI output is capped at 16,384) |
 | `GEMINI_THINKING_LEVEL` | Google baseline and agent | `medium` |
 | `AGENT_MAX_STEPS` | Agent | `20` (roughly 9 tool calls) |
 | `TAVILY_API_KEY` | Agent web tools | None |

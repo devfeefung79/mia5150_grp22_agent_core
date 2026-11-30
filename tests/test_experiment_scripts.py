@@ -251,6 +251,42 @@ def test_experiment_runner_can_select_one_work_id(
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
 
 
+def test_experiment_runner_allows_openai_for_agent(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
+	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
+	input_file = tmp_path / 'test_set.jsonl'
+	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
+	output_file = tmp_path / 'agent.jsonl'
+	requests = []
+
+	def post(url, json, headers, timeout):
+		requests.append((url, json))
+		return SimpleNamespace(
+			raise_for_status=lambda: None,
+			headers={},
+			json=lambda: {
+				'book': {'work_id': json['book_metadata']['work_id']},
+				'result': {'label': 0},
+				'metrics': {},
+			},
+		)
+
+	monkeypatch.setattr(run_experiment.requests, 'post', post)
+	run_experiment.run_experiment(
+		'agent', input_file, output_file, 'http://localhost:8000', 'openai', 30, delay_seconds=0
+	)
+
+	assert requests == [
+		(
+			'http://localhost:8000/api/v1/agent/book/verify',
+			{'provider': 'openai', 'book_metadata': {'work_id': 'OL1', 'title': 'One'}},
+		)
+	]
+	assert json.loads(output_file.read_text(encoding='utf-8'))['provider'] == 'openai'
+
+
 def test_experiment_runner_exports_cloud_observations_to_separate_jsonl(
 	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
