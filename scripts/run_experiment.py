@@ -347,6 +347,7 @@ def run_experiment(
 				'work_id': row['work_id'],
 				'label': label,
 				'valid': not budget_exhausted,
+				'provider': provider,
 				'experiment_run_id': experiment_run_id,
 				'response': payload,
 			}

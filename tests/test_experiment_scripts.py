@@ -145,6 +145,10 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	]
 	assert len(output_file.read_text(encoding='utf-8').splitlines()) == 2
 	assert all(call[1]['provider'] == 'google' and call[3] == 30 for call in requests)
+	assert all(
+		json.loads(line)['provider'] == 'google'
+		for line in output_file.read_text(encoding='utf-8').splitlines()
+	)
 	assert [call[2]['X-Experiment-Work-ID'] for call in requests] == ['OL1', 'OL2']
 	assert requests[0][2]['X-Experiment-Run-ID'] == requests[1][2]['X-Experiment-Run-ID']
 	assert delays == [1.5]
@@ -452,14 +456,27 @@ def test_evaluator_excludes_invalid_completions_from_classification_metrics(
 		'\n'.join(
 			json.dumps(record)
 			for record in (
-				{'work_id': 'OL1', 'label': 0, 'valid': True, 'response': {}},
+				{
+					'work_id': 'OL1',
+					'label': 0,
+					'valid': True,
+					'provider': 'openai',
+					'response': {},
+				},
 				{
 					'work_id': 'OL2',
 					'label': 2,
 					'valid': False,
+					'provider': 'openai',
 					'response': {'metrics': {'budget_exhausted': True}},
 				},
-				{'work_id': 'OL4', 'label': 1, 'valid': True, 'response': {}},
+				{
+					'work_id': 'OL4',
+					'label': 1,
+					'valid': True,
+					'provider': 'openai',
+					'response': {},
+				},
 			)
 		)
 		+ '\n',
@@ -476,4 +493,23 @@ def test_evaluator_excludes_invalid_completions_from_classification_metrics(
 	assert 'Predictions without ground truth: 1' in report
 	assert 'Invalid matched completions: 1' in report
 	assert 'Macro-F1: 0.3333' in report
-	assert report_file.read_text(encoding='utf-8').startswith('Experiment: agent\n')
+	assert 'Provider: openai' in report
+	assert report_file.read_text(encoding='utf-8').startswith(
+		'Experiment: agent\nProvider: openai\n'
+	)
+
+
+def test_evaluator_marks_legacy_results_provider_as_unknown(tmp_path: Path) -> None:
+	ground_truth = tmp_path / 'ground_truth.csv'
+	ground_truth.write_text('work_id,label\nOL1,0\n', encoding='utf-8')
+	results_file = tmp_path / 'baseline.jsonl'
+	results_file.write_text(
+		json.dumps({'work_id': 'OL1', 'label': 0, 'valid': True, 'response': {}}) + '\n',
+		encoding='utf-8',
+	)
+
+	report = evaluate_experiments.evaluate_experiment(
+		'baseline', ground_truth, results_file, tmp_path / 'report.txt'
+	)
+
+	assert 'Provider: unknown' in report

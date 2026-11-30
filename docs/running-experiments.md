@@ -276,9 +276,13 @@ A command option overrides its variable.
 
 ### Record what you used
 
-The run script does not save a record of the run's configuration. For each run, note the
-Git commit, any uncommitted code changes, the model and settings, and any tool changes.
-Use a new output folder after any change.
+Each result line records the selected provider. The run script does not save the full
+configuration, so also note the Git commit, any uncommitted code changes, model and
+settings, and any tool changes. Use a new output file after changing the provider, model,
+prompt or input data; do not append another configuration to an existing result file.
+
+The evaluator prints the provider recorded in the results. Older JSONL results that do not
+contain a `provider` field are reported as `unknown`.
 
 ## Reruns and failed requests
 
