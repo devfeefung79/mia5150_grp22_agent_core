@@ -21,7 +21,7 @@ The files are built from the Open Library data dumps in four steps. The notebook
 | dev_set | 25 | 13 | 8 | 4 |
 | test_set | 50 | 27 | 16 | 7 |
 
-Labels come from `data/dev_ground_truth.csv` and `data/test_ground_truth.csv`. 
+Labels come from `data/simplified_data_sets/dev_ground_truth.csv` and `data/simplified_data_sets/test_ground_truth.csv`.
 
 ## Criterion-to-field map
 

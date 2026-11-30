@@ -1,0 +1,13 @@
+input_set,system,label,class,support,precision,recall,f1
+small_set,baseline,0,Likely legitimate,13,0.9166666666666666,0.8461538461538461,0.8799999999999999
+small_set,baseline,1,Likely illegitimate,8,1.0,0.5,0.6666666666666666
+small_set,baseline,2,Unknown,4,0.3333333333333333,0.75,0.46153846153846156
+small_set,agent,0,Likely legitimate,13,0.9230769230769231,0.9230769230769231,0.9230769230769231
+small_set,agent,1,Likely illegitimate,8,0.7272727272727273,1.0,0.8421052631578948
+small_set,agent,2,Unknown,4,1.0,0.25,0.4
+simplified_set,baseline,0,Likely legitimate,13,0.9166666666666666,0.8461538461538461,0.8799999999999999
+simplified_set,baseline,1,Likely illegitimate,8,1.0,0.875,0.9333333333333333
+simplified_set,baseline,2,Unknown,4,0.5,0.75,0.6
+simplified_set,agent,0,Likely legitimate,13,1.0,0.9230769230769231,0.9600000000000001
+simplified_set,agent,1,Likely illegitimate,8,0.6153846153846154,1.0,0.761904761904762
+simplified_set,agent,2,Unknown,4,0.0,0.0,0.0

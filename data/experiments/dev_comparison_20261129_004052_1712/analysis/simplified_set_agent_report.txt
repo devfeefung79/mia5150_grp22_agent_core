@@ -1,0 +1,32 @@
+Experiment: simplified_set_agent
+Ground-truth records: 25
+Completed responses: 25
+Valid matched predictions: 25
+Ground-truth records without predictions: 0
+Predictions without ground truth: 0
+Invalid matched completions: 0
+
+Per-class metrics:
+  Class 0: precision=1.0000, recall=0.9231, F1-score=0.9600
+  Class 1: precision=0.6154, recall=1.0000, F1-score=0.7619
+  Class 2: precision=0.0000, recall=0.0000, F1-score=0.0000
+Accuracy: 0.8000
+Macro-F1: 0.5740
+
+Confusion matrix (rows=actual, columns=predicted):
+            0      1      2
+     0     12      1      0
+     1      0      8      0
+     2      0      4      0
+
+Usage and timing across completed responses:
+  input_tokens: no values
+  output_tokens: no values
+  total_tokens: no values
+  thoughts_tokens: no values
+  time_to_first_output_ms: no values
+  time_to_completion_ms: total=180100, average=7203.99 (n=25)
+  mcp_startup_ms: total=81367.8, average=3254.71 (n=25)
+  llm_calls: total=54, average=2.16 (n=25)
+  tool_calls: total=29, average=1.16 (n=25)
+  budget_exhausted: 0

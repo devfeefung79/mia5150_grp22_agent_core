@@ -1,10 +1,10 @@
 import logging
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
 
 from app.core.config import Settings, get_settings
-from app.core.observability import log_duration, trace_operation
+from app.core.observability import experiment_trace_metadata, log_duration, trace_operation
 from app.schemas.audit import AgentBookVerifyResponse
 from app.schemas.book import BookClassifierRequest, LLMProviderEnum
 from app.services.agent_service import AgentService
@@ -21,6 +21,8 @@ logger = logging.getLogger(__name__)
 )
 async def verify_book(
 	request: BookClassifierRequest,
+	http_request: Request,
+	http_response: Response,
 	settings: Annotated[Settings, Depends(get_settings)],
 ) -> AgentBookVerifyResponse:
 	if request.provider != LLMProviderEnum.GOOGLE:
@@ -36,6 +38,7 @@ async def verify_book(
 			{'book': request.book_metadata},
 			provider=request.provider.value,
 			feature='agent',
+			**experiment_trace_metadata(http_request.headers),
 		) as trace:
 			with log_duration(
 				logger,
@@ -46,6 +49,7 @@ async def verify_book(
 				response = await service.verify_book(request)
 			if trace is not None:
 				trace.update(output=response.result.model_dump(mode='json'))
+				http_response.headers['X-Langfuse-Trace-ID'] = trace.trace_id
 			return response
 	except Exception as exc:
 		# exception() keeps the traceback, e.g. a missing package in the MCP server subprocess.

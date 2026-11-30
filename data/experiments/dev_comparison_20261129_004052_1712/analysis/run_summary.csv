@@ -1,0 +1,5 @@
+input_set,system,cases,valid_cases,valid_rate,accuracy,macro_f1,median_completion_seconds,median_input_tokens,median_output_tokens,median_total_tokens,median_tool_calls,budget_exhausted_cases
+small_set,baseline,25,25,1.0,0.72,0.6694017094017094,2.67981,1780.0,402.0,,,0
+small_set,agent,25,25,1.0,0.84,0.721727395411606,5.040979999999999,6134.0,432.0,6566.0,1.0,0
+simplified_set,baseline,25,25,1.0,0.84,0.8044444444444444,2.8540300000000003,1780.0,411.0,,,0
+simplified_set,agent,25,25,1.0,0.8,0.573968253968254,5.341729999999999,6463.0,416.0,6909.0,1.0,0

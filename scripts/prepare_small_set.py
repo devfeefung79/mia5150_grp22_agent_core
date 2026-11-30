@@ -1,4 +1,4 @@
-"""Adapted from prepare_test_data.py; only repackages the data, does not trim or reshape"""
+"""Repackages a small set JSON directory; it does not trim or reshape the records."""
 
 import argparse
 import json

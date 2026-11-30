@@ -8,7 +8,7 @@ from typing import Any
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent
-GROUND_TRUTH_FILE = PROJECT_DIR / 'data' / 'test-cases' / 'ground_truth.csv'
+GROUND_TRUTH_FILE = PROJECT_DIR / 'data' / 'simplified_data_sets' / 'test_ground_truth.csv'
 RESULTS_DIR = PROJECT_DIR / 'data' / 'experiments'
 CLASS_LABELS = (0, 1, 2)
 
