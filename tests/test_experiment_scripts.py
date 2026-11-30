@@ -20,17 +20,17 @@ def load_script(module_name: str):
 
 evaluate_experiments = load_script('evaluate_experiments')
 run_experiment = load_script('run_experiment')
-prepare_small_set = load_script('prepare_small_set')
+prepare_full_data_set = load_script('prepare_full_data_set')
 prepare_simplified_data_set = load_script('prepare_simplified_data_set')
 
 
-def test_small_set_rows_keep_report_and_add_top_level_work_id(tmp_path: Path) -> None:
+def test_full_set_rows_keep_report_and_add_top_level_work_id(tmp_path: Path) -> None:
 	report = {'work': {'work_id': 'OL2W', 'title': 'Two'}, 'authors': [], 'notes': ['n']}
 	(tmp_path / 'OL2W.json').write_text(json.dumps(report), encoding='utf-8')
 	(tmp_path / 'OL1W.json').write_text(json.dumps({'work': {'work_id': 'OL1W'}}), encoding='utf-8')
 	output_file = tmp_path / 'out' / 'set.jsonl'
 
-	prepare_small_set.write_jsonl(prepare_small_set.prepare_rows(tmp_path), output_file)
+	prepare_full_data_set.write_jsonl(prepare_full_data_set.prepare_rows(tmp_path), output_file)
 
 	rows = [json.loads(line) for line in output_file.read_text(encoding='utf-8').splitlines()]
 	assert [row['work_id'] for row in rows] == ['OL1W', 'OL2W']
@@ -38,11 +38,11 @@ def test_small_set_rows_keep_report_and_add_top_level_work_id(tmp_path: Path) ->
 	assert run_experiment.load_test_data(output_file)[1]['work_id'] == 'OL2W'
 
 
-def test_small_set_rejects_work_id_that_does_not_match_file_name(tmp_path: Path) -> None:
+def test_full_set_rejects_work_id_that_does_not_match_file_name(tmp_path: Path) -> None:
 	(tmp_path / 'OL1W.json').write_text(json.dumps({'work': {'work_id': 'OL9W'}}), encoding='utf-8')
 
 	with pytest.raises(ValueError, match='does not match file name'):
-		prepare_small_set.prepare_rows(tmp_path)
+		prepare_full_data_set.prepare_rows(tmp_path)
 
 
 def test_simplified_set_compresses_nested_rows(tmp_path: Path) -> None:
@@ -107,7 +107,7 @@ def test_simplified_set_rejects_work_id_that_does_not_match_file_name(
 
 
 def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) -> None:
-	source_directory = tmp_path / 'small_sets'
+	source_directory = tmp_path / 'full_data_sets'
 	output_directory = tmp_path / 'simplified_data_sets'
 	dev_directory = source_directory / 'dev_set'
 	test_directory = source_directory / 'test_set'
@@ -123,7 +123,7 @@ def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) 
 	)
 	monkeypatch.setattr(
 		prepare_simplified_data_set,
-		'SMALL_SETS_DIR',
+		'FULL_DATA_SETS_DIR',
 		source_directory,
 	)
 	monkeypatch.setattr(

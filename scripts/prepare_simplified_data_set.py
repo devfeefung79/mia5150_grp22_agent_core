@@ -4,7 +4,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent
-SMALL_SETS_DIR = PROJECT_DIR / 'data' / 'small_sets'
+FULL_DATA_SETS_DIR = PROJECT_DIR / 'data' / 'full_data_sets'
 SIMPLIFIED_DATA_SETS_DIR = PROJECT_DIR / 'data' / 'simplified_data_sets'
 SETS = ('dev_set', 'test_set', 'all')
 
@@ -109,7 +109,7 @@ def write_jsonl(rows: list[dict], output_file: Path) -> None:
 
 
 def prepare_set(set_name: str, output_file: Path | None = None) -> tuple[Path, int]:
-	input_directory = SMALL_SETS_DIR / set_name
+	input_directory = FULL_DATA_SETS_DIR / set_name
 	output_file = output_file or SIMPLIFIED_DATA_SETS_DIR / f'{set_name}.jsonl'
 	rows = prepare_rows(input_directory)
 	write_jsonl(rows, output_file)
