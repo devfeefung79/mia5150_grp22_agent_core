@@ -37,18 +37,22 @@ def git_state() -> tuple[str | None, bool | None]:
 
 
 def build_run_config(
-	settings: Settings, provider: str, tools: Sequence[str] | None = None
+	settings: Settings,
+	provider: str,
+	tools: Sequence[str] | None = None,
+	model_override: str | None = None,
 ) -> RunConfig:
 	"""Settings a result was produced with, saved with each response and trace."""
 	models = {
 		'openai': settings.openai_model,
+		'opencode': settings.opencode_model,
 		'anthropic': settings.claude_model,
 		'google': settings.gemini_model,
 	}
 	commit, dirty = git_state()
 	return RunConfig(
 		provider=provider,
-		model=models[provider],
+		model=model_override if model_override is not None else models[provider],
 		git_commit=commit,
 		git_dirty=dirty,
 		max_steps=settings.agent_max_steps if tools is not None else None,

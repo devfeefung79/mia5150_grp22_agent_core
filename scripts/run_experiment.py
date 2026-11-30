@@ -21,6 +21,7 @@ ENDPOINTS = {
 CLASS_LABELS = {0, 1, 2}
 TRACE_FIELDS = 'core,basic,time,io,metadata,model,usage,prompt,metrics,trace_context'
 TRACE_FETCH_ATTEMPTS = 6
+OPENCODE_MODELS = ('deepseek-v4.1-flash', 'qwen3.8-flash', 'glm-5.3-flash')
 
 load_dotenv(PROJECT_DIR / '.env')
 
@@ -263,13 +264,19 @@ def run_experiment(
 	work_ids: set[str] | None = None,
 	delay_seconds: float = 2.0,
 	trace_output_file: Path | None = None,
+	opencode_model: str | None = None,
 ) -> tuple[int, int]:
 	if system not in ENDPOINTS:
 		raise ValueError(f'Unsupported system {system!r}; choose baseline or agent')
-	if system == 'agent' and provider not in {'google', 'openai', 'anthropic'}:
+	if system == 'agent' and provider not in {'google', 'openai', 'anthropic', 'opencode'}:
 		raise ValueError(
-			'The LangChain agent supports only the google, openai, and anthropic providers'
+			'The LangChain agent supports only the google, openai, anthropic, and opencode providers'
 		)
+	if opencode_model is not None:
+		if provider != 'opencode':
+			raise ValueError('--opencode-model can only be used with --provider opencode')
+		if opencode_model not in OPENCODE_MODELS:
+			raise ValueError(f'Unsupported OpenCode model {opencode_model!r}')
 	if not math.isfinite(delay_seconds) or delay_seconds < 0:
 		raise ValueError('Request delay must be a non-negative number of seconds')
 	langfuse_config = langfuse_export_config()
@@ -311,6 +318,8 @@ def run_experiment(
 				print(f'Waiting {delay_seconds:g}s before the next request')
 				sleep(delay_seconds)
 			request_body = {'provider': provider, 'book_metadata': row}
+			if opencode_model is not None:
+				request_body['opencode_model'] = opencode_model
 			headers = {
 				'X-Experiment-Run-ID': experiment_run_id,
 				'X-Experiment-Work-ID': row['work_id'],
@@ -403,8 +412,13 @@ def main(default_system: str = 'baseline') -> None:
 	parser.add_argument(
 		'--provider',
 		default=os.getenv('BOOK_VERIFY_FOUNDATION_PROVIDER', 'anthropic'),
-		choices=('openai', 'anthropic', 'google'),
-		help='Provider for the run; the agent supports google, openai, and anthropic.',
+		choices=('openai', 'anthropic', 'google', 'opencode'),
+		help='Provider for the run; the agent supports google, openai, anthropic, and opencode.',
+	)
+	parser.add_argument(
+		'--opencode-model',
+		choices=OPENCODE_MODELS,
+		help='OpenCode model ID to send with each request; only valid with --provider opencode.',
 	)
 	parser.add_argument(
 		'--timeout',
@@ -435,6 +449,7 @@ def main(default_system: str = 'baseline') -> None:
 		set(args.work_ids) if args.work_ids else None,
 		args.request_delay_seconds,
 		args.trace_output,
+		args.opencode_model,
 	)
 
 

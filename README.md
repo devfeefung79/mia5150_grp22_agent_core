@@ -6,10 +6,10 @@ This is a Python 3.11+ book-legitimacy classification API. FastAPI wraps two ver
 flows and exposes them as JSON endpoints:
 
 - `POST /api/v1/foundation/book/verify` sends the book metadata to a selected foundation-model
-  provider (OpenAI, Anthropic, or Google) and returns a structured classification.
+  provider (OpenAI, Anthropic, Google, or OpenCode) and returns a structured classification.
 - `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini, Anthropic
-  Claude, or OpenAI. The agent can call an MCP server over stdio for `search_open_library`,
-  `search_web` and `search_bookstores` evidence.
+  Claude, OpenAI, or OpenCode. The agent can call an MCP server over stdio for
+  `search_open_library`, `search_web` and `search_bookstores` evidence.
 
 Pydantic models validate requests and define response schemas. Settings are loaded from
 environment variables and `.env`; request and provider activity is logged, and Langfuse
@@ -113,8 +113,9 @@ this file like the Langfuse project data.
 ### Agent (LangChain)
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
-(`provider` can be `google`, `anthropic`, or `openai`). The agent uses the same configured
-model and input as the baseline and gathers extra evidence with tools.
+(`provider` can be `google`, `anthropic`, `openai`, or `opencode`). For OpenCode, `opencode_model`
+may select `deepseek-v4.1-flash`, `qwen3.8-flash`, or `glm-5.3-flash`. The experiment runner
+accepts the same choice with `--opencode-model`. The agent gathers extra evidence with tools.
 
 Both systems return the same structured output (`BookClassifierResult` in
 `app/schemas/book.py`): a red, green or neutral flag with evidence for each of the six

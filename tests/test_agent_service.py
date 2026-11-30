@@ -2,16 +2,31 @@
 
 import asyncio
 from itertools import count
+from types import SimpleNamespace
 
 import pytest
 from langchain_core.messages import AIMessage
 from langchain_core.tools import ToolException, tool
 
-from app.schemas.book import CODEBOOK_CRITERIA, Flag, LLMProviderEnum
+from app.schemas.book import (
+	CODEBOOK_CRITERIA,
+	BookClassifierRequest,
+	BookClassifierResult,
+	Flag,
+	LLMProviderEnum,
+	OpenCodeModelEnum,
+)
 from app.schemas.book import BookClassifierResultEnum as Label
 from app.services import agent_service
 from app.services.agent_service import AgentService
-from tests.fakes import ScriptedToolModel, final_answer, make_request, make_settings, tool_call
+from tests.fakes import (
+	ScriptedToolModel,
+	assessment,
+	final_answer,
+	make_request,
+	make_settings,
+	tool_call,
+)
 
 
 @tool
@@ -145,3 +160,55 @@ def test_anthropic_provider_uses_configured_chat_model_without_thinking(
 	}
 	assert response.run_config.provider == 'anthropic'
 	assert response.run_config.model == 'claude-haiku-test'
+
+
+@pytest.mark.parametrize(
+	('requested_model', 'expected_model'),
+	[
+		(OpenCodeModelEnum.DEEPSEEK_V4_1_FLASH, 'deepseek-v4.1-flash'),
+		(OpenCodeModelEnum.QWEN_3_8_FLASH, 'qwen3.8-flash'),
+		(OpenCodeModelEnum.GLM_5_3_FLASH, 'glm-5.3-flash'),
+		(None, 'qwen3.8-flash'),
+	],
+)
+def test_opencode_provider_uses_requested_or_configured_model(
+	requested_model: OpenCodeModelEnum | None,
+	expected_model: str,
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	model_options: dict = {}
+	captured: dict = {}
+
+	def create_opencode_model(**kwargs):
+		model_options.update(kwargs)
+		return object()
+
+	def create_fake_agent(model, *, tools, response_format):
+		async def astream(state, **kwargs):
+			captured['prompt'] = state['messages'][0]['content']
+			yield {
+				'messages': [],
+				'structured_response': BookClassifierResult.model_validate(assessment()),
+			}
+
+		return SimpleNamespace(astream=astream)
+
+	monkeypatch.setattr(agent_service, 'ChatOpenAI', create_opencode_model)
+	monkeypatch.setattr(agent_service, 'create_agent', create_fake_agent)
+	request = BookClassifierRequest(
+		provider=LLMProviderEnum.OPENCODE,
+		opencode_model=requested_model,
+		book_metadata=make_request().book_metadata,
+	)
+	settings = make_settings(OPENCODE_MODEL='qwen3.8-flash')
+
+	response = asyncio.run(AgentService(settings, tools=[]).verify_book(request))
+
+	assert model_options['model'] == expected_model
+	assert model_options['api_key'] == 'test'
+	assert model_options['base_url'] == 'https://opencode.ai/inference/go/openai/v1'
+	assert model_options['default_headers']['User-Agent'] == 'mia5150-agent-core/1.0'
+	assert model_options['default_headers']['x-opencode-session'].startswith('ses_')
+	assert 'opencode_model' not in captured['prompt']
+	assert response.run_config.provider == 'opencode'
+	assert response.run_config.model == expected_model

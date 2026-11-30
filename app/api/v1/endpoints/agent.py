@@ -29,10 +29,11 @@ async def verify_book(
 		LLMProviderEnum.GOOGLE,
 		LLMProviderEnum.OPENAI,
 		LLMProviderEnum.ANTHROPIC,
+		LLMProviderEnum.OPENCODE,
 	):
 		raise HTTPException(
 			status_code=status.HTTP_400_BAD_REQUEST,
-			detail='The agent supports only the google, openai, and anthropic providers.',
+			detail='The agent supports only the google, openai, anthropic, and opencode providers.',
 		)
 	try:
 		service = AgentService(settings)

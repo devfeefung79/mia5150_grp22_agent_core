@@ -153,12 +153,14 @@ def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) 
 
 
 @pytest.mark.parametrize(
-	('system', 'endpoint', 'provider'),
+	('system', 'endpoint', 'provider', 'opencode_model'),
 	[
-		('baseline', '/api/v1/foundation/book/verify', 'google'),
-		('baseline', '/api/v1/foundation/book/verify', 'anthropic'),
-		('agent', '/api/v1/agent/book/verify', 'google'),
-		('agent', '/api/v1/agent/book/verify', 'anthropic'),
+		('baseline', '/api/v1/foundation/book/verify', 'google', None),
+		('baseline', '/api/v1/foundation/book/verify', 'anthropic', None),
+		('baseline', '/api/v1/foundation/book/verify', 'opencode', 'glm-5.3-flash'),
+		('agent', '/api/v1/agent/book/verify', 'google', None),
+		('agent', '/api/v1/agent/book/verify', 'anthropic', None),
+		('agent', '/api/v1/agent/book/verify', 'opencode', 'qwen3.8-flash'),
 	],
 )
 def test_experiment_runner_uses_separate_endpoint_and_resumes(
@@ -167,6 +169,7 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	system: str,
 	endpoint: str,
 	provider: str,
+	opencode_model: str | None,
 ) -> None:
 	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
 	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
@@ -195,10 +198,23 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	monkeypatch.setattr(run_experiment.requests, 'post', post)
 	monkeypatch.setattr(run_experiment, 'sleep', delays.append)
 	run_experiment.run_experiment(
-		system, input_file, output_file, 'http://localhost:8000/', provider, 30, delay_seconds=1.5
+		system,
+		input_file,
+		output_file,
+		'http://localhost:8000/',
+		provider,
+		30,
+		delay_seconds=1.5,
+		opencode_model=opencode_model,
 	)
 	run_experiment.run_experiment(
-		system, input_file, output_file, 'http://localhost:8000/', provider, 30
+		system,
+		input_file,
+		output_file,
+		'http://localhost:8000/',
+		provider,
+		30,
+		opencode_model=opencode_model,
 	)
 
 	assert [call[0] for call in requests] == [
@@ -207,6 +223,7 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	]
 	assert len(output_file.read_text(encoding='utf-8').splitlines()) == 2
 	assert all(call[1]['provider'] == provider and call[3] == 30 for call in requests)
+	assert all(call[1].get('opencode_model') == opencode_model for call in requests)
 	assert all(
 		json.loads(line)['provider'] == provider
 		for line in output_file.read_text(encoding='utf-8').splitlines()
@@ -214,6 +231,30 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	assert [call[2]['X-Experiment-Work-ID'] for call in requests] == ['OL1', 'OL2']
 	assert requests[0][2]['X-Experiment-Run-ID'] == requests[1][2]['X-Experiment-Run-ID']
 	assert delays == [1.5]
+
+
+def test_experiment_runner_cli_passes_opencode_model(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	monkeypatch.setattr(
+		sys,
+		'argv',
+		[
+			'run_experiment.py',
+			'--system',
+			'agent',
+			'--provider',
+			'opencode',
+			'--opencode-model',
+			'glm-5.3-flash',
+		],
+	)
+	captured = {}
+	monkeypatch.setattr(run_experiment, 'run_experiment', lambda *args: captured.update(args=args))
+
+	run_experiment.main()
+
+	assert captured['args'][9] == 'glm-5.3-flash'
 
 
 def test_experiment_runner_can_select_one_work_id(

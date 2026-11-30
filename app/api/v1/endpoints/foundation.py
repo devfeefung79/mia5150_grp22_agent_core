@@ -10,6 +10,7 @@ from app.schemas.book import BookClassifierRequest, BookClassifierResponse, LLMP
 from app.services.anthropic_ai_service import AnthropicAIService
 from app.services.google_ai_service import GoogleAIService
 from app.services.open_ai_service import OpenAIService
+from app.services.opencode_service import OpenCodeAIService
 
 router = APIRouter(prefix='/foundation', tags=['Foundation Model'])
 
@@ -32,8 +33,15 @@ def classify_book(
 			service = OpenAIService(settings)
 		elif request.provider == LLMProviderEnum.GOOGLE:
 			service = GoogleAIService(settings)
-		else:
+		elif request.provider == LLMProviderEnum.ANTHROPIC:
 			service = AnthropicAIService(settings)
+		elif request.provider == LLMProviderEnum.OPENCODE:
+			service = OpenCodeAIService(settings)
+		else:
+			raise HTTPException(
+				status_code=status.HTTP_400_BAD_REQUEST,
+				detail=f'Unsupported provider: {request.provider}',
+			)
 		with trace_operation(
 			settings,
 			'classify-book',
@@ -49,7 +57,15 @@ def classify_book(
 				provider=request.provider.value,
 			):
 				response = service.classify_book(request)
-			response.run_config = build_run_config(settings, request.provider.value)
+			model_override = (
+				request.opencode_model.value
+				if request.provider == LLMProviderEnum.OPENCODE
+				and request.opencode_model is not None
+				else None
+			)
+			response.run_config = build_run_config(
+				settings, request.provider.value, model_override=model_override
+			)
 			if trace is not None:
 				trace.update(
 					output=response.result.model_dump(mode='json'),
