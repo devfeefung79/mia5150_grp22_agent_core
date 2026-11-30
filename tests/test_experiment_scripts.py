@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import sys
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -157,6 +158,7 @@ def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) 
 		('baseline', '/api/v1/foundation/book/verify', 'google'),
 		('baseline', '/api/v1/foundation/book/verify', 'anthropic'),
 		('agent', '/api/v1/agent/book/verify', 'google'),
+		('agent', '/api/v1/agent/book/verify', 'anthropic'),
 	],
 )
 def test_experiment_runner_uses_separate_endpoint_and_resumes(
@@ -254,6 +256,23 @@ def test_experiment_runner_can_select_one_work_id(
 
 	assert requested_work_ids == ['OL2']
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
+
+
+def test_experiment_runner_defaults_to_anthropic_provider(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	monkeypatch.delenv('BOOK_VERIFY_FOUNDATION_PROVIDER', raising=False)
+	monkeypatch.setattr(sys, 'argv', ['run_experiment.py', '--system', 'agent'])
+	captured = {}
+	monkeypatch.setattr(
+		run_experiment,
+		'run_experiment',
+		lambda *args: captured.update(provider=args[4]),
+	)
+
+	run_experiment.main()
+
+	assert captured['provider'] == 'anthropic'
 
 
 def test_experiment_runner_allows_openai_for_agent(

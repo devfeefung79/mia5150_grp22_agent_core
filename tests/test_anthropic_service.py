@@ -8,6 +8,11 @@ from app.services import anthropic_ai_service
 from tests.fakes import assessment, make_settings
 
 
+def test_anthropic_model_defaults_to_haiku_5_5(monkeypatch: pytest.MonkeyPatch) -> None:
+	monkeypatch.delenv('CLAUDE_API_MODEL', raising=False)
+	assert make_settings().claude_model == 'claude-haiku-5-5'
+
+
 class FakeMessages:
 	def __init__(self, content: str | None):
 		self.content = content

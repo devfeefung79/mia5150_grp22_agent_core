@@ -31,7 +31,7 @@ class Settings(BaseSettings):
 	gemini_api_key: SecretStr = Field(alias='GEMINI_API_KEY')
 	gemini_model: str = Field(default='gemini-3.5-flash-lite', alias='GEMINI_MODEL')
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
-	claude_model: str = Field(default='claude-haiku-4-5-20251001', alias='CLAUDE_API_MODEL')
+	claude_model: str = Field(default='claude-haiku-5-5', alias='CLAUDE_API_MODEL')
 
 	# Gemini 3.5 Flash-Lite defaults to minimal, which Google warns can end multi-step tool use
 	# early. So default here is set to medium.

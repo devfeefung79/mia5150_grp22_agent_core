@@ -119,3 +119,29 @@ def test_openai_provider_uses_configured_chat_model(monkeypatch) -> None:
 	}
 	assert response.run_config.provider == 'openai'
 	assert response.run_config.model == 'gpt-test'
+
+
+def test_anthropic_provider_uses_configured_chat_model_without_thinking(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	model = ScriptedToolModel(messages=iter([final_answer('call_1', flag='neutral', label=2)]))
+	model_options: dict = {}
+
+	def create_anthropic_model(**kwargs):
+		model_options.update(kwargs)
+		return model
+
+	monkeypatch.setattr(agent_service, 'ChatAnthropic', create_anthropic_model)
+	settings = make_settings(CLAUDE_API_MODEL='claude-haiku-test')
+	request = make_request().model_copy(update={'provider': LLMProviderEnum.ANTHROPIC})
+
+	response = asyncio.run(AgentService(settings, tools=[]).verify_book(request))
+
+	assert model_options == {
+		'model': 'claude-haiku-test',
+		'api_key': 'test',
+		'max_tokens': settings.max_tokens,
+		'thinking': {'type': 'disabled'},
+	}
+	assert response.run_config.provider == 'anthropic'
+	assert response.run_config.model == 'claude-haiku-test'
