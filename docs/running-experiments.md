@@ -101,10 +101,22 @@ if (-not (Test-Path $DataFile)) { python scripts/prepare_test_data.py }  # build
 
 ## Step 3: Run and score an OpenAI baseline on the dev set
 
-The agent supports Google, OpenAI, and Anthropic. To run OpenAI on the dev set, use the
+The agent supports Google, OpenAI, Anthropic, and OpenCode. To run OpenAI on the dev set, use the
 baseline system and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env`
 before starting the API in step 1. To run the agent with OpenAI instead, select
 `--system agent --provider openai`.
+
+To test one OpenCode agent case, set `OPENCODE_API_KEY` in `.env` and start/restart the API.
+Select the model directly in the experiment command with `--opencode-model`.
+
+```powershell
+python scripts\run_experiment.py --system agent --provider opencode `
+    --opencode-model deepseek-v4.1-flash `
+    --input data\simplified_data_sets\test_set.jsonl `
+    --work-id OL36114304W `
+    --output data\experiments\opencode-agent-deepseek-test.jsonl `
+    --request-delay-seconds 0
+```
 
 On Linux:
 
@@ -173,9 +185,9 @@ The output folder will contain `baseline.jsonl`, `agent.jsonl`, `baseline_report
 `agent_report.txt`.
 
 If the API is not at `http://127.0.0.1:8000`, set `BOOK_VERIFY_API_BASE_URL`. The agent
-supports Google, OpenAI, and Anthropic. The experiment runner defaults to Anthropic for both
-systems; set `BOOK_VERIFY_FOUNDATION_PROVIDER=google` or `--provider google` to compare them
-with Gemini instead.
+supports Google, OpenAI, Anthropic, and OpenCode. The experiment runner defaults to Anthropic
+for both systems; set `BOOK_VERIFY_FOUNDATION_PROVIDER=google` or `--provider google` to compare
+them with Gemini instead.
 
 ## Run Anthropic experiments
 
@@ -331,6 +343,7 @@ A command option overrides its variable.
 |---|---|---|
 | `--base-url` | `BOOK_VERIFY_API_BASE_URL` | `http://127.0.0.1:8000` |
 | `--provider` | `BOOK_VERIFY_FOUNDATION_PROVIDER` | `anthropic` |
+| `--opencode-model` | None | Omitted; server default |
 | `--timeout` | `BOOK_VERIFY_TIMEOUT_SECONDS` | `300` seconds per request |
 | `--request-delay-seconds` | `BOOK_VERIFY_REQUEST_DELAY_SECONDS` | `2` seconds |
 | `--work-id` (repeatable) | None | All works |

@@ -57,7 +57,15 @@ def classify_book(
 				provider=request.provider.value,
 			):
 				response = service.classify_book(request)
-			response.run_config = build_run_config(settings, request.provider.value)
+			model_override = (
+				request.opencode_model.value
+				if request.provider == LLMProviderEnum.OPENCODE
+				and request.opencode_model is not None
+				else None
+			)
+			response.run_config = build_run_config(
+				settings, request.provider.value, model_override=model_override
+			)
 			if trace is not None:
 				trace.update(
 					output=response.result.model_dump(mode='json'),

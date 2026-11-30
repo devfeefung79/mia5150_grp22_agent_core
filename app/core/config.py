@@ -29,6 +29,7 @@ class Settings(BaseSettings):
 	openai_api_key: SecretStr = Field(alias='OPENAI_API_KEY')
 	openai_model: str = Field(default='gpt-4.1-mini', alias='OPENAI_MODEL')
 	opencode_api_key: SecretStr = Field(alias='OPENCODE_API_KEY')
+	opencode_model: str = Field(default='qwen3.8-flash', alias='OPENCODE_MODEL')
 	gemini_api_key: SecretStr = Field(alias='GEMINI_API_KEY')
 	gemini_model: str = Field(default='gemini-3.5-flash-lite', alias='GEMINI_MODEL')
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')

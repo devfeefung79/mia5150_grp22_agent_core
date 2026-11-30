@@ -3,6 +3,7 @@ import logging
 from collections.abc import Sequence
 from time import perf_counter
 from typing import Any
+from uuid import uuid4
 
 from langchain.agents import create_agent
 from langchain_anthropic import ChatAnthropic
@@ -48,7 +49,7 @@ class AgentService:
 		self._tools = list(tools) if tools is not None else None
 
 	async def verify_book(self, request: BookClassifierRequest) -> AgentBookVerifyResponse:
-		model = self.model or self._create_model(request.provider)
+		model = self.model or self._create_model(request)
 		wanted = self.settings.agent_tool_names
 		if self._tools is not None:
 			return await self._run(request, select_tools(self._tools, wanted), model)
@@ -64,7 +65,8 @@ class AgentService:
 		response.metrics.mcp_startup_ms = startup_ms
 		return response
 
-	def _create_model(self, provider: LLMProviderEnum) -> BaseChatModel:
+	def _create_model(self, request: BookClassifierRequest) -> BaseChatModel:
+		provider = request.provider
 		if provider == LLMProviderEnum.GOOGLE:
 			return ChatGoogleGenerativeAI(
 				model=self.settings.gemini_model,
@@ -88,7 +90,33 @@ class AgentService:
 				max_tokens=self.settings.max_tokens,
 				thinking={'type': 'disabled'},
 			)
+		if provider == LLMProviderEnum.OPENCODE:
+			return ChatOpenAI(
+				model=self._model_name(request),
+				api_key=self.settings.opencode_api_key.get_secret_value(),
+				base_url='https://opencode.ai/inference/go/openai/v1',
+				max_tokens=self.settings.max_tokens,
+				temperature=self.settings.temperature,
+				top_p=self.settings.top_p,
+				default_headers={
+					'User-Agent': 'mia5150-agent-core/1.0',
+					'x-opencode-session': f'ses_{uuid4().hex}',
+				},
+			)
 		raise ValueError(f'The agent does not support the {provider.value} provider.')
+
+	def _model_name(self, request: BookClassifierRequest) -> str:
+		if request.provider == LLMProviderEnum.OPENCODE:
+			return (
+				request.opencode_model.value
+				if request.opencode_model is not None
+				else self.settings.opencode_model
+			)
+		return {
+			LLMProviderEnum.OPENAI: self.settings.openai_model,
+			LLMProviderEnum.ANTHROPIC: self.settings.claude_model,
+			LLMProviderEnum.GOOGLE: self.settings.gemini_model,
+		}[request.provider]
 
 	async def _run(
 		self, request: BookClassifierRequest, tools: list[BaseTool], model: BaseChatModel
@@ -99,7 +127,7 @@ class AgentService:
 		# (AGENT_TOOLS=none) the agent gets the baseline's prompt, so that ablation arm differs
 		# from the baseline only in how it calls the model.
 		instructions = AGENT_SYSTEM_PROMPT if tools else self.settings.system_prompt
-		book = request.model_dump(exclude={'provider'})
+		book = request.model_dump(exclude={'provider', 'opencode_model'})
 		prompt = f'{instructions}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
 
 		state: dict[str, Any] = {}
@@ -108,11 +136,7 @@ class AgentService:
 		callback = langfuse_callback(self.settings)
 		callbacks = [callback] if callback is not None else []
 		provider = request.provider.value
-		model_name = {
-			LLMProviderEnum.OPENAI: self.settings.openai_model,
-			LLMProviderEnum.ANTHROPIC: self.settings.claude_model,
-			LLMProviderEnum.GOOGLE: self.settings.gemini_model,
-		}[request.provider]
+		model_name = self._model_name(request)
 		with log_duration(
 			logger,
 			'agent_run_completed',
@@ -148,7 +172,12 @@ class AgentService:
 			result=result,
 			metrics=metrics,
 			tool_trace=trace,
-			run_config=build_run_config(self.settings, provider, [t.name for t in tools]),
+			run_config=build_run_config(
+				self.settings,
+				provider,
+				[t.name for t in tools],
+				model_override=model_name,
+			),
 		)
 
 
