@@ -203,6 +203,7 @@ Restart the API after changing a setting; `--reload` does not apply changes to `
 | `AGENT_MAX_STEPS` | Agent | `20` (roughly 9 tool calls) |
 | `TAVILY_API_KEY` | Agent web tools | None |
 | `MCP_URL` | Agent | Unset: the API starts the tool server itself |
+| `AGENT_TOOLS` | Agent | Unset: every tool (see Agent tools) |
 
 ### Thinking level
 
@@ -230,23 +231,50 @@ Changing these values in `app/core/config.py` or `.env` has no effect on Gemini 
 
 ### Agent tools
 
-The agent receives every tool registered in `app/mcp/server.py`. The baseline has no tools.
+By default the agent receives every tool registered in `app/mcp/server.py`. The baseline has
+no tools.
 
 | Tool | Purpose | Code |
 |---|---|---|
-| `validate_isbn` | Check an ISBN's format and checksum | `app/tools/isbn_tools.py` |
-| `search_book_by_isbn` | Look up an ISBN in Open Library | `app/tools/book_search_tools.py` |
 | `search_open_library` | Search Open Library by title and author | `app/tools/open_library_tools.py` |
 | `search_web` | Search the web (needs Tavily) | `app/tools/web.py` |
-| `read_webpage` | Read a webpage (needs Tavily) | `app/tools/web.py` |
 
-There is no setting or run option for choosing tools:
+**Choose tools with `AGENT_TOOLS`** (set it where you start the API, then restart it):
 
-- **Remove a tool:** comment out its `mcp.tool(...)` line in `app/mcp/server.py`.
-- **Add a tool:** write the function, then register it in the same file. Its name,
+| `AGENT_TOOLS` | Agent's tools | Prompt |
+|---|---|---|
+| Unset | Every registered tool | Agent prompt (tools paragraph) |
+| `search_open_library` | Open Library only | Agent prompt |
+| `search_web` | Web search only | Agent prompt |
+| `none` | No tools; the tool server is not started | Baseline prompt (no-tools paragraph) |
+
+Several names can be combined with commas, and case and spaces are ignored. A name the tool
+server does not provide makes every agent request fail with HTTP 502, and the API log names
+the unknown and available tools, so a typo cannot quietly run a different arm. Each result
+records the tools the agent could call in `response.metrics.enabled_tools`.
+
+**Tool ablation.** Run one arm per API start, each into its own output folder, for example:
+
+```bash
+# Terminal 1: start the API for this arm
+AGENT_TOOLS=search_open_library uvicorn app.main:app
+
+# Terminal 2: run the agent on the chosen input into this arm's folder
+python scripts/run_experiment.py --system agent --input "$INPUT" \
+    --output "$OUT/agent_open_library/agent.jsonl"
+```
+
+Repeat with `search_web` and `none`; the unset run is the full agent. Comparing `none` with
+the baseline shows the effect of calling the model through the agent loop, and comparing
+`none` with the other arms shows the effect of the tools. Develop on the dev set; run arms on
+the test set only after the configuration is frozen, and report them as analysis.
+
+To change what the tools do:
+
+- **Add a tool:** write the function, then register it in `app/mcp/server.py`. Its name,
   description and parameter types are what the agent sees.
-- **Change tool limits**, such as the number of search results, timeouts or page length:
-  edit the tool's file. These values are written into the code.
+- **Change tool limits**, such as the number of search results or timeouts: edit the tool's
+  file. These values are written into the code.
 
 If you use `MCP_URL`, restart that tool server after changing tools. To check which tools
 the agent called, see `tool_trace` in each result's `response`. It lists only the tools

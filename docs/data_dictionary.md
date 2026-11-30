@@ -16,6 +16,10 @@ The files are built from the Open Library data dumps in four steps. The notebook
 3. **Notebook 02** (`notebooks/02_build_agent_inputs.ipynb`): reduces each dump to a slim Parquet table, collects every work by the sampled authors and publishers, and writes one JSON file per work.
 4. **`scripts/prepare_small_set.py`**: reads `data/small_sets/<set>/*.json`, adds a top-level `work_id` and writes `<set>.jsonl` for `run_experiment.py`. It changes nothing else.
 
+## Simplified experiment input
+
+`scripts/prepare_simplified_data_set.py` reads the same per-work JSON files from `data/small_sets/`, applies `compress_row`, and writes reduced JSONL files under `data/simplified_data_sets/`. The compressed records keep the work identifiers, subjects and publication years, author IDs/names and work-count/title samples, plus a publisher summary. They omit the nested profiles, notes, and other detailed fields so the simplified and small-set experiments use different inputs.
+
 | Set | Files | Label 0 (likely legitimate) | Label 1 (likely illegitimate) | Label 2 (unknown) |
 | --- | --- | --- | --- | --- |
 | dev_set | 25 | 13 | 8 | 4 |

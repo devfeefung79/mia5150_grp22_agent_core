@@ -13,6 +13,7 @@ from langgraph.errors import GraphRecursionError
 
 from app.core.config import Settings
 from app.core.observability import langfuse_callback, log_duration
+from app.core.run_config import build_run_config
 from app.mcp.client import MCPClient
 from app.prompts.agent import AGENT_SYSTEM_PROMPT
 from app.schemas.audit import (
@@ -51,14 +52,18 @@ class AgentService:
 		self._tools = list(tools) if tools is not None else None
 
 	async def verify_book(self, request: BookClassifierRequest) -> AgentBookVerifyResponse:
+		wanted = self.settings.agent_tool_names
 		if self._tools is not None:
-			return await self._run(request, self._tools)
+			return await self._run(request, select_tools(self._tools, wanted))
+		if wanted == frozenset():
+			# AGENT_TOOLS=none: no tool server to start.
+			return await self._run(request, [])
 		# One MCP session per book, so a stdio server starts once rather than once per tool call.
 		# MCP_URL, if set, points at an already running HTTP server instead.
 		started_at = perf_counter()
 		async with MCPClient(self.settings.mcp_url).session_tools() as tools:
 			startup_ms = round((perf_counter() - started_at) * 1000, 2)
-			response = await self._run(request, tools)
+			response = await self._run(request, select_tools(tools, wanted))
 		response.metrics.mcp_startup_ms = startup_ms
 		return response
 
@@ -67,9 +72,12 @@ class AgentService:
 	) -> AgentBookVerifyResponse:
 		agent = create_agent(self.model, tools=tools, response_format=BookClassifierResult)
 		# Same prompt layout as the baseline (GoogleAIService): instructions and metadata in one
-		# message, so tool access is the only difference between the two systems.
+		# message, so tool access is the only difference between the two systems. Without tools
+		# (AGENT_TOOLS=none) the agent gets the baseline's prompt, so that ablation arm differs
+		# from the baseline only in how it calls the model.
+		instructions = AGENT_SYSTEM_PROMPT if tools else self.settings.system_prompt
 		book = request.model_dump(exclude={'provider'})
-		prompt = f'{AGENT_SYSTEM_PROMPT}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
+		prompt = f'{instructions}\n\nBook metadata: {json.dumps(book, ensure_ascii=True)}'
 
 		state: dict[str, Any] = {}
 		budget_exhausted = False
@@ -104,13 +112,32 @@ class AgentService:
 				raise RuntimeError('The agent finished without a structured assessment.')
 			result = budget_exhausted_result()
 		trace, metrics = _summarize(state.get('messages', []), elapsed_ms, budget_exhausted)
+		metrics.enabled_tools = sorted(tool.name for tool in tools)
 
 		return AgentBookVerifyResponse(
 			book=request.book_metadata,
 			result=result,
 			metrics=metrics,
 			tool_trace=trace,
+			run_config=build_run_config(self.settings, 'google', [t.name for t in tools]),
 		)
+
+
+def select_tools(tools: Sequence[BaseTool], wanted: frozenset[str] | None) -> list[BaseTool]:
+	"""Keep the tools named in AGENT_TOOLS (None keeps them all).
+
+	An unknown name is an error rather than silently dropped, so a typo cannot turn an ablation
+	arm into a different one.
+	"""
+	if wanted is None:
+		return list(tools)
+	available = {tool.name for tool in tools}
+	unknown = sorted(wanted - available)
+	if unknown:
+		raise ValueError(
+			f'AGENT_TOOLS names unknown tools {unknown}; available: {sorted(available)}'
+		)
+	return [tool for tool in tools if tool.name in wanted]
 
 
 def _summarize(

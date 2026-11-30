@@ -5,6 +5,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
 
 from app.core.config import Settings, get_settings
 from app.core.observability import experiment_trace_metadata, log_duration, trace_operation
+from app.core.run_config import build_run_config
 from app.schemas.book import BookClassifierRequest, BookClassifierResponse, LLMProviderEnum
 from app.services.anthropic_ai_service import AnthropicAIService
 from app.services.google_ai_service import GoogleAIService
@@ -48,8 +49,12 @@ def classify_book(
 				provider=request.provider.value,
 			):
 				response = service.classify_book(request)
+			response.run_config = build_run_config(settings, request.provider.value)
 			if trace is not None:
-				trace.update(output=response.result.model_dump(mode='json'))
+				trace.update(
+					output=response.result.model_dump(mode='json'),
+					metadata=response.run_config.model_dump(mode='json'),
+				)
 				http_response.headers['X-Langfuse-Trace-ID'] = trace.trace_id
 			return response
 	except Exception as exc:

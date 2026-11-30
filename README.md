@@ -8,7 +8,8 @@ flows and exposes them as JSON endpoints:
 - `POST /api/v1/foundation/book/verify` sends the book metadata to a selected foundation-model
   provider (OpenAI, Anthropic, or Google) and returns a structured classification.
 - `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini. The agent can
-  call an MCP server over stdio for `search_open_library` and `search_web` evidence.
+  call an MCP server over stdio for `search_open_library`, `search_web` and `search_bookstores`
+  evidence.
 
 Pydantic models validate requests and define response schemas. Settings are loaded from
 environment variables and `.env`; request and provider activity is logged, and Langfuse
@@ -130,8 +131,9 @@ Two outcomes are not genuine answers and should be counted separately when evalu
 - A response that does not match the schema fails with HTTP 502, in both systems.
 
 Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
-subprocess for each book (no separate process to run). It exposes `search_open_library` and
-`search_web`. The web search tool needs `TAVILY_API_KEY` in `.env`.
+subprocess for each book (no separate process to run). It exposes `search_open_library`,
+`search_web` and `search_bookstores` (Indigo and Waterstones listings). The web and bookstore
+search tools need `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
@@ -141,10 +143,14 @@ Optional `.env` settings (see `.env.example`):
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
 - `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
   starting it over stdio.
+- `AGENT_TOOLS`: tools the agent may call, for tool ablations, as comma-separated tool names
+  (for example `search_web`), or `none` to run the agent without tools and with the
+  baseline's prompt. Unset gives the agent every tool. See "Agent tools" in
+  `docs/running-experiments.md`.
 
 The agent response also includes metrics (LLM calls, tool calls, tokens, time, MCP server
-startup time, whether the budget ran out) and the list of tool calls, each marked `ok: false`
-if the tool returned an error.
+startup time, whether the budget ran out, the tools it could call) and the list of tool calls,
+each marked `ok: false` if the tool returned an error.
 
 ### Running baseline and agent experiments
 
