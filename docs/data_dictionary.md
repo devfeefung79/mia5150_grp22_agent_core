@@ -1,4 +1,4 @@
-# Data Dictionary: Agent Input JSON (small_sets)
+# Data Dictionary: Agent Input JSON (full_data_sets)
 
 
 ## Purpose
@@ -14,11 +14,11 @@ The files are built from the Open Library data dumps in four steps. The notebook
 1. **Raw dumps** (`data/raw/`): `ol_dump_works`, `ol_dump_editions` and `ol_dump_authors`, as tab-separated text with one JSON record per line.
 2. **Notebook 01** (`notebooks/01_build_dataset.ipynb`): finds English works first published 2023–2026 and ranks the 6,000 most prolific authors by their peak works in one year. We drew the sample of works from this list.
 3. **Notebook 02** (`notebooks/02_build_agent_inputs.ipynb`): reduces each dump to a slim Parquet table, collects every work by the sampled authors and publishers, and writes one JSON file per work.
-4. **`scripts/prepare_small_set.py`**: reads `data/small_sets/<set>/*.json`, adds a top-level `work_id` and writes `<set>.jsonl` for `run_experiment.py`. It changes nothing else.
+4. **`scripts/prepare_full_data_set.py`**: reads `data/full_data_sets/<set>/*.json`, adds a top-level `work_id` and writes `<set>.jsonl` for `run_experiment.py`. It changes nothing else.
 
 ## Simplified experiment input
 
-`scripts/prepare_simplified_data_set.py` reads the same per-work JSON files from `data/small_sets/`, applies `compress_row`, and writes reduced JSONL files under `data/simplified_data_sets/`. The compressed records keep the work identifiers, subjects and publication years, author IDs/names and work-count/title samples, plus a publisher summary. They omit the nested profiles, notes, and other detailed fields so the simplified and small-set experiments use different inputs.
+`scripts/prepare_simplified_data_set.py` reads the same per-work JSON files from `data/full_data_sets/`, applies `compress_row`, and writes reduced JSONL files under `data/simplified_data_sets/`. The compressed records keep the work identifiers, subjects and publication years, author IDs/names and work-count/title samples, plus a publisher summary. They omit the nested profiles, notes, and other detailed fields so the simplified and full-set experiments use different inputs.
 
 | Set | Files | Label 0 (likely legitimate) | Label 1 (likely illegitimate) | Label 2 (unknown) |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Labels come from `data/simplified_data_sets/dev_ground_truth.csv` and `data/simp
 
 Each codebook criterion has at least one field built to test its red flag. The three criteria the codebook weighs most are also the ones where Open Library is thinnest. That gap is why the agent's outside tools matter.
 
-| Criterion | Codebook weight | Red flag the field tests | Fields in small set JSON files|
+| Criterion | Codebook weight | Red flag the field tests | Fields in full set JSON files|
 | --- | --- | --- | --- |
 | 1. Publication volume | Context | 20+ works in one year, 2023-2026 | `authors[].output.works_per_year`, `authors[].output.total_works` |
 | 2. Publishing history | Context | Nothing before 2022, then a burst | `authors[].output.first_year`, `authors[].output.works_before_2018`, `work.first_publish_year` |

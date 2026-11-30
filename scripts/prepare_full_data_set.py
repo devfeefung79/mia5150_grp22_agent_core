@@ -1,4 +1,4 @@
-"""Repackages a small set JSON directory; it does not trim or reshape the records."""
+"""Repackages a full data set JSON directory; it does not trim or reshape the records."""
 
 import argparse
 import json
@@ -6,7 +6,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent
-SMALL_SETS_DIR = PROJECT_DIR / 'data' / 'small_sets'
+FULL_DATA_SETS_DIR = PROJECT_DIR / 'data' / 'full_data_sets'
 SETS = ('dev_set', 'test_set')
 
 
@@ -39,13 +39,13 @@ def write_jsonl(rows: list[dict], output_file: Path) -> None:
 
 
 def main() -> None:
-	parser = argparse.ArgumentParser(description='Build experiment JSONL from a small set.')
+	parser = argparse.ArgumentParser(description='Build experiment JSONL from a full data set.')
 	parser.add_argument('--set', choices=SETS, default='dev_set', dest='set_name')
-	parser.add_argument('--output', type=Path, help='Default: data/small_sets/<set>.jsonl')
+	parser.add_argument('--output', type=Path, help='Default: data/full_data_sets/<set>.jsonl')
 	args = parser.parse_args()
 
-	input_directory = SMALL_SETS_DIR / args.set_name
-	output_file = args.output or SMALL_SETS_DIR / f'{args.set_name}.jsonl'
+	input_directory = FULL_DATA_SETS_DIR / args.set_name
+	output_file = args.output or FULL_DATA_SETS_DIR / f'{args.set_name}.jsonl'
 	rows = prepare_rows(input_directory)
 	write_jsonl(rows, output_file)
 	print(f'Wrote {len(rows)} rows from {input_directory} to {output_file}')
