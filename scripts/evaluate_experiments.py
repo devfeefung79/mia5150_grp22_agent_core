@@ -193,9 +193,10 @@ def evaluate_experiment(
 	providers = set()
 	for record in predictions.values():
 		provider = record.get('provider')
-		providers.add(provider.strip() if isinstance(provider, str) and provider.strip() else 'unknown')
-	providers = sorted(providers)
-	provider_label = ', '.join(providers) if providers else 'unknown'
+		providers.add(
+			provider.strip() if isinstance(provider, str) and provider.strip() else 'unknown'
+		)
+	provider_label = ', '.join(sorted(providers)) if providers else 'unknown'
 	matched_ids = sorted(ground_truth.keys() & predictions.keys())
 	valid_ids = [work_id for work_id in matched_ids if predictions[work_id]['valid']]
 	missing_predictions = ground_truth.keys() - predictions.keys()

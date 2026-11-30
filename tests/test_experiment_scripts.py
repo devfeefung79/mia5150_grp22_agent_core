@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import sys
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -152,14 +153,20 @@ def test_simplified_set_supports_all_set_selection(tmp_path: Path, monkeypatch) 
 
 
 @pytest.mark.parametrize(
-	('system', 'endpoint'),
+	('system', 'endpoint', 'provider'),
 	[
-		('baseline', '/api/v1/foundation/book/verify'),
-		('agent', '/api/v1/agent/book/verify'),
+		('baseline', '/api/v1/foundation/book/verify', 'google'),
+		('baseline', '/api/v1/foundation/book/verify', 'anthropic'),
+		('agent', '/api/v1/agent/book/verify', 'google'),
+		('agent', '/api/v1/agent/book/verify', 'anthropic'),
 	],
 )
 def test_experiment_runner_uses_separate_endpoint_and_resumes(
-	tmp_path: Path, monkeypatch: pytest.MonkeyPatch, system: str, endpoint: str
+	tmp_path: Path,
+	monkeypatch: pytest.MonkeyPatch,
+	system: str,
+	endpoint: str,
+	provider: str,
 ) -> None:
 	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
 	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
@@ -188,10 +195,10 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 	monkeypatch.setattr(run_experiment.requests, 'post', post)
 	monkeypatch.setattr(run_experiment, 'sleep', delays.append)
 	run_experiment.run_experiment(
-		system, input_file, output_file, 'http://localhost:8000/', 'google', 30, delay_seconds=1.5
+		system, input_file, output_file, 'http://localhost:8000/', provider, 30, delay_seconds=1.5
 	)
 	run_experiment.run_experiment(
-		system, input_file, output_file, 'http://localhost:8000/', 'google', 30
+		system, input_file, output_file, 'http://localhost:8000/', provider, 30
 	)
 
 	assert [call[0] for call in requests] == [
@@ -199,9 +206,9 @@ def test_experiment_runner_uses_separate_endpoint_and_resumes(
 		f'http://localhost:8000{endpoint}',
 	]
 	assert len(output_file.read_text(encoding='utf-8').splitlines()) == 2
-	assert all(call[1]['provider'] == 'google' and call[3] == 30 for call in requests)
+	assert all(call[1]['provider'] == provider and call[3] == 30 for call in requests)
 	assert all(
-		json.loads(line)['provider'] == 'google'
+		json.loads(line)['provider'] == provider
 		for line in output_file.read_text(encoding='utf-8').splitlines()
 	)
 	assert [call[2]['X-Experiment-Work-ID'] for call in requests] == ['OL1', 'OL2']
@@ -249,6 +256,23 @@ def test_experiment_runner_can_select_one_work_id(
 
 	assert requested_work_ids == ['OL2']
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
+
+
+def test_experiment_runner_defaults_to_anthropic_provider(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	monkeypatch.delenv('BOOK_VERIFY_FOUNDATION_PROVIDER', raising=False)
+	monkeypatch.setattr(sys, 'argv', ['run_experiment.py', '--system', 'agent'])
+	captured = {}
+	monkeypatch.setattr(
+		run_experiment,
+		'run_experiment',
+		lambda *args: captured.update(provider=args[4]),
+	)
+
+	run_experiment.main()
+
+	assert captured['provider'] == 'anthropic'
 
 
 def test_experiment_runner_allows_openai_for_agent(
@@ -551,21 +575,21 @@ def test_evaluator_excludes_invalid_completions_from_classification_metrics(
 					'work_id': 'OL1',
 					'label': 0,
 					'valid': True,
-					'provider': 'openai',
+					'provider': 'anthropic',
 					'response': {},
 				},
 				{
 					'work_id': 'OL2',
 					'label': 2,
 					'valid': False,
-					'provider': 'openai',
+					'provider': 'anthropic',
 					'response': {'metrics': {'budget_exhausted': True}},
 				},
 				{
 					'work_id': 'OL4',
 					'label': 1,
 					'valid': True,
-					'provider': 'openai',
+					'provider': 'anthropic',
 					'response': {},
 				},
 			)
@@ -584,9 +608,9 @@ def test_evaluator_excludes_invalid_completions_from_classification_metrics(
 	assert 'Predictions without ground truth: 1' in report
 	assert 'Invalid matched completions: 1' in report
 	assert 'Macro-F1: 0.3333' in report
-	assert 'Provider: openai' in report
+	assert 'Provider: anthropic' in report
 	assert report_file.read_text(encoding='utf-8').startswith(
-		'Experiment: agent\nProvider: openai\n'
+		'Experiment: agent\nProvider: anthropic\n'
 	)
 
 

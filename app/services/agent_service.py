@@ -5,6 +5,7 @@ from time import perf_counter
 from typing import Any
 
 from langchain.agents import create_agent
+from langchain_anthropic import ChatAnthropic
 from langchain_core.language_models import BaseChatModel
 from langchain_core.messages import AIMessage, ToolMessage
 from langchain_core.tools import BaseTool
@@ -80,6 +81,13 @@ class AgentService:
 				temperature=self.settings.temperature,
 				top_p=self.settings.top_p,
 			)
+		if provider == LLMProviderEnum.ANTHROPIC:
+			return ChatAnthropic(
+				model=self.settings.claude_model,
+				api_key=self.settings.claude_api_key.get_secret_value(),
+				max_tokens=self.settings.max_tokens,
+				thinking={'type': 'disabled'},
+			)
 		raise ValueError(f'The agent does not support the {provider.value} provider.')
 
 	async def _run(
@@ -100,11 +108,11 @@ class AgentService:
 		callback = langfuse_callback(self.settings)
 		callbacks = [callback] if callback is not None else []
 		provider = request.provider.value
-		model_name = (
-			self.settings.openai_model
-			if request.provider == LLMProviderEnum.OPENAI
-			else self.settings.gemini_model
-		)
+		model_name = {
+			LLMProviderEnum.OPENAI: self.settings.openai_model,
+			LLMProviderEnum.ANTHROPIC: self.settings.claude_model,
+			LLMProviderEnum.GOOGLE: self.settings.gemini_model,
+		}[request.provider]
 		with log_duration(
 			logger,
 			'agent_run_completed',

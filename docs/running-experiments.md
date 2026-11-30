@@ -101,9 +101,10 @@ if (-not (Test-Path $DataFile)) { python scripts/prepare_test_data.py }  # build
 
 ## Step 3: Run and score an OpenAI baseline on the dev set
 
-The agent supports Google and OpenAI. To run OpenAI on the dev set, use the baseline system
-and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env` before starting
-the API in step 1. To run the agent with OpenAI instead, select `--system agent --provider openai`.
+The agent supports Google, OpenAI, and Anthropic. To run OpenAI on the dev set, use the
+baseline system and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env`
+before starting the API in step 1. To run the agent with OpenAI instead, select
+`--system agent --provider openai`.
 
 On Linux:
 
@@ -135,14 +136,14 @@ python scripts/evaluate_experiments.py --system baseline `
 
 ## Running a baseline and agent comparison
 
-Use the following loop only with the Google provider because the agent does not support
-OpenAI or Anthropic.
+Use the following loop with the provider you want to compare. The example runs Claude Haiku
+5.5 by passing `--provider anthropic` to the experiment runner:
 
 On Linux:
 
 ```bash
 for system in baseline agent; do
-    python scripts/run_experiment.py --system "$system" \
+    python scripts/run_experiment.py --system "$system" --provider anthropic \
         --input "$INPUT" \
         --output "$OUT/$system.jsonl"
 
@@ -157,7 +158,7 @@ In PowerShell (Windows):
 
 ```powershell
 foreach ($system in 'baseline', 'agent') {
-    python scripts/run_experiment.py --system $system `
+    python scripts/run_experiment.py --system $system --provider anthropic `
         --input $DataFile `
         --output "$Out/$system.jsonl"
 
@@ -172,9 +173,41 @@ The output folder will contain `baseline.jsonl`, `agent.jsonl`, `baseline_report
 `agent_report.txt`.
 
 If the API is not at `http://127.0.0.1:8000`, set `BOOK_VERIFY_API_BASE_URL`. The agent
-supports Google and OpenAI. The baseline also defaults to Google, so keep
-`BOOK_VERIFY_FOUNDATION_PROVIDER` unset or set to `google` to compare the two on the same
-provider.
+supports Google, OpenAI, and Anthropic. The experiment runner defaults to Anthropic for both
+systems; set `BOOK_VERIFY_FOUNDATION_PROVIDER=google` or `--provider google` to compare them
+with Gemini instead.
+
+## Run Anthropic experiments
+
+Set `CLAUDE_API_KEY` in `.env`, start the API as above, and run either system with the
+Anthropic provider. Claude Haiku 5.5 (`claude-haiku-5-5`) is the default Anthropic model for
+both systems; override it with `CLAUDE_API_MODEL` if needed. Use a separate output file for
+each system/provider:
+
+```powershell
+python scripts\run_experiment.py --system baseline `
+    --provider anthropic `
+    --input data\small_sets\dev_set.jsonl `
+    --output data\experiments\small_dev\anthropic-baseline.jsonl
+
+python scripts\evaluate_experiments.py --system baseline `
+    --ground-truth data\dev_ground_truth.csv `
+    --results data\experiments\small_dev\anthropic-baseline.jsonl `
+    --report data\experiments\small_dev\anthropic-baseline_report.txt
+
+python scripts\run_experiment.py --system agent `
+    --provider anthropic `
+    --input data\small_sets\dev_set.jsonl `
+    --output data\experiments\small_dev\anthropic-agent.jsonl
+
+python scripts\evaluate_experiments.py --system agent `
+    --ground-truth data\dev_ground_truth.csv `
+    --results data\experiments\small_dev\anthropic-agent.jsonl `
+    --report data\experiments\small_dev\anthropic-agent_report.txt
+```
+
+The evaluator prints the provider recorded with each result. The Anthropic agent disables
+thinking to avoid additional billed reasoning tokens.
 
 ## Changing run settings
 
@@ -197,7 +230,7 @@ Restart the API after changing a setting; `--reload` does not apply changes to `
 |---|---|---|
 | `OPENAI_MODEL` | OpenAI baseline and agent | `gpt-4.1-mini` |
 | `GEMINI_MODEL` | Google baseline and agent | `gemini-3.5-flash-lite` |
-| `CLAUDE_API_MODEL` | Anthropic baseline | `claude-haiku-4-5-20251001` |
+| `CLAUDE_API_MODEL` | Anthropic baseline and agent | `claude-haiku-5-5` |
 | `MAX_TOKENS` | All providers | `24000` (OpenAI output is capped at 16,384) |
 | `GEMINI_THINKING_LEVEL` | Google baseline and agent | `medium` |
 | `AGENT_MAX_STEPS` | Agent | `20` (roughly 9 tool calls) |
@@ -297,7 +330,7 @@ A command option overrides its variable.
 | Option | Environment variable | Default |
 |---|---|---|
 | `--base-url` | `BOOK_VERIFY_API_BASE_URL` | `http://127.0.0.1:8000` |
-| `--provider` | `BOOK_VERIFY_FOUNDATION_PROVIDER` | `google` |
+| `--provider` | `BOOK_VERIFY_FOUNDATION_PROVIDER` | `anthropic` |
 | `--timeout` | `BOOK_VERIFY_TIMEOUT_SECONDS` | `300` seconds per request |
 | `--request-delay-seconds` | `BOOK_VERIFY_REQUEST_DELAY_SECONDS` | `2` seconds |
 | `--work-id` (repeatable) | None | All works |
