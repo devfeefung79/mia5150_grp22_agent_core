@@ -35,6 +35,9 @@ class AgentMetrics(BaseModel):
 	# then a placeholder (label 2, all flags neutral), so evaluation can count these cases as
 	# invalid completions instead of genuine "unknown" answers.
 	budget_exhausted: bool = False
+	# Tools the agent could call in this run (AGENT_TOOLS), so results from different tool
+	# ablation arms can be told apart. Empty when the agent ran without tools.
+	enabled_tools: list[str] = Field(default_factory=list)
 
 
 class AgentBookVerifyResponse(BaseModel):

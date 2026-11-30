@@ -143,10 +143,14 @@ Optional `.env` settings (see `.env.example`):
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
 - `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
   starting it over stdio.
+- `AGENT_TOOLS`: tools the agent may call, for tool ablations, as comma-separated tool names
+  (for example `search_web`), or `none` to run the agent without tools and with the
+  baseline's prompt. Unset gives the agent every tool. See "Agent tools" in
+  `docs/running-experiments.md`.
 
 The agent response also includes metrics (LLM calls, tool calls, tokens, time, MCP server
-startup time, whether the budget ran out) and the list of tool calls, each marked `ok: false`
-if the tool returned an error.
+startup time, whether the budget ran out, the tools it could call) and the list of tool calls,
+each marked `ok: false` if the tool returned an error.
 
 ### Running baseline and agent experiments
 
