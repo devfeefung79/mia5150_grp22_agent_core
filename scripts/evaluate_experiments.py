@@ -190,6 +190,12 @@ def evaluate_experiment(
 ) -> str:
 	ground_truth = load_csv(ground_truth_file)
 	predictions = load_results(results_file)
+	providers = set()
+	for record in predictions.values():
+		provider = record.get('provider')
+		providers.add(provider.strip() if isinstance(provider, str) and provider.strip() else 'unknown')
+	providers = sorted(providers)
+	provider_label = ', '.join(providers) if providers else 'unknown'
 	matched_ids = sorted(ground_truth.keys() & predictions.keys())
 	valid_ids = [work_id for work_id in matched_ids if predictions[work_id]['valid']]
 	missing_predictions = ground_truth.keys() - predictions.keys()
@@ -198,6 +204,7 @@ def evaluate_experiment(
 
 	lines = [
 		f'Experiment: {system}',
+		f'Provider: {provider_label}',
 		f'Ground-truth records: {len(ground_truth)}',
 		f'Completed responses: {len(predictions)}',
 		f'Valid matched predictions: {len(valid_ids)}',

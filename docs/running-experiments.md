@@ -1,7 +1,7 @@
 # Running the whole experiment
 
-A whole experiment runs both the baseline and the agent on one dataset, then scores each
-against that dataset's labels.
+A baseline-and-agent comparison runs both systems on one dataset, then scores each against
+that dataset's labels. A baseline can also be run on its own with any supported provider.
 
 | Dataset | Works | Input file | Ground-truth file |
 |---|---|---|---|
@@ -18,9 +18,10 @@ If Langfuse is configured, these runs also send traces to your Langfuse project.
 
 ## Step 1: Start the API
 
-Set `GEMINI_API_KEY` in `.env` for both systems, and `TAVILY_API_KEY` for the agent's web
-tools. The `OPENAI_API_KEY` and `CLAUDE_API_KEY` entries must also be present, but can
-stay empty if you don't use those providers (see `.env.example`).
+Set `GEMINI_API_KEY` in `.env` for Google runs, `OPENAI_API_KEY` for OpenAI baseline runs,
+and `CLAUDE_API_KEY` for Anthropic runs. Set `TAVILY_API_KEY` for the agent's web tools.
+Provider keys not used for a run can stay empty, but their entries must be present (see
+`.env.example`).
 
 Then start the API from the repository root, and leave it running.
 
@@ -98,7 +99,44 @@ $Out = 'data/experiments/original_test/run1'
 if (-not (Test-Path $DataFile)) { python scripts/prepare_test_data.py }  # build if missing
 ```
 
-## Step 3: Run and score the baseline and agent
+## Step 3: Run and score an OpenAI baseline on the dev set
+
+The agent supports Google and OpenAI. To run OpenAI on the dev set, use the baseline system
+and explicitly select the OpenAI provider. Set `OPENAI_API_KEY` in `.env` before starting
+the API in step 1. To run the agent with OpenAI instead, select `--system agent --provider openai`.
+
+On Linux:
+
+```bash
+python scripts/run_experiment.py --system baseline \
+    --provider openai \
+    --input data/small_sets/dev_set.jsonl \
+    --output data/experiments/small_dev/openai-baseline.jsonl
+
+python scripts/evaluate_experiments.py --system baseline \
+    --ground-truth data/dev_ground_truth.csv \
+    --results data/experiments/small_dev/openai-baseline.jsonl \
+    --report data/experiments/small_dev/openai-baseline_report.txt
+```
+
+In PowerShell (Windows):
+
+```powershell
+python scripts/run_experiment.py --system baseline `
+    --provider openai `
+    --input data/small_sets/dev_set.jsonl `
+    --output data/experiments/small_dev/openai-baseline.jsonl
+
+python scripts/evaluate_experiments.py --system baseline `
+    --ground-truth data/dev_ground_truth.csv `
+    --results data/experiments/small_dev/openai-baseline.jsonl `
+    --report data/experiments/small_dev/openai-baseline_report.txt
+```
+
+## Running a baseline and agent comparison
+
+Use the following loop only with the Google provider because the agent does not support
+OpenAI or Anthropic.
 
 On Linux:
 
@@ -134,7 +172,7 @@ The output folder will contain `baseline.jsonl`, `agent.jsonl`, `baseline_report
 `agent_report.txt`.
 
 If the API is not at `http://127.0.0.1:8000`, set `BOOK_VERIFY_API_BASE_URL`. The agent
-supports only the Google provider. The baseline also defaults to Google, so keep
+supports Google and OpenAI. The baseline also defaults to Google, so keep
 `BOOK_VERIFY_FOUNDATION_PROVIDER` unset or set to `google` to compare the two on the same
 provider.
 
@@ -157,9 +195,11 @@ Restart the API after changing a setting; `--reload` does not apply changes to `
 
 | Setting | Applies to | Default if unset |
 |---|---|---|
-| `GEMINI_MODEL` | Both | `gemini-3.5-flash-lite` |
-| `MAX_TOKENS` | Both | `24000` (output token cap) |
-| `GEMINI_THINKING_LEVEL` | Both | `medium` |
+| `OPENAI_MODEL` | OpenAI baseline and agent | `gpt-4.1-mini` |
+| `GEMINI_MODEL` | Google baseline and agent | `gemini-3.5-flash-lite` |
+| `CLAUDE_API_MODEL` | Anthropic baseline | `claude-haiku-4-5-20251001` |
+| `MAX_TOKENS` | All providers | `24000` (OpenAI output is capped at 16,384) |
+| `GEMINI_THINKING_LEVEL` | Google baseline and agent | `medium` |
 | `AGENT_MAX_STEPS` | Agent | `20` (roughly 9 tool calls) |
 | `TAVILY_API_KEY` | Agent web tools | None |
 | `MCP_URL` | Agent | Unset: the API starts the tool server itself |
@@ -264,9 +304,13 @@ A command option overrides its variable.
 
 ### Record what you used
 
-The run script does not save a record of the run's configuration. For each run, note the
-Git commit, any uncommitted code changes, the model and settings, and any tool changes.
-Use a new output folder after any change.
+Each result line records the selected provider. The run script does not save the full
+configuration, so also note the Git commit, any uncommitted code changes, model and
+settings, and any tool changes. Use a new output file after changing the provider, model,
+prompt or input data; do not append another configuration to an existing result file.
+
+The evaluator prints the provider recorded in the results. Older JSONL results that do not
+contain a `provider` field are reported as `unknown`.
 
 ## Reruns and failed requests
 

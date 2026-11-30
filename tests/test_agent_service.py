@@ -7,8 +7,9 @@ import pytest
 from langchain_core.messages import AIMessage
 from langchain_core.tools import ToolException, tool
 
-from app.schemas.book import CODEBOOK_CRITERIA, Flag
+from app.schemas.book import CODEBOOK_CRITERIA, Flag, LLMProviderEnum
 from app.schemas.book import BookClassifierResultEnum as Label
+from app.services import agent_service
 from app.services.agent_service import AgentService
 from tests.fakes import ScriptedToolModel, final_answer, make_request, make_settings, tool_call
 
@@ -93,3 +94,28 @@ def test_answer_without_structured_output_is_an_error() -> None:
 
 	with pytest.raises(RuntimeError, match='without a structured assessment'):
 		asyncio.run(service.verify_book(make_request()))
+
+
+def test_openai_provider_uses_configured_chat_model(monkeypatch) -> None:
+	model = ScriptedToolModel(messages=iter([final_answer('call_1', flag='neutral', label=2)]))
+	model_options: dict = {}
+
+	def create_openai_model(**kwargs):
+		model_options.update(kwargs)
+		return model
+
+	monkeypatch.setattr(agent_service, 'ChatOpenAI', create_openai_model)
+	settings = make_settings(OPENAI_MODEL='gpt-test')
+	request = make_request().model_copy(update={'provider': LLMProviderEnum.OPENAI})
+
+	response = asyncio.run(AgentService(settings, tools=[]).verify_book(request))
+
+	assert model_options == {
+		'model': 'gpt-test',
+		'api_key': 'test',
+		'max_tokens': 16_384,
+		'temperature': settings.temperature,
+		'top_p': settings.top_p,
+	}
+	assert response.run_config.provider == 'openai'
+	assert response.run_config.model == 'gpt-test'
