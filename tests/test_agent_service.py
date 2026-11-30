@@ -41,6 +41,7 @@ def test_label_comes_directly_from_the_model() -> None:
 	assert response.metrics.budget_exhausted is False
 	assert [(call.name, call.ok) for call in response.tool_trace] == [('lookup_author', True)]
 	assert response.metrics.mcp_startup_ms is None  # tools were passed in, no MCP server
+	assert response.run_config.tools == ['lookup_author']
 
 
 def test_tool_errors_are_recorded_in_the_trace() -> None:

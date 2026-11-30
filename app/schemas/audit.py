@@ -9,6 +9,7 @@ from app.schemas.book import (
 	CriterionAssessment,
 	Flag,
 )
+from app.schemas.run_config import RunConfig
 
 
 class ToolCallRecord(BaseModel):
@@ -41,6 +42,7 @@ class AgentBookVerifyResponse(BaseModel):
 	result: BookClassifierResult
 	metrics: AgentMetrics
 	tool_trace: list[ToolCallRecord] = Field(default_factory=list)
+	run_config: RunConfig | None = None
 
 
 def budget_exhausted_result() -> BookClassifierResult:

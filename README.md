@@ -8,7 +8,8 @@ flows and exposes them as JSON endpoints:
 - `POST /api/v1/foundation/book/verify` sends the book metadata to a selected foundation-model
   provider (OpenAI, Anthropic, or Google) and returns a structured classification.
 - `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini. The agent can
-  call an MCP server over stdio for `search_open_library` and `search_web` evidence.
+  call an MCP server over stdio for `search_open_library`, `search_web` and `search_bookstores`
+  evidence.
 
 Pydantic models validate requests and define response schemas. Settings are loaded from
 environment variables and `.env`; request and provider activity is logged, and Langfuse
@@ -130,8 +131,9 @@ Two outcomes are not genuine answers and should be counted separately when evalu
 - A response that does not match the schema fails with HTTP 502, in both systems.
 
 Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
-subprocess for each book (no separate process to run). It exposes `search_open_library` and
-`search_web`. The web search tool needs `TAVILY_API_KEY` in `.env`.
+subprocess for each book (no separate process to run). It exposes `search_open_library`,
+`search_web` and `search_bookstores` (Indigo and Waterstones listings). The web and bookstore
+search tools need `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
