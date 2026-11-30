@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field
 from app.schemas.anthropic_ai import AnthropicUsage
 from app.schemas.google_ai import GoogleUsageMetadata
 from app.schemas.openai import ChatCompletionUsage
+from app.schemas.run_config import RunConfig
 
 
 class BookClassifierResultEnum(IntEnum):
@@ -132,3 +133,4 @@ class BookClassifierResponse(BaseModel):
 	result: BookClassifierResult
 	usage: ChatCompletionUsage | GoogleUsageMetadata | AnthropicUsage | None
 	metrics: BookClassifierMetrics | None = None
+	run_config: RunConfig | None = None

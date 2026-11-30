@@ -48,7 +48,15 @@ async def verify_book(
 			):
 				response = await service.verify_book(request)
 			if trace is not None:
-				trace.update(output=response.result.model_dump(mode='json'))
+				# Add the run settings (model, commit, tools) to the trace so experiment runs can be
+				# filtered by configuration in Langfuse. Metadata keys merge with the existing
+				# experiment IDs; None leaves them untouched when a service sets no run_config.
+				trace.update(
+					output=response.result.model_dump(mode='json'),
+					metadata=response.run_config.model_dump(mode='json')
+					if response.run_config
+					else None,
+				)
 				http_response.headers['X-Langfuse-Trace-ID'] = trace.trace_id
 			return response
 	except Exception as exc:

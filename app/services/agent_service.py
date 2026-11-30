@@ -13,6 +13,7 @@ from langgraph.errors import GraphRecursionError
 
 from app.core.config import Settings
 from app.core.observability import langfuse_callback, log_duration
+from app.core.run_config import build_run_config
 from app.mcp.client import MCPClient
 from app.prompts.agent import AGENT_SYSTEM_PROMPT
 from app.schemas.audit import (
@@ -110,6 +111,7 @@ class AgentService:
 			result=result,
 			metrics=metrics,
 			tool_trace=trace,
+			run_config=build_run_config(self.settings, 'google', [t.name for t in tools]),
 		)
 
 
