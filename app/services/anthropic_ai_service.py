@@ -1,11 +1,18 @@
 import json
 import logging
+from time import perf_counter
 
 from anthropic import Anthropic
 
 from app.core.config import Settings
 from app.core.observability import log_duration, trace_generation
-from app.schemas.book import BookClassifierRequest, BookClassifierResponse
+from app.schemas.anthropic_ai import AnthropicUsage
+from app.schemas.book import (
+	BookClassifierMetrics,
+	BookClassifierRequest,
+	BookClassifierResponse,
+	BookClassifierResult,
+)
 
 
 class AnthropicAIService:
@@ -16,6 +23,7 @@ class AnthropicAIService:
 	def classify_book(self, request: BookClassifierRequest) -> BookClassifierResponse:
 		book = request.model_dump(exclude={'provider'})
 		trace_input = {'system_prompt': self.settings.system_prompt, 'book': book}
+		started_at = perf_counter()
 		with trace_generation(
 			self.settings, 'generate-classification', self.settings.claude_model, trace_input
 		) as generation:
@@ -28,32 +36,47 @@ class AnthropicAIService:
 				message = self.client.messages.create(
 					model=self.settings.claude_model,
 					messages=[
-						{'role': 'system', 'content': self.settings.system_prompt},
 						{
 							'role': 'user',
 							'content': f'Book metadata: {json.dumps(book, ensure_ascii=True)}',
 						},
 					],
+					system=self.settings.system_prompt,
 					max_tokens=self.settings.max_tokens,
 					thinking={'type': 'disabled'},
 					tool_choice={'type': 'none'},
 					output_config={
 						'format': {
 							'type': 'json_schema',
-							'schema': BookClassifierResponse.model_json_schema(),
+							'schema': BookClassifierResult.model_json_schema(),
 						}
 					},
 				)
-			content = message.completion
-			if not content:
+			completed_at = perf_counter()
+			output_text = ''.join(
+				block.text for block in message.content if getattr(block, 'type', None) == 'text'
+			)
+			if not output_text:
 				raise ValueError('Anthropic returned no book classification content.')
-			response = BookClassifierResponse.model_validate_json(content)
+			result = BookClassifierResult.model_validate_json(output_text)
+			usage = AnthropicUsage(
+				input_tokens=message.usage.input_tokens,
+				output_tokens=message.usage.output_tokens,
+			)
 			if generation is not None:
 				generation.update(
-					output=response.model_dump(mode='json'),
+					output=result.model_dump(mode='json'),
 					usage_details={
-						'input_tokens': message.usage.input_tokens,
-						'output_tokens': message.usage.output_tokens,
+						'input_tokens': usage.input_tokens,
+						'output_tokens': usage.output_tokens,
 					},
 				)
-		return response
+		return BookClassifierResponse(
+			book=request.book_metadata,
+			result=result,
+			usage=usage,
+			metrics=BookClassifierMetrics(
+				time_to_first_output_ms=None,
+				time_to_completion_ms=round((completed_at - started_at) * 1000, 2),
+			),
+		)

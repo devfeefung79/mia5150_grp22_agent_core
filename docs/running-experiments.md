@@ -138,6 +138,26 @@ supports only the Google provider. The baseline also defaults to Google, so keep
 `BOOK_VERIFY_FOUNDATION_PROVIDER` unset or set to `google` to compare the two on the same
 provider.
 
+## Run a standalone Anthropic baseline
+
+Set `CLAUDE_API_KEY` in `.env`, start the API as above, and run the baseline with the
+Anthropic provider. Use a separate output file for each provider:
+
+```powershell
+python scripts\run_experiment.py --system baseline `
+    --provider anthropic `
+    --input data\small_sets\dev_set.jsonl `
+    --output data\experiments\small_dev\anthropic-baseline.jsonl
+
+python scripts\evaluate_experiments.py --system baseline `
+    --ground-truth data\dev_ground_truth.csv `
+    --results data\experiments\small_dev\anthropic-baseline.jsonl `
+    --report data\experiments\small_dev\anthropic-baseline_report.txt
+```
+
+The evaluator prints the provider recorded with each result. The agent currently supports
+Google only.
+
 ## Changing run settings
 
 Settings are read by the API, except for the run script settings below.
