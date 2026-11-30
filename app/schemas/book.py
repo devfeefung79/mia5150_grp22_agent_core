@@ -17,6 +17,13 @@ class LLMProviderEnum(str, Enum):
 	OPENAI = 'openai'
 	ANTHROPIC = 'anthropic'
 	GOOGLE = 'google'
+	OPENCODE = 'opencode'
+
+
+class OpenCodeModelEnum(str, Enum):
+	DEEPSEEK_V4_1_FLASH = 'deepseek-v4.1-flash'
+	QWEN_3_8_FLASH = 'qwen3.8-flash'
+	GLM_5_3_FLASH = 'glm-5.3-flash'
 
 
 class BookAuthor(BaseModel):
@@ -71,6 +78,7 @@ class SourceDumps(BaseModel):
 class BookClassifierRequest(BaseModel):
 	provider: LLMProviderEnum
 	book_metadata: dict[str, object]
+	opencode_model: OpenCodeModelEnum | None = None
 
 
 class Flag(str, Enum):

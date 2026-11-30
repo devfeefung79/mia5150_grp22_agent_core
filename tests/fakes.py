@@ -37,6 +37,7 @@ def make_settings(**overrides) -> Settings:
 	"""Settings that ignore .env and pin values a developer's shell might otherwise override."""
 	values = {
 		'OPENAI_API_KEY': 'test',
+		'OPENCODE_API_KEY': 'test',
 		'GEMINI_API_KEY': 'test',
 		'CLAUDE_API_KEY': 'test',
 		'GEMINI_THINKING_LEVEL': None,
