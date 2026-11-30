@@ -5,7 +5,7 @@ import asyncio
 import pytest
 
 from app.tools import web
-from app.tools.web import _safe_public_url, read_webpage, search_web
+from app.tools.web import _safe_public_url, read_webpage, search_bookstores, search_web
 from tests.fakes import make_settings
 
 BLOCKED = 'Only public HTTP(S) URLs are allowed.'
@@ -93,6 +93,69 @@ def test_search_trims_results_and_sends_fixed_params(tavily: FakeTavily) -> None
 			'include_domains': ['indigo.ca'],
 		}
 	]
+
+
+def test_bookstore_search_matches_title_without_subtitle(tavily: FakeTavily) -> None:
+	tavily.response = {
+		'results': [
+			{
+				'title': 'Dune (Deluxe Edition) by Frank Herbert | Indigo',
+				'url': 'https://indigo.ca/dune',
+				'content': 'a',
+			},
+			{'title': 'Children of Dune', 'url': 'https://waterstones.com/x', 'content': 'b'},
+		]
+	}
+	out = run(search_bookstores, title='Dune: A Novel', author='Frank Herbert')
+
+	assert out == {
+		'query': '"Dune: A Novel" Frank Herbert',
+		'found': True,
+		'found_in_print': False,
+		'matches': [
+			{
+				'title': 'Dune (Deluxe Edition) by Frank Herbert | Indigo',
+				'url': 'https://indigo.ca/dune',
+				'format': 'unknown',
+				'snippet': 'a',
+			}
+		],
+		'other_results': 1,
+	}
+	assert tavily.calls[0]['include_domains'] == ['indigo.ca', 'waterstones.com']
+	assert tavily.calls[0]['search_depth'] == 'advanced'
+
+
+def test_bookstore_search_without_matching_title_is_not_found(tavily: FakeTavily) -> None:
+	tavily.response = {
+		'results': [
+			{'title': 'Aquarium Plants', 'url': 'https://indigo.ca/a'},
+			{'title': 'Gene Editing in Plants by Ashwani Kumar', 'url': 'https://indigo.ca/b'},
+		]
+	}
+	out = run(search_bookstores, title='Gene Editing in Plants', author='Yuan-Yeu Yau')
+
+	assert (out['found'], out['matches'], out['other_results']) == (False, [], 2)
+
+
+@pytest.mark.parametrize(
+	('listing', 'listing_format', 'in_print'),
+	[
+		('Dune by Frank Herbert, (Kobo eBook) | Indigo', 'ebook', False),
+		('Dune by Frank Herbert, Paperback | Indigo', 'print', True),
+	],
+)
+def test_bookstore_search_reports_listing_format(
+	tavily: FakeTavily, listing: str, listing_format: str, in_print: bool
+) -> None:
+	tavily.response = {'results': [{'title': listing, 'url': 'https://indigo.ca/dune'}]}
+	out = run(search_bookstores, title='Dune')
+
+	assert (out['found'], out['found_in_print'], out['matches'][0]['format']) == (
+		True,
+		in_print,
+		listing_format,
+	)
 
 
 @pytest.mark.parametrize('query', ['   ', 'x' * 351])

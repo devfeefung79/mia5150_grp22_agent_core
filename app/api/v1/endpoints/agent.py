@@ -25,10 +25,14 @@ async def verify_book(
 	http_response: Response,
 	settings: Annotated[Settings, Depends(get_settings)],
 ) -> AgentBookVerifyResponse:
-	if request.provider != LLMProviderEnum.GOOGLE:
+	if request.provider not in (
+		LLMProviderEnum.GOOGLE,
+		LLMProviderEnum.OPENAI,
+		LLMProviderEnum.ANTHROPIC,
+	):
 		raise HTTPException(
 			status_code=status.HTTP_400_BAD_REQUEST,
-			detail='The agent currently supports only the google provider.',
+			detail='The agent supports only the google, openai, and anthropic providers.',
 		)
 	try:
 		service = AgentService(settings)
@@ -48,7 +52,15 @@ async def verify_book(
 			):
 				response = await service.verify_book(request)
 			if trace is not None:
-				trace.update(output=response.result.model_dump(mode='json'))
+				# Add the run settings (model, commit, tools) to the trace so experiment runs can be
+				# filtered by configuration in Langfuse. Metadata keys merge with the existing
+				# experiment IDs; None leaves them untouched when a service sets no run_config.
+				trace.update(
+					output=response.result.model_dump(mode='json'),
+					metadata=response.run_config.model_dump(mode='json')
+					if response.run_config
+					else None,
+				)
 				http_response.headers['X-Langfuse-Trace-ID'] = trace.trace_id
 			return response
 	except Exception as exc:

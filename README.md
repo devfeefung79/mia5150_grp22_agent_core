@@ -7,8 +7,9 @@ flows and exposes them as JSON endpoints:
 
 - `POST /api/v1/foundation/book/verify` sends the book metadata to a selected foundation-model
   provider (OpenAI, Anthropic, or Google) and returns a structured classification.
-- `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini. The agent can
-  call an MCP server over stdio for `search_open_library` and `search_web` evidence.
+- `POST /api/v1/agent/book/verify` runs the LangChain agent with Google Gemini, Anthropic
+  Claude, or OpenAI. The agent can call an MCP server over stdio for `search_open_library`,
+  `search_web` and `search_bookstores` evidence.
 
 Pydantic models validate requests and define response schemas. Settings are loaded from
 environment variables and `.env`; request and provider activity is logged, and Langfuse
@@ -112,8 +113,8 @@ this file like the Langfuse project data.
 ### Agent (LangChain)
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
-(`provider` must be `google`). The agent uses the same Gemini model and input as the
-baseline and gathers extra evidence with tools.
+(`provider` can be `google`, `anthropic`, or `openai`). The agent uses the same configured
+model and input as the baseline and gathers extra evidence with tools.
 
 Both systems return the same structured output (`BookClassifierResult` in
 `app/schemas/book.py`): a red, green or neutral flag with evidence for each of the six
@@ -130,8 +131,9 @@ Two outcomes are not genuine answers and should be counted separately when evalu
 - A response that does not match the schema fails with HTTP 502, in both systems.
 
 Tools come from the MCP server in `app/mcp/server.py`, which the agent starts as a stdio
-subprocess for each book (no separate process to run). It exposes `search_open_library` and
-`search_web`. The web search tool needs `TAVILY_API_KEY` in `.env`.
+subprocess for each book (no separate process to run). It exposes `search_open_library`,
+`search_web` and `search_bookstores` (Indigo and Waterstones listings). The web and bookstore
+search tools need `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
@@ -141,18 +143,27 @@ Optional `.env` settings (see `.env.example`):
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
 - `MCP_URL`: connect to an already running MCP server over streamable HTTP instead of
   starting it over stdio.
+- `AGENT_TOOLS`: tools the agent may call, for tool ablations, as comma-separated tool names
+  (for example `search_web`), or `none` to run the agent without tools and with the
+  baseline's prompt. Unset gives the agent every tool. See "Agent tools" in
+  `docs/running-experiments.md`.
+
+The default Anthropic model is Claude Haiku 5.5 (`claude-haiku-5-5`), selected for
+cost-efficient classification. The Anthropic agent disables model thinking to avoid billed
+reasoning tokens.
 
 The agent response also includes metrics (LLM calls, tool calls, tokens, time, MCP server
-startup time, whether the budget ran out) and the list of tool calls, each marked `ok: false`
-if the tool returned an error.
+startup time, whether the budget ran out, the tools it could call) and the list of tool calls,
+each marked `ok: false` if the tool returned an error.
 
 ### Running baseline and agent experiments
 
 The labeled test set is `data/simplified_data_sets/test_set.jsonl` with labels in
 `data/simplified_data_sets/test_ground_truth.csv`. The development set is
 `data/simplified_data_sets/dev_set.jsonl` with labels in
-`data/simplified_data_sets/dev_ground_truth.csv`. Both experiments use the same Google provider and API
-server by default, so the baseline and agent use the same model configuration.
+`data/simplified_data_sets/dev_ground_truth.csv`. Both experiments use the same provider and
+API server. The experiment runner defaults to Anthropic and Claude Haiku 5.5; select
+`--provider google` to use Gemini instead.
 
 1. Configure the model and tool credentials in `.env`, then start the API:
 
@@ -173,6 +184,9 @@ server by default, so the baseline and agent use the same model configuration.
    bash scripts/run_experiments.sh
    ```
 
+   The wrapper follows `BOOK_VERIFY_FOUNDATION_PROVIDER`; its default is Anthropic. Set it
+   to `google` or `openai` to compare using another provider.
+
    It runs both baseline and agent on each input, saving results in a unique
    `data/experiments/dev_comparison_<timestamp>` directory. When Langfuse is
    configured, each result's trace export is saved beside it with a `.traces.jsonl`
@@ -189,7 +203,7 @@ server by default, so the baseline and agent use the same model configuration.
    `data/experiments/agent.jsonl`. Set
    `BOOK_VERIFY_API_BASE_URL` if the server is not at `http://127.0.0.1:8000`. The
    baseline provider can be changed with `BOOK_VERIFY_FOUNDATION_PROVIDER`; the agent
-   currently supports Google only. Use `--output` to start a separate run rather than
+   supports Google, OpenAI, and Anthropic. Use `--output` to start a separate run rather than
    continuing the existing checkpoint. To run or retry specific cases only, pass
    `--work-id OL36484588W` (repeat the option to select multiple cases). Requests are
    separated by a two-second pause by default; change it with `--request-delay-seconds`.

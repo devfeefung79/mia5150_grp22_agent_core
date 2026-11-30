@@ -2,11 +2,12 @@ import asyncio
 from contextlib import contextmanager
 from types import SimpleNamespace
 
+import pytest
 from fastapi import Response
 
 from app.api.v1.endpoints import agent, foundation
 from app.schemas.audit import AgentBookVerifyResponse, AgentMetrics
-from app.schemas.book import BookClassifierResponse, BookClassifierResult
+from app.schemas.book import BookClassifierResponse, BookClassifierResult, LLMProviderEnum
 from tests.fakes import assessment, make_request, make_settings
 
 
@@ -57,9 +58,10 @@ def test_foundation_response_returns_trace_id_for_experiment_export(monkeypatch)
 	assert captured['experiment_system'] == 'baseline'
 
 
-def test_agent_response_returns_trace_id_for_experiment_export(monkeypatch) -> None:
+@pytest.mark.parametrize('provider', [LLMProviderEnum.GOOGLE, LLMProviderEnum.ANTHROPIC])
+def test_agent_response_returns_trace_id_for_experiment_export(monkeypatch, provider) -> None:
 	captured = _trace_context(monkeypatch, agent)
-	request = make_request()
+	request = make_request().model_copy(update={'provider': provider})
 
 	class FakeAgentService:
 		async def verify_book(self, _request):
@@ -91,3 +93,4 @@ def test_agent_response_returns_trace_id_for_experiment_export(monkeypatch) -> N
 	assert captured['experiment_run_id'] == 'run-2'
 	assert captured['experiment_work_id'] == 'OL1'
 	assert captured['experiment_system'] == 'agent'
+	assert captured['provider'] == provider.value

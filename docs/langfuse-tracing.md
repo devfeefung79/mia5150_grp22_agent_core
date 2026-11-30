@@ -86,7 +86,7 @@ curl --fail-with-body -sS \
 
 The classification is in the `result` field of the JSON response.
 
-The agent endpoint can also be traced. It currently accepts only the Google provider:
+The agent endpoint can also be traced. It accepts the Google and OpenAI providers:
 
 ```powershell
 $body = @{

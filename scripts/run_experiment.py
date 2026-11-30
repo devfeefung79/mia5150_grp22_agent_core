@@ -266,8 +266,10 @@ def run_experiment(
 ) -> tuple[int, int]:
 	if system not in ENDPOINTS:
 		raise ValueError(f'Unsupported system {system!r}; choose baseline or agent')
-	if system == 'agent' and provider != 'google':
-		raise ValueError('The LangChain agent currently supports only the google provider')
+	if system == 'agent' and provider not in {'google', 'openai', 'anthropic'}:
+		raise ValueError(
+			'The LangChain agent supports only the google, openai, and anthropic providers'
+		)
 	if not math.isfinite(delay_seconds) or delay_seconds < 0:
 		raise ValueError('Request delay must be a non-negative number of seconds')
 	langfuse_config = langfuse_export_config()
@@ -347,6 +349,7 @@ def run_experiment(
 				'work_id': row['work_id'],
 				'label': label,
 				'valid': not budget_exhausted,
+				'provider': provider,
 				'experiment_run_id': experiment_run_id,
 				'response': payload,
 			}
@@ -399,9 +402,9 @@ def main(default_system: str = 'baseline') -> None:
 	)
 	parser.add_argument(
 		'--provider',
-		default=os.getenv('BOOK_VERIFY_FOUNDATION_PROVIDER', 'google'),
+		default=os.getenv('BOOK_VERIFY_FOUNDATION_PROVIDER', 'anthropic'),
 		choices=('openai', 'anthropic', 'google'),
-		help='Provider for the foundation model; the agent requires google.',
+		help='Provider for the run; the agent supports google, openai, and anthropic.',
 	)
 	parser.add_argument(
 		'--timeout',
