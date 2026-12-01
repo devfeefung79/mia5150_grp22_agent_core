@@ -5,12 +5,13 @@ that dataset's labels. A baseline can also be run on its own with any supported 
 
 | Dataset | Works | Input file | Ground-truth file |
 |---|---|---|---|
-| Small dev set | 25 | `data/small_sets/dev_set.jsonl` | `data/dev_ground_truth.csv` |
-| Small test set | 50 | `data/small_sets/test_set.jsonl` (built in step 2 if missing) | `data/test_ground_truth.csv` |
-| Original test set | 50 | `data/test-cases/test_data.jsonl` | `data/test-cases/ground_truth.csv` |
+| Full dev set | 25 | `data/full_data_sets/dev_set.jsonl` | `data/dev_ground_truth.csv` |
+| Full test set | 50 | `data/full_data_sets/test_set.jsonl` (built in step 2 if missing) | `data/test_ground_truth.csv` |
 
-The two test sets contain the same works with the same labels; only the input format
-differs. Use the dev set, which is only available in the small format, for prompt tuning.
+The simplified sets, `data/simplified_data_sets/dev_set.jsonl` and `test_set.jsonl`, hold the
+same works with the same labels in a reduced input format. Build them with
+`scripts/prepare_simplified_data_set.py` (see [the data dictionary](data_dictionary.md)) and
+set `INPUT` to one of those files in step 2 to run them. Use the dev sets for prompt tuning.
 Keep the test sets for final comparisons.
 
 If Langfuse is configured, these runs also send traces to your Langfuse project. See
@@ -50,53 +51,37 @@ ground-truth file and output folder used in step 3. Stay in the same terminal.
 On Linux:
 
 ```bash
-# Small dev set
-INPUT=data/small_sets/dev_set.jsonl
+# Full dev set
+INPUT=data/full_data_sets/dev_set.jsonl
 TRUTH=data/dev_ground_truth.csv
 OUT=data/experiments/small_dev/run1
-[ -f "$INPUT" ] || python scripts/prepare_small_set.py --set dev_set  # build if missing
+[ -f "$INPUT" ] || python scripts/prepare_full_data_set.py --set dev_set  # build if missing
 ```
 
 ```bash
-# Small test set
-INPUT=data/small_sets/test_set.jsonl
+# Full test set
+INPUT=data/full_data_sets/test_set.jsonl
 TRUTH=data/test_ground_truth.csv
 OUT=data/experiments/small_test/run1
-[ -f "$INPUT" ] || python scripts/prepare_small_set.py --set test_set  # build if missing
-```
-
-```bash
-# Original test set
-INPUT=data/test-cases/test_data.jsonl
-TRUTH=data/test-cases/ground_truth.csv
-OUT=data/experiments/original_test/run1
-[ -f "$INPUT" ] || python scripts/prepare_test_data.py  # build if missing
+[ -f "$INPUT" ] || python scripts/prepare_full_data_set.py --set test_set  # build if missing
 ```
 
 In PowerShell (Windows):
 
 ```powershell
-# Small dev set
-$DataFile = 'data/small_sets/dev_set.jsonl'
+# Full dev set
+$DataFile = 'data/full_data_sets/dev_set.jsonl'
 $Truth = 'data/dev_ground_truth.csv'
 $Out = 'data/experiments/small_dev/run1'
-if (-not (Test-Path $DataFile)) { python scripts/prepare_small_set.py --set dev_set }  # build if missing
+if (-not (Test-Path $DataFile)) { python scripts/prepare_full_data_set.py --set dev_set }  # build if missing
 ```
 
 ```powershell
-# Small test set
-$DataFile = 'data/small_sets/test_set.jsonl'
+# Full test set
+$DataFile = 'data/full_data_sets/test_set.jsonl'
 $Truth = 'data/test_ground_truth.csv'
 $Out = 'data/experiments/small_test/run1'
-if (-not (Test-Path $DataFile)) { python scripts/prepare_small_set.py --set test_set }  # build if missing
-```
-
-```powershell
-# Original test set
-$DataFile = 'data/test-cases/test_data.jsonl'
-$Truth = 'data/test-cases/ground_truth.csv'
-$Out = 'data/experiments/original_test/run1'
-if (-not (Test-Path $DataFile)) { python scripts/prepare_test_data.py }  # build if missing
+if (-not (Test-Path $DataFile)) { python scripts/prepare_full_data_set.py --set test_set }  # build if missing
 ```
 
 ## Step 3: Run and score an OpenAI baseline on the dev set
@@ -123,7 +108,7 @@ On Linux:
 ```bash
 python scripts/run_experiment.py --system baseline \
     --provider openai \
-    --input data/small_sets/dev_set.jsonl \
+    --input data/full_data_sets/dev_set.jsonl \
     --output data/experiments/small_dev/openai-baseline.jsonl
 
 python scripts/evaluate_experiments.py --system baseline \
@@ -137,7 +122,7 @@ In PowerShell (Windows):
 ```powershell
 python scripts/run_experiment.py --system baseline `
     --provider openai `
-    --input data/small_sets/dev_set.jsonl `
+    --input data/full_data_sets/dev_set.jsonl `
     --output data/experiments/small_dev/openai-baseline.jsonl
 
 python scripts/evaluate_experiments.py --system baseline `
@@ -199,7 +184,7 @@ each system/provider:
 ```powershell
 python scripts\run_experiment.py --system baseline `
     --provider anthropic `
-    --input data\small_sets\dev_set.jsonl `
+    --input data\full_data_sets\dev_set.jsonl `
     --output data\experiments\small_dev\anthropic-baseline.jsonl
 
 python scripts\evaluate_experiments.py --system baseline `
@@ -209,7 +194,7 @@ python scripts\evaluate_experiments.py --system baseline `
 
 python scripts\run_experiment.py --system agent `
     --provider anthropic `
-    --input data\small_sets\dev_set.jsonl `
+    --input data\full_data_sets\dev_set.jsonl `
     --output data\experiments\small_dev\anthropic-agent.jsonl
 
 python scripts\evaluate_experiments.py --system agent `
@@ -383,8 +368,8 @@ contain a `provider` field are reported as `unknown`.
   predictions`. Accuracy and F1 scores leave out those works.
 - **Agent step limit:** if the agent runs out of steps, the result is saved as invalid and
   left out of the classification scores. Running step 3 again does not retry it.
-- **Always pass `--ground-truth`.** It defaults to the labels for the original test set,
-  which do not apply to the dev set.
+- **Always pass `--ground-truth`.** It defaults to the test-set labels
+  (`data/simplified_data_sets/test_ground_truth.csv`), which do not apply to the dev set.
 
 ## Trial run
 
