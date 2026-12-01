@@ -1,0 +1,7 @@
+input_set,system,provider,label,class,support,precision,recall,f1
+full,baseline,google,0,Likely legitimate,13,1.0,0.8461538461538461,0.9166666666666666
+full,baseline,google,1,Likely illegitimate,8,0.5714285714285714,0.5,0.5333333333333333
+full,baseline,google,2,Unknown,4,0.2857142857142857,0.5,0.36363636363636365
+simplified,baseline,google,0,Likely legitimate,13,1.0,0.7692307692307693,0.8695652173913044
+simplified,baseline,google,1,Likely illegitimate,8,0.5714285714285714,0.5,0.5333333333333333
+simplified,baseline,google,2,Unknown,4,0.25,0.5,0.3333333333333333

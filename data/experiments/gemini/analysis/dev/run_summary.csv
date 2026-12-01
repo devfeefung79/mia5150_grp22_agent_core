@@ -1,0 +1,3 @@
+input_set,system,provider,cases,valid_cases,valid_rate,accuracy,macro_f1,median_completion_seconds,median_input_tokens,median_output_tokens,median_total_tokens,median_tool_calls,budget_exhausted_cases,failed_searches
+full,baseline,google,25,25,1.0,0.68,0.6045454545454545,6.58539,1798.0,386.0,3779.0,,0,0
+simplified,baseline,google,25,25,1.0,0.64,0.578743961352657,4.94059,1381.0,361.0,3042.0,,0,0
