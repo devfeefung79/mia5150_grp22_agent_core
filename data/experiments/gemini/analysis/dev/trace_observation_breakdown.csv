@@ -1,0 +1,5 @@
+input_set,system,provider,type,name,observation_count
+full,baseline,google,GENERATION,generate-classification,25
+full,baseline,google,SPAN,classify-book,25
+simplified,baseline,google,GENERATION,generate-classification,25
+simplified,baseline,google,SPAN,classify-book,25
