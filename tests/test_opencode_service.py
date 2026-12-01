@@ -34,14 +34,16 @@ def test_classify_book_uses_opencode_go_and_returns_shared_response(monkeypatch)
 	monkeypatch.setattr(opencode_service, 'OpenAI', fake_openai)
 	request = make_request().model_copy(update={'provider': 'opencode'})
 
-	response = opencode_service.OpenCodeAIService(make_settings()).classify_book(request)
+	settings = make_settings()
+	response = opencode_service.OpenCodeAIService(settings).classify_book(request)
 
 	assert response.result.label == 1
 	assert response.usage.prompt_tokens == 100
 	assert response.metrics.time_to_completion_ms >= 0
 	assert client_args['base_url'] == 'https://opencode.ai/inference/go/openai/v1'
 	assert client_args['default_headers']['User-Agent'] == 'mia5150-agent-core/1.0'
-	assert completions.kwargs['model'] == 'deepseek-v4.1-flash'
+	# The request names no model, so the service uses the configured default.
+	assert completions.kwargs['model'] == settings.opencode_model
 	assert completions.kwargs['response_format'] is BookClassifierResult
 	assert completions.kwargs['extra_headers']['x-opencode-session'].startswith('ses_')
 	assert 'Codebook' in completions.kwargs['messages'][0]['content']
