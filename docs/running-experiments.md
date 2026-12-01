@@ -283,36 +283,48 @@ no tools.
 |---|---|---|
 | `search_open_library` | Search Open Library by title and author | `app/tools/open_library_tools.py` |
 | `search_web` | Search the web (needs Tavily) | `app/tools/web.py` |
+| `search_bookstores` | Check whether the book is listed by Indigo or Waterstones (needs Tavily) | `app/tools/web.py` |
 
-**Choose tools with `AGENT_TOOLS`** (set it where you start the API, then restart it):
+`search_bookstores` reports `found_in_print` only for a print listing; ebook and audiobook
+listings do not count as physical stock, and a miss only means the search found no listing.
 
-| `AGENT_TOOLS` | Agent's tools | Prompt |
-|---|---|---|
-| Unset | Every registered tool | Agent prompt (tools paragraph) |
-| `search_open_library` | Open Library only | Agent prompt |
-| `search_web` | Web search only | Agent prompt |
-| `none` | No tools; the tool server is not started | Baseline prompt (no-tools paragraph) |
+**Choose tools with `AGENT_TOOLS`** (set it where you start the API, then restart it). The
+suggested ablation arms are all the tools, each tool removed in turn, and no tools:
 
-Several names can be combined with commas, and case and spaces are ignored. A name the tool
-server does not provide makes every agent request fail with HTTP 502, and the API log names
-the unknown and available tools, so a typo cannot quietly run a different arm. Each result
-records the tools the agent could call in `response.metrics.enabled_tools`.
+| Arm | `AGENT_TOOLS` | Agent's tools | Prompt |
+|---|---|---|---|
+| Full agent | Unset | Every registered tool | Agent prompt (tools paragraph) |
+| No bookstore check | `search_open_library,search_web` | Open Library and web search | Agent prompt |
+| No web search | `search_open_library,search_bookstores` | Open Library and bookstore check | Agent prompt |
+| No Open Library | `search_web,search_bookstores` | Web search and bookstore check | Agent prompt |
+| No tools | `none` | None; the tool server is not started | Baseline prompt (no-tools paragraph) |
 
-**Tool ablation.** Run one arm per API start, each into its own output folder, for example:
+Other combinations also work, for example a single tool such as `search_web`. Names are
+separated by commas, and case and spaces are ignored. A name the tool server does not provide
+makes every agent request fail with HTTP 502, and the API log names the unknown and available
+tools, so a typo cannot quietly run a different arm. Each result records the tools the agent
+could call in `response.metrics.enabled_tools`.
+
+**Tool ablation.** Run one arm per API start, each into its own output folder, with the same
+`--provider` as the rest of the experiment. For example, the arm without the bookstore check:
 
 ```bash
 # Terminal 1: start the API for this arm
-AGENT_TOOLS=search_open_library uvicorn app.main:app
+AGENT_TOOLS=search_open_library,search_web uvicorn app.main:app
 
 # Terminal 2: run the agent on the chosen input into this arm's folder
 python scripts/run_experiment.py --system agent --input "$INPUT" \
-    --output "$OUT/agent_open_library/agent.jsonl"
+    --output "$OUT/agent_no_bookstores/agent.jsonl"
 ```
 
-Repeat with `search_web` and `none`; the unset run is the full agent. Comparing `none` with
-the baseline shows the effect of calling the model through the agent loop, and comparing
-`none` with the other arms shows the effect of the tools. Develop on the dev set; run arms on
-the test set only after the configuration is frozen, and report them as analysis.
+Repeat for the other arms (for example `agent_no_web`, `agent_no_open_library` and
+`agent_no_tools`); the unset run is the full agent. Comparing the no-tools arm with the
+baseline shows the effect of calling the model through the agent loop. Comparing it with the
+full agent shows the effect of having tools at all, which also includes the tools paragraph in
+the prompt, because the no-tools arm uses the baseline prompt. Comparing each other arm with
+the full agent shows what the removed tool adds when the others are present; both keep the
+agent prompt, so only the tools differ. Develop on the dev set; run arms on the test set only
+after the configuration is frozen, and report them as analysis.
 
 To change what the tools do:
 
