@@ -58,6 +58,27 @@ def test_foundation_response_returns_trace_id_for_experiment_export(monkeypatch)
 	assert captured['experiment_system'] == 'baseline'
 
 
+def test_foundation_reraises_service_error(monkeypatch) -> None:
+	_trace_context(monkeypatch, foundation)
+	error = RuntimeError('provider response detail')
+
+	class FailingGoogleService:
+		def classify_book(self, _request):
+			raise error
+
+	monkeypatch.setattr(foundation, 'GoogleAIService', lambda _: FailingGoogleService())
+
+	with pytest.raises(RuntimeError) as raised:
+		foundation.classify_book(
+			make_request(),
+			SimpleNamespace(headers={}),
+			Response(),
+			make_settings(),
+		)
+
+	assert raised.value is error
+
+
 @pytest.mark.parametrize('provider', [LLMProviderEnum.GOOGLE, LLMProviderEnum.ANTHROPIC])
 def test_agent_response_returns_trace_id_for_experiment_export(monkeypatch, provider) -> None:
 	captured = _trace_context(monkeypatch, agent)
@@ -94,3 +115,26 @@ def test_agent_response_returns_trace_id_for_experiment_export(monkeypatch, prov
 	assert captured['experiment_work_id'] == 'OL1'
 	assert captured['experiment_system'] == 'agent'
 	assert captured['provider'] == provider.value
+
+
+def test_agent_reraises_service_error(monkeypatch) -> None:
+	_trace_context(monkeypatch, agent)
+	error = RuntimeError('provider response detail')
+
+	class FailingAgentService:
+		async def verify_book(self, _request):
+			raise error
+
+	monkeypatch.setattr(agent, 'AgentService', lambda _: FailingAgentService())
+
+	with pytest.raises(RuntimeError) as raised:
+		asyncio.run(
+			agent.verify_book(
+				make_request(),
+				SimpleNamespace(headers={}),
+				Response(),
+				make_settings(),
+			)
+		)
+
+	assert raised.value is error

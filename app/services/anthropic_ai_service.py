@@ -2,7 +2,7 @@ import json
 import logging
 from time import perf_counter
 
-from anthropic import Anthropic
+from anthropic import Anthropic, transform_schema
 
 from app.core.config import Settings
 from app.core.observability import log_duration, trace_generation
@@ -27,13 +27,14 @@ class AnthropicAIService:
 		with trace_generation(
 			self.settings, 'generate-classification', self.settings.claude_model, trace_input
 		) as generation:
-			with log_duration(
-				logging.getLogger(__name__),
-				'provider_call_completed',
-				provider='anthropic',
-				model=self.settings.claude_model,
-			):
-				message = self.client.messages.create(
+			with (
+				log_duration(
+					logging.getLogger(__name__),
+					'provider_call_completed',
+					provider='anthropic',
+					model=self.settings.claude_model,
+				),
+				self.client.messages.stream(
 					model=self.settings.claude_model,
 					messages=[
 						{
@@ -43,15 +44,17 @@ class AnthropicAIService:
 					],
 					system=self.settings.system_prompt,
 					max_tokens=self.settings.max_tokens,
-					thinking={'type': 'disabled'},
+					# Omit thinking configuration to use Haiku 5.5's adaptive default.
 					tool_choice={'type': 'none'},
 					output_config={
 						'format': {
 							'type': 'json_schema',
-							'schema': BookClassifierResult.model_json_schema(),
+							'schema': transform_schema(BookClassifierResult),
 						}
 					},
-				)
+				) as stream,
+			):
+				message = stream.get_final_message()
 			completed_at = perf_counter()
 			output_text = ''.join(
 				block.text for block in message.content if getattr(block, 'type', None) == 'text'

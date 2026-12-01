@@ -70,7 +70,4 @@ async def verify_book(
 			'agent_verification_failed',
 			extra={'provider': request.provider.value, 'error_type': type(exc).__name__},
 		)
-		raise HTTPException(
-			status_code=status.HTTP_502_BAD_GATEWAY,
-			detail='Agent verification request failed.',
-		) from exc
+		raise

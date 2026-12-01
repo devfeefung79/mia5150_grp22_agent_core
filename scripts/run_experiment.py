@@ -21,7 +21,7 @@ ENDPOINTS = {
 CLASS_LABELS = {0, 1, 2}
 TRACE_FIELDS = 'core,basic,time,io,metadata,model,usage,prompt,metrics,trace_context'
 TRACE_FETCH_ATTEMPTS = 6
-OPENCODE_MODELS = ('deepseek-v4.1-flash', 'qwen3.8-flash', 'glm-5.3-flash')
+OPENCODE_MODELS = ('qwen3.8-flash', 'glm-5.3-flash')
 
 load_dotenv(PROJECT_DIR / '.env')
 
@@ -75,8 +75,6 @@ def load_completed_ids(output_file: Path) -> set[str]:
 				raise ValueError(
 					f'Expected a non-empty work_id in {output_file} on line {line_number}'
 				)
-			if work_id in work_ids:
-				raise ValueError(f'{output_file} contains duplicate work_id {work_id!r}')
 			if (
 				isinstance(label, bool)
 				or not isinstance(label, int)
@@ -265,9 +263,12 @@ def run_experiment(
 	delay_seconds: float = 2.0,
 	trace_output_file: Path | None = None,
 	opencode_model: str | None = None,
+	iteration: int = 1,
 ) -> tuple[int, int]:
 	if system not in ENDPOINTS:
 		raise ValueError(f'Unsupported system {system!r}; choose baseline or agent')
+	if isinstance(iteration, bool) or not isinstance(iteration, int) or iteration < 1:
+		raise ValueError('Iteration must be a positive integer')
 	if system == 'agent' and provider not in {'google', 'openai', 'anthropic', 'opencode'}:
 		raise ValueError(
 			'The LangChain agent supports only the google, openai, anthropic, and opencode providers'
@@ -293,7 +294,6 @@ def run_experiment(
 			)
 		rows = [row for row in rows if row['work_id'] in work_ids]
 	completed_ids = load_completed_ids(output_file)
-	pending_rows = [row for row in rows if row['work_id'] not in completed_ids]
 	endpoint = f'{base_url.rstrip("/")}{ENDPOINTS[system]}'
 	output_file.parent.mkdir(parents=True, exist_ok=True)
 	trace_file = trace_output_file or output_file.with_name(f'{output_file.stem}.traces.jsonl')
@@ -307,71 +307,88 @@ def run_experiment(
 		)
 	response_count = 0
 	failed_count = 0
-	experiment_run_id = uuid4().hex
 	missing_trace_ids: list[str] = []
-	if langfuse_config is not None and pending_rows:
-		print(f'Langfuse experiment run ID: {experiment_run_id}')
 
 	with output_file.open('a', encoding='utf-8', newline='\n') as output:
-		for request_index, row in enumerate(pending_rows):
-			if request_index and delay_seconds:
-				print(f'Waiting {delay_seconds:g}s before the next request')
-				sleep(delay_seconds)
-			request_body = {'provider': provider, 'book_metadata': row}
-			if opencode_model is not None:
-				request_body['opencode_model'] = opencode_model
-			headers = {
-				'X-Experiment-Run-ID': experiment_run_id,
-				'X-Experiment-Work-ID': row['work_id'],
-				'X-Experiment-System': system,
-			}
-			try:
-				response = requests.post(
-					endpoint,
-					json=request_body,
-					headers=headers,
-					timeout=timeout,
+		for iteration_index in range(1, iteration + 1):
+			pending_rows = (
+				[row for row in rows if row['work_id'] not in completed_ids]
+				if iteration_index == 1
+				else rows
+			)
+			experiment_run_id = uuid4().hex
+			if langfuse_config is not None and pending_rows:
+				print(f'Langfuse experiment run ID: {experiment_run_id}')
+
+			for request_index, row in enumerate(pending_rows):
+				if request_index and delay_seconds:
+					print(f'Waiting {delay_seconds:g}s before the next request')
+					sleep(delay_seconds)
+				request_body = {'provider': provider, 'book_metadata': row}
+				if opencode_model is not None:
+					request_body['opencode_model'] = opencode_model
+				headers = {
+					'X-Experiment-Run-ID': experiment_run_id,
+					'X-Experiment-Work-ID': row['work_id'],
+					'X-Experiment-System': system,
+					'X-Experiment-Iteration': str(iteration_index),
+				}
+				try:
+					response = requests.post(
+						endpoint,
+						json=request_body,
+						headers=headers,
+						timeout=timeout,
+					)
+					response.raise_for_status()
+					payload: Any = response.json()
+				except requests.RequestException as error:
+					print(f'Request failed for {row["work_id"]}: {error}')
+					failed_count += 1
+					continue
+
+				if not isinstance(payload, dict):
+					raise ValueError(f'Expected an object response for {row["work_id"]}')
+				book = payload.get('book')
+				if not isinstance(book, dict) or book.get('work_id') != row['work_id']:
+					raise ValueError(f'Response work_id does not match input {row["work_id"]}')
+				result = payload.get('result')
+				if not isinstance(result, dict):
+					raise ValueError(f"Expected a 'result' object in response for {row['work_id']}")
+				label = result.get('label')
+				if isinstance(label, bool) or not isinstance(label, int) or label not in CLASS_LABELS:
+					raise ValueError(f'Expected a class label (0, 1, or 2) for {row["work_id"]}')
+
+				trace_id = getattr(response, 'headers', {}).get('X-Langfuse-Trace-ID')
+				metrics = payload.get('metrics')
+				budget_exhausted = (
+					isinstance(metrics, dict) and metrics.get('budget_exhausted') is True
 				)
-				response.raise_for_status()
-				payload: Any = response.json()
-			except requests.RequestException as error:
-				print(f'Request failed for {row["work_id"]}: {error}')
-				failed_count += 1
-				continue
-
-			if not isinstance(payload, dict):
-				raise ValueError(f'Expected an object response for {row["work_id"]}')
-			book = payload.get('book')
-			if not isinstance(book, dict) or book.get('work_id') != row['work_id']:
-				raise ValueError(f'Response work_id does not match input {row["work_id"]}')
-			result = payload.get('result')
-			if not isinstance(result, dict):
-				raise ValueError(f"Expected a 'result' object in response for {row['work_id']}")
-			label = result.get('label')
-			if isinstance(label, bool) or not isinstance(label, int) or label not in CLASS_LABELS:
-				raise ValueError(f'Expected a class label (0, 1, or 2) for {row["work_id"]}')
-
-			trace_id = getattr(response, 'headers', {}).get('X-Langfuse-Trace-ID')
-			metrics = payload.get('metrics')
-			budget_exhausted = isinstance(metrics, dict) and metrics.get('budget_exhausted') is True
-			record = {
-				'work_id': row['work_id'],
-				'label': label,
-				'valid': not budget_exhausted,
-				'provider': provider,
-				'experiment_run_id': experiment_run_id,
-				'response': payload,
-			}
-			if trace_id:
-				record['trace_id'] = trace_id
-				if langfuse_config is not None:
-					trace_requests[trace_id] = (row['work_id'], trace_id, experiment_run_id)
-			output.write(json.dumps(record, ensure_ascii=False) + '\n')
-			output.flush()
-			if langfuse_config is not None and not trace_id:
-				missing_trace_ids.append(row['work_id'])
-			response_count += 1
-			print(f'Completed {row["work_id"]}: label={label}')
+				record = {
+					'work_id': row['work_id'],
+					'label': label,
+					'valid': not budget_exhausted,
+					'provider': provider,
+					'experiment_run_id': experiment_run_id,
+					'iteration': iteration_index,
+					'response': payload,
+				}
+				if trace_id:
+					record['trace_id'] = trace_id
+					if langfuse_config is not None:
+						trace_requests[trace_id] = (
+							row['work_id'],
+							trace_id,
+							experiment_run_id,
+						)
+				output.write(json.dumps(record, ensure_ascii=False) + '\n')
+				output.flush()
+				if langfuse_config is not None and not trace_id:
+					missing_trace_ids.append(row['work_id'])
+				response_count += 1
+				print(
+					f'Completed {row["work_id"]}: label={label}, iteration={iteration_index}'
+				)
 
 	print(f'Wrote {response_count} responses to {output_file}')
 	print(f'{len(completed_ids)} previously completed; {failed_count} requests failed')
@@ -421,6 +438,12 @@ def main(default_system: str = 'baseline') -> None:
 		help='OpenCode model ID to send with each request; only valid with --provider opencode.',
 	)
 	parser.add_argument(
+		'--iteration',
+		type=int,
+		default=1,
+		help='Experiment iteration number (default: 1).',
+	)
+	parser.add_argument(
 		'--timeout',
 		type=float,
 		default=float(os.getenv('BOOK_VERIFY_TIMEOUT_SECONDS', '300')),
@@ -450,6 +473,7 @@ def main(default_system: str = 'baseline') -> None:
 		args.request_delay_seconds,
 		args.trace_output,
 		args.opencode_model,
+		args.iteration,
 	)
 
 

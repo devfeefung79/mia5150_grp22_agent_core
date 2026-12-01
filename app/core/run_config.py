@@ -17,6 +17,7 @@ from app.core.config import Settings
 from app.schemas.run_config import RunConfig
 
 PROJECT_DIR = Path(__file__).resolve().parents[2]
+OPENAI_MAX_OUTPUT_TOKENS = 16_384
 
 
 def _git(*args: str) -> str | None:
@@ -50,6 +51,29 @@ def build_run_config(
 		'google': settings.gemini_model,
 	}
 	commit, dirty = git_state()
+	model_config = {
+		'max_tokens': settings.max_tokens,
+		'top_k': None,
+		'top_p': None,
+		'temperature': None,
+		'thinking_level': None,
+	}
+	if provider in {'openai', 'opencode'}:
+		model_config.update(
+			top_p=settings.top_p,
+			temperature=settings.temperature,
+		)
+	if provider == 'openai':
+		model_config['max_tokens'] = min(settings.max_tokens, OPENAI_MAX_OUTPUT_TOKENS)
+	if provider in {'google', 'opencode'}:
+		model_config['top_k'] = settings.top_k
+	if provider == 'google':
+		model_config.update(
+			top_p=settings.top_p,
+			temperature=settings.temperature,
+		)
+	if provider == 'google':
+		model_config['thinking_level'] = settings.gemini_thinking_level
 	return RunConfig(
 		provider=provider,
 		model=model_override if model_override is not None else models[provider],
@@ -57,4 +81,5 @@ def build_run_config(
 		git_dirty=dirty,
 		max_steps=settings.agent_max_steps if tools is not None else None,
 		tools=list(tools) if tools is not None else None,
+		**model_config,
 	)

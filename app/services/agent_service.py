@@ -72,6 +72,9 @@ class AgentService:
 				model=self.settings.gemini_model,
 				google_api_key=self.settings.gemini_api_key.get_secret_value(),
 				max_output_tokens=self.settings.max_tokens,
+				temperature=self.settings.temperature,
+				top_p=self.settings.top_p,
+				top_k=self.settings.top_k,
 				# An empty GEMINI_THINKING_LEVEL in .env means the provider default.
 				thinking_level=self.settings.gemini_thinking_level or None,
 			)
@@ -88,7 +91,7 @@ class AgentService:
 				model=self.settings.claude_model,
 				api_key=self.settings.claude_api_key.get_secret_value(),
 				max_tokens=self.settings.max_tokens,
-				thinking={'type': 'disabled'},
+				# Omit thinking configuration to use Haiku 5.5's adaptive default.
 			)
 		if provider == LLMProviderEnum.OPENCODE:
 			return ChatOpenAI(
@@ -98,6 +101,7 @@ class AgentService:
 				max_tokens=self.settings.max_tokens,
 				temperature=self.settings.temperature,
 				top_p=self.settings.top_p,
+				extra_body={'top_k': self.settings.top_k},
 				default_headers={
 					'User-Agent': 'mia5150-agent-core/1.0',
 					'x-opencode-session': f'ses_{uuid4().hex}',

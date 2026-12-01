@@ -44,6 +44,9 @@ def test_classify_book_uses_opencode_go_and_returns_shared_response(monkeypatch)
 	assert client_args['default_headers']['User-Agent'] == 'mia5150-agent-core/1.0'
 	# The request names no model, so the service uses the configured default.
 	assert completions.kwargs['model'] == settings.opencode_model
+	assert completions.kwargs['temperature'] == settings.temperature
+	assert completions.kwargs['top_p'] == settings.top_p
+	assert completions.kwargs['extra_body'] == {'top_k': settings.top_k}
 	assert completions.kwargs['response_format'] is BookClassifierResult
 	assert completions.kwargs['extra_headers']['x-opencode-session'].startswith('ses_')
 	assert 'Codebook' in completions.kwargs['messages'][0]['content']
@@ -52,7 +55,6 @@ def test_classify_book_uses_opencode_go_and_returns_shared_response(monkeypatch)
 @pytest.mark.parametrize(
 	'model',
 	[
-		OpenCodeModelEnum.DEEPSEEK_V4_1_FLASH,
 		OpenCodeModelEnum.QWEN_3_8_FLASH,
 		OpenCodeModelEnum.GLM_5_3_FLASH,
 	],

@@ -96,10 +96,10 @@ Select the model directly in the experiment command with `--opencode-model`.
 
 ```powershell
 python scripts\run_experiment.py --system agent --provider opencode `
-    --opencode-model deepseek-v4.1-flash `
+    --opencode-model qwen3.8-flash `
     --input data\simplified_data_sets\test_set.jsonl `
     --work-id OL36114304W `
-    --output data\experiments\opencode-agent-deepseek-test.jsonl `
+    --output data\experiments\opencode-agent-qwen-test.jsonl `
     --request-delay-seconds 0
 ```
 
@@ -239,10 +239,10 @@ Restart the API after changing a setting; `--reload` does not apply changes to `
 
 The baseline and the agent both send the same thinking level to Gemini. It is set by
 `gemini_thinking_level` in `app/core/config.py` and defaults to `medium`. To change it for a
-run, set `GEMINI_THINKING_LEVEL` to `minimal`, `low`, `medium` or `high`. Set it empty to
+run, set `GEMINI_THINKING_LEVEL` to `minimal` or `medium`. Set it empty to
 send no level, so that Gemini uses its own default.
 
-Gemini 3.5 Flash-Lite defaults to `minimal` thinking. Google recommends `medium` or `high`
+Gemini 3.5 Flash-Lite defaults to `minimal` thinking. Google recommends `medium`
 when the model calls tools or external APIs, because `minimal` can end multi-step tool use
 too early. The project uses `medium` for the agent, and for the baseline as well so that the
 two stay comparable.

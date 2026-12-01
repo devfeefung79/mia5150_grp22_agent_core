@@ -257,6 +257,26 @@ def test_experiment_runner_cli_passes_opencode_model(
 	assert captured['args'][9] == 'glm-5.3-flash'
 
 
+def test_experiment_runner_cli_passes_iteration(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	monkeypatch.setattr(
+		sys,
+		'argv',
+		['run_experiment.py', '--system', 'baseline', '--iteration', '3'],
+	)
+	captured = {}
+	monkeypatch.setattr(
+		run_experiment,
+		'run_experiment',
+		lambda *args: captured.update(args=args),
+	)
+
+	run_experiment.main()
+
+	assert captured['args'][10] == 3
+
+
 def test_experiment_runner_can_select_one_work_id(
 	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -297,6 +317,54 @@ def test_experiment_runner_can_select_one_work_id(
 
 	assert requested_work_ids == ['OL2']
 	assert [json.loads(line)['work_id'] for line in output_file.read_text().splitlines()] == ['OL2']
+
+
+def test_experiment_runner_runs_selected_dataset_multiple_iterations(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
+	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
+	input_file = tmp_path / 'test_set.jsonl'
+	input_file.write_text(
+		'{"work_id":"OL1","title":"One"}\n',
+		encoding='utf-8',
+	)
+	output_file = tmp_path / 'baseline.jsonl'
+	request_headers = []
+
+	def post(url, json, headers, timeout):
+		request_headers.append(headers)
+		work_id = json['book_metadata']['work_id']
+		return SimpleNamespace(
+			raise_for_status=lambda: None,
+			headers={},
+			json=lambda: {
+				'book': {'work_id': work_id},
+				'result': {'label': 0},
+				'metrics': {},
+			},
+		)
+
+	monkeypatch.setattr(run_experiment.requests, 'post', post)
+	response_count, failed_count = run_experiment.run_experiment(
+		'baseline',
+		input_file,
+		output_file,
+		'http://localhost:8000',
+		'google',
+		30,
+		delay_seconds=0,
+		iteration=3,
+	)
+
+	assert response_count == 3
+	assert failed_count == 0
+	assert [header['X-Experiment-Iteration'] for header in request_headers] == ['1', '2', '3']
+	records = [
+		json.loads(line)
+		for line in output_file.read_text(encoding='utf-8').splitlines()
+	]
+	assert [record['iteration'] for record in records] == [1, 2, 3]
 
 
 def test_experiment_runner_defaults_to_anthropic_provider(

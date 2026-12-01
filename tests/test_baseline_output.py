@@ -41,6 +41,10 @@ def test_baseline_returns_the_shared_structured_output(monkeypatch) -> None:
 	assert interactions.kwargs['response_format'] == BookClassifierResult.model_json_schema()
 	assert interactions.kwargs['api_version'] == 'v1beta'
 	assert interactions.kwargs['stream'] is False
+	generation_config = interactions.kwargs['generation_config']
+	assert generation_config['temperature'] == 0.2
+	assert generation_config['top_p'] == 0.9
+	assert generation_config['top_k'] == 10
 	assert 'Codebook' in interactions.kwargs['input']
 
 
