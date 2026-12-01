@@ -23,3 +23,15 @@ full,agent: web + Open Library,google,2,Unknown,7,0.25,0.14285714285714285,0.181
 full,agent: web + bookstores,google,0,Likely legitimate,27,0.9230769230769231,0.8888888888888888,0.9056603773584906
 full,agent: web + bookstores,google,1,Likely illegitimate,16,0.6363636363636364,0.875,0.7368421052631579
 full,agent: web + bookstores,google,2,Unknown,7,0.0,0.0,0.0
+simplified,agent: no tools,google,0,Likely legitimate,27,1.0,0.7037037037037037,0.8260869565217391
+simplified,agent: no tools,google,1,Likely illegitimate,16,0.65,0.8125,0.7222222222222223
+simplified,agent: no tools,google,2,Unknown,7,0.18181818181818182,0.2857142857142857,0.2222222222222222
+simplified,agent: web,google,0,Likely legitimate,27,0.8666666666666667,0.9629629629629629,0.912280701754386
+simplified,agent: web,google,1,Likely illegitimate,16,0.7,0.875,0.7777777777777777
+simplified,agent: web,google,2,Unknown,7,0.0,0.0,0.0
+simplified,agent: web + Open Library,google,0,Likely legitimate,27,0.8666666666666667,0.9629629629629629,0.912280701754386
+simplified,agent: web + Open Library,google,1,Likely illegitimate,16,0.6666666666666666,0.75,0.7058823529411765
+simplified,agent: web + Open Library,google,2,Unknown,7,0.0,0.0,0.0
+simplified,agent: web + bookstores,google,0,Likely legitimate,27,0.8666666666666667,0.9629629629629629,0.912280701754386
+simplified,agent: web + bookstores,google,1,Likely illegitimate,16,0.6842105263157895,0.8125,0.742857142857143
+simplified,agent: web + bookstores,google,2,Unknown,7,0.0,0.0,0.0
