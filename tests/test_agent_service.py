@@ -156,16 +156,18 @@ def test_anthropic_provider_uses_configured_chat_model_without_thinking(
 		'model': 'claude-haiku-test',
 		'api_key': 'test',
 		'max_tokens': settings.max_tokens,
-		'thinking': {'type': 'disabled'},
 	}
 	assert response.run_config.provider == 'anthropic'
 	assert response.run_config.model == 'claude-haiku-test'
+	assert response.run_config.temperature is None
+	assert response.run_config.top_p is None
+	assert response.run_config.top_k is None
+	assert response.run_config.thinking_level is None
 
 
 @pytest.mark.parametrize(
 	('requested_model', 'expected_model'),
 	[
-		(OpenCodeModelEnum.DEEPSEEK_V4_1_FLASH, 'deepseek-v4.1-flash'),
 		(OpenCodeModelEnum.QWEN_3_8_FLASH, 'qwen3.8-flash'),
 		(OpenCodeModelEnum.GLM_5_3_FLASH, 'glm-5.3-flash'),
 		(None, 'qwen3.8-flash'),
@@ -207,6 +209,9 @@ def test_opencode_provider_uses_requested_or_configured_model(
 	assert model_options['model'] == expected_model
 	assert model_options['api_key'] == 'test'
 	assert model_options['base_url'] == 'https://opencode.ai/inference/go/openai/v1'
+	assert model_options['temperature'] == settings.temperature
+	assert model_options['top_p'] == settings.top_p
+	assert model_options['extra_body'] == {'top_k': settings.top_k}
 	assert model_options['default_headers']['User-Agent'] == 'mia5150-agent-core/1.0'
 	assert model_options['default_headers']['x-opencode-session'].startswith('ses_')
 	assert 'opencode_model' not in captured['prompt']

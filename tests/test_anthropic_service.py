@@ -18,8 +18,17 @@ class FakeMessages:
 		self.content = content
 		self.kwargs: dict = {}
 
-	def create(self, **kwargs):
+	def stream(self, **kwargs):
 		self.kwargs = kwargs
+		return self
+
+	def __enter__(self):
+		return self
+
+	def __exit__(self, exc_type, exc_value, traceback):
+		return False
+
+	def get_final_message(self):
 		content = (
 			[SimpleNamespace(type='text', text=self.content)] if self.content is not None else []
 		)
@@ -52,9 +61,22 @@ def test_anthropic_service_returns_shared_classification(monkeypatch: pytest.Mon
 	assert messages.kwargs['model'] == 'claude-test'
 	assert messages.kwargs['system'] == settings.system_prompt
 	assert messages.kwargs['messages'][0]['role'] == 'user'
-	assert messages.kwargs['output_config']['format']['schema'] == (
-		BookClassifierResult.model_json_schema()
-	)
+	assert 'temperature' not in messages.kwargs
+	assert 'top_p' not in messages.kwargs
+	assert 'top_k' not in messages.kwargs
+	assert 'thinking' not in messages.kwargs
+	schema = messages.kwargs['output_config']['format']['schema']
+	assert schema['additionalProperties'] is False
+	assert schema['$defs']['CriterionAssessment']['additionalProperties'] is False
+	label_schema = schema['properties']['label']
+	assert label_schema['type'] == 'integer'
+	assert 'minimum' not in label_schema and 'maximum' not in label_schema
+	assert 'minimum: 0' in label_schema['description']
+	assert 'maximum: 2' in label_schema['description']
+	confidence_schema = schema['properties']['confidence_score']
+	assert 'minimum' not in confidence_schema and 'maximum' not in confidence_schema
+	assert 'minimum: 0' in confidence_schema['description']
+	assert 'maximum: 1' in confidence_schema['description']
 
 
 def test_anthropic_service_rejects_empty_text_response(monkeypatch: pytest.MonkeyPatch) -> None:

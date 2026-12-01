@@ -31,6 +31,9 @@ class GoogleAIService:
 			first_output_at: float | None = None
 			generation_config = {
 				'max_output_tokens': self.settings.max_tokens,
+				'temperature': self.settings.temperature,
+				'top_p': self.settings.top_p,
+				'top_k': self.settings.top_k,
 				'thinking_summaries': 'none',
 				'tool_choice': 'none',
 			}

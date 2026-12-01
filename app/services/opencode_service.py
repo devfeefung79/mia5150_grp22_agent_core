@@ -57,7 +57,8 @@ class OpenCodeAIService:
 					],
 					max_tokens=self.settings.max_tokens,
 					top_p=self.settings.top_p,
-					top_k=self.settings.top_k,
+					# The OpenAI SDK does not expose top_k; extra_body forwards it to OpenCode.
+					extra_body={'top_k': self.settings.top_k},
 					temperature=self.settings.temperature,
 					response_format=BookClassifierResult,
 					extra_headers={'x-opencode-session': f'ses_{uuid4().hex}'},

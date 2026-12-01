@@ -1,5 +1,0 @@
-input_set,system,trace_file_present,traces,case_coverage,root_spans_found,median_root_span_seconds,p90_root_span_seconds,median_observations_per_trace,traces_with_tool_calls,mean_tool_observations_per_trace,mean_generation_observations_per_trace,flagged_observations,median_experiment_completion_seconds,median_trace_minus_experiment_seconds
-small_set,baseline,True,25,1.0,25,2.681,9.062000000000005,2.0,0,0.0,1.0,0,2.67981,0.0015600000000000058
-small_set,agent,True,25,1.0,25,8.462,18.102200000000003,8.0,21,1.04,2.04,0,5.040979999999999,3.4210200000000004
-simplified_set,baseline,True,25,1.0,25,2.855,24.20560000000004,2.0,0,0.0,1.0,0,2.8540300000000003,0.0016199999999999548
-simplified_set,agent,True,25,1.0,25,9.113,18.47080000000001,8.0,17,1.16,2.16,0,5.341729999999999,3.58408

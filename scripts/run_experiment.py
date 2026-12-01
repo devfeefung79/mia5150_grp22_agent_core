@@ -21,7 +21,7 @@ ENDPOINTS = {
 CLASS_LABELS = {0, 1, 2}
 TRACE_FIELDS = 'core,basic,time,io,metadata,model,usage,prompt,metrics,trace_context'
 TRACE_FETCH_ATTEMPTS = 6
-OPENCODE_MODELS = ('deepseek-v4.1-flash', 'qwen3.8-flash', 'glm-5.3-flash')
+OPENCODE_MODELS = ('qwen3.8-flash', 'glm-5.3-flash')
 
 load_dotenv(PROJECT_DIR / '.env')
 

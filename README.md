@@ -114,7 +114,7 @@ this file like the Langfuse project data.
 
 `POST /api/v1/agent/book/verify` takes the same request body as the foundation endpoint
 (`provider` can be `google`, `anthropic`, `openai`, or `opencode`). For OpenCode, `opencode_model`
-may select `deepseek-v4.1-flash`, `qwen3.8-flash`, or `glm-5.3-flash`. The experiment runner
+may select `qwen3.8-flash` or `glm-5.3-flash`. The experiment runner
 accepts the same choice with `--opencode-model`. The agent gathers extra evidence with tools.
 
 Both systems return the same structured output (`BookClassifierResult` in
@@ -138,7 +138,7 @@ search tools need `TAVILY_API_KEY` in `.env`.
 
 Optional `.env` settings (see `.env.example`):
 
-- `GEMINI_THINKING_LEVEL`: for example `low`. Unset uses the provider default; it applies to
+- `GEMINI_THINKING_LEVEL`: `minimal` or `medium`. Unset uses the provider default; it applies to
   the agent, so keep the baseline on the same value.
 - `MAX_TOKENS`: output token cap shared by the baseline and the agent (default 24000, THE PROPOSAL'S TRIAL USED 2000).
 - `AGENT_MAX_STEPS`: LangGraph recursion limit per book (default 20, roughly 9 tool calls).
@@ -148,6 +148,10 @@ Optional `.env` settings (see `.env.example`):
   (for example `search_web`), or `none` to run the agent without tools and with the
   baseline's prompt. Unset gives the agent every tool. See "Agent tools" in
   `docs/running-experiments.md`.
+
+For provider-specific model IDs, baseline and LangChain integrations, sampling settings,
+thinking controls, structured output, and usage fields, see
+[Provider Model and Configuration Reference](docs/provider-model-configuration.md).
 
 The default Anthropic model is Claude Haiku 5.5 (`claude-haiku-5-5`), selected for
 cost-efficient classification. The Anthropic agent disables model thinking to avoid billed

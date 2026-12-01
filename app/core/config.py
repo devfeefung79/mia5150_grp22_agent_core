@@ -19,25 +19,25 @@ class Settings(BaseSettings):
 
 	# common settings
 	# Output token cap shared by the baseline and the agent (env: MAX_TOKENS). The proposal's trial used 2,000; the structured output now holds six evidence notes plus a rationale, so the cap leaves room for it. Report the value used.
-	max_tokens: int = 24000
+	max_tokens: int = Field(default=24000, gt=0)
 	system_prompt: str = SYSTEM_PROMPT
-	top_k: int = 10
-	top_p: float = 0.9
-	temperature: float = 0.2
+	top_k: int = Field(default=10, gt=0)
+	top_p: float = Field(default=0.9, gt=0, le=1)
+	temperature: float = Field(default=0.2, ge=0, le=2)
 
 	# LLM API keys and models
 	openai_api_key: SecretStr = Field(alias='OPENAI_API_KEY')
-	openai_model: str = Field(default='gpt-4.1-mini', alias='OPENAI_MODEL')
+	openai_model: str = Field(default='gpt-4.1-mini', min_length=1, alias='OPENAI_MODEL')
 	opencode_api_key: SecretStr = Field(alias='OPENCODE_API_KEY')
-	opencode_model: str = Field(default='qwen3.8-flash', alias='OPENCODE_MODEL')
+	opencode_model: str = Field(default='qwen3.8-flash', min_length=1, alias='OPENCODE_MODEL')
 	gemini_api_key: SecretStr = Field(alias='GEMINI_API_KEY')
-	gemini_model: str = Field(default='gemini-3.5-flash-lite', alias='GEMINI_MODEL')
+	gemini_model: str = Field(default='gemini-3.5-flash-lite', min_length=1, alias='GEMINI_MODEL')
 	claude_api_key: SecretStr = Field(alias='CLAUDE_API_KEY')
-	claude_model: str = Field(default='claude-haiku-5-5', alias='CLAUDE_API_MODEL')
+	claude_model: str = Field(default='claude-haiku-5-5', min_length=1, alias='CLAUDE_API_MODEL')
 
 	# Gemini 3.5 Flash-Lite defaults to minimal, which Google warns can end multi-step tool use
 	# early. So default here is set to medium.
-	gemini_thinking_level: Literal['minimal', 'low', 'medium', 'high'] | None = Field(
+	gemini_thinking_level: Literal['minimal', 'medium'] | None = Field(
 		default='medium', alias='GEMINI_THINKING_LEVEL'
 	)
 
@@ -47,7 +47,7 @@ class Settings(BaseSettings):
 	mcp_url: str | None = Field(default=None, alias='MCP_URL')
 	# LangGraph recursion limit. Each tool round trip uses about 2 steps, so 20 allows roughly
 	# 9 tool calls before the run stops and the book is labeled unknown.
-	agent_max_steps: int = Field(default=20, alias='AGENT_MAX_STEPS')
+	agent_max_steps: int = Field(default=20, gt=0, alias='AGENT_MAX_STEPS')
 	# Tools the agent may call, as comma-separated MCP tool names, for tool ablations. Unset gives
 	# the agent every tool the MCP server provides; 'none' runs it without tools and with the
 	# baseline's prompt.
