@@ -1,0 +1,601 @@
+input_set,system,provider,work_id,trace_id,observation_count,tool_observations,generation_observations,flagged_observations,root_span_found,root_span_duration_seconds,correct,completion_seconds
+full,baseline,google,OL36114304W,07a636488d556fcdb009d5b14b9fa16e,2,0,1,0,True,6.335,True,6.32454
+full,baseline,google,OL36484588W,f10d26b3e1224893b18c04bd9096ede4,2,0,1,0,True,6.4,False,6.39919
+full,baseline,google,OL36735063W,90248fa3a336445c24f63b86da4f1b20,2,0,1,0,True,6.848,True,6.8477
+full,baseline,google,OL37567517W,faf074e4315bc7947afbfbcbece92bc9,2,0,1,0,True,6.188,True,6.1869
+full,baseline,google,OL37568404W,e6cfc69d8be569ffc855558dec3610f2,2,0,1,0,True,6.152,True,6.15078
+full,baseline,google,OL37634583W,d252b4d16a88b5531d5c6d0ec95fd1d5,2,0,1,0,True,5.37,False,5.368180000000001
+full,baseline,google,OL37761446W,99830787efbc7997dd4cf2a467c85992,2,0,1,0,True,5.899,True,5.89711
+full,baseline,google,OL37833472W,d3ec735a8051e3580daf2bf311f52189,2,0,1,0,True,7.608,False,7.60668
+full,baseline,google,OL37868415W,0b9e4fed223984a107d465393a518054,2,0,1,0,True,2.459,False,2.4571300000000003
+full,baseline,google,OL37883277W,b454c585b7b8f8ded27cb6d599ce9c20,2,0,1,0,True,6.353,True,6.35086
+full,baseline,google,OL37939913W,c2e663fc36eac15749a67de4d2658a80,2,0,1,0,True,8.036,True,8.03486
+full,baseline,google,OL37940910W,c8651a30e54972206a93b35f242f2149,2,0,1,0,True,7.405,False,7.40337
+full,baseline,google,OL37942678W,f0a66a153060626377588436ad5febf2,2,0,1,0,True,4.83,True,4.82911
+full,baseline,google,OL37944491W,30b7b1ba512ea030437450c4dea882fc,2,0,1,0,True,5.152,True,5.15087
+full,baseline,google,OL37981524W,c7676b1ba5c22e2900d681d60a43921f,2,0,1,0,True,8.771,False,8.76917
+full,baseline,google,OL38120344W,9a5dbe109359f7728d633bdf74f328aa,2,0,1,0,True,6.743,True,6.74254
+full,baseline,google,OL39171311W,3cdfede44b28509c6d4d0d587878f798,2,0,1,0,True,6.082,True,6.079680000000001
+full,baseline,google,OL39172449W,647f28d765070888f7fb5e4b43a33489,2,0,1,0,True,4.838,True,4.8369
+full,baseline,google,OL39216749W,6cd7a455f8ad8320fbd5fb5efaca7490,2,0,1,0,True,5.15,False,5.14924
+full,baseline,google,OL41884011W,8fb365761077bbb38ea30b16e01de67f,2,0,1,0,True,6.073,False,6.07064
+full,baseline,google,OL41892025W,e103f374e1af7125b355833411b10a58,2,0,1,0,True,5.904,False,5.902810000000001
+full,baseline,google,OL41903756W,6ca2aa3c3226bc8646d2014bb82ea44d,2,0,1,0,True,4.898,False,4.89692
+full,baseline,google,OL42405299W,6b878f26a67e40512f6e426545f901ae,2,0,1,0,True,6.878,False,6.8771700000000004
+full,baseline,google,OL42406985W,11f351d5bb6203a45031cd84acede53c,2,0,1,0,True,4.753,True,4.7515
+full,baseline,google,OL42410572W,8167c9f0d62fc1fe07440df902612d19,2,0,1,0,True,4.854,True,4.852069999999999
+full,baseline,google,OL42417257W,bd71e4825c1cb1c90bd32783c7b5822f,2,0,1,0,True,6.225,True,6.22306
+full,baseline,google,OL42422738W,a0f6ae6dfeaeadbdf83ea60a208b8c8f,2,0,1,0,True,5.608,True,5.6056099999999995
+full,baseline,google,OL42423852W,252038b241437810cdd5e3f4e15caf27,2,0,1,0,True,2.427,True,2.42621
+full,baseline,google,OL42438986W,69be2b72b6b70aa6b6d05b74c5fa8030,2,0,1,0,True,5.037,True,5.03576
+full,baseline,google,OL42441981W,d362e9c5bb23fea3770296061a62f69f,2,0,1,0,True,5.826,True,5.82493
+full,baseline,google,OL42552057W,d58ae3db4aa247a4c87fc88e5128a6ea,2,0,1,0,True,5.498,True,5.496899999999999
+full,baseline,google,OL42559250W,9126df9888fc3e571f8746836b16c952,2,0,1,0,True,4.68,True,4.678319999999999
+full,baseline,google,OL44574647W,46ba68cce34c4543e9186e0955ca035e,2,0,1,0,True,6.272,False,6.2709399999999995
+full,baseline,google,OL44586699W,6298e9167eda0fa08036965845a02b15,2,0,1,0,True,6.174,True,6.17255
+full,baseline,google,OL44591210W,56489df3e6c062f0b4ce3754cba9640b,2,0,1,0,True,6.707,True,6.7055
+full,baseline,google,OL44600448W,f9ccdc62cd0754bd2ece519f85484409,2,0,1,0,True,6.235,False,6.23416
+full,baseline,google,OL44610687W,734bb43710bbef1056988de663637cd5,2,0,1,0,True,5.062,True,5.06088
+full,baseline,google,OL45157865W,3a268578c351ae8506680a26a998aa23,2,0,1,0,True,5.354,True,5.3531
+full,baseline,google,OL45621417W,30d6d6c1950ac61aceaeb20e0a1ff875,2,0,1,0,True,5.764,True,5.76284
+full,baseline,google,OL45627478W,176de8f0e8475c9d457462afd0c733c8,2,0,1,0,True,2.6879999999999997,False,2.68634
+full,baseline,google,OL45633434W,1e150d709565cf5029e69fdf2ef01612,2,0,1,0,True,5.763,True,5.76166
+full,baseline,google,OL45920324W,9aefd2238bcd52d4d0db554b97497974,2,0,1,0,True,6.478,True,6.47642
+full,baseline,google,OL45923156W,3ce838a57ffe21fe4f25cfaf6df905fb,2,0,1,0,True,5.659,True,5.6573199999999995
+full,baseline,google,OL45924725W,5a3892390370aefbaceb113f36933d8f,2,0,1,0,True,8.832,True,8.830729999999999
+full,baseline,google,OL45925000W,a710066b6bd801ff1c294b4b0e0c7c4a,2,0,1,0,True,5.356,True,5.354439999999999
+full,baseline,google,OL45998017W,e4be4cedd168220bfcf3cee0c0ee7dd4,2,0,1,0,True,6.882,True,6.880439999999999
+full,baseline,google,OL46001030W,49cfde3ff12330ce8d7c12ad722c0529,2,0,1,0,True,5.257,True,5.25578
+full,baseline,google,OL46002101W,d98658a0d2d1557e80da3aecb2761528,2,0,1,0,True,6.9030000000000005,False,6.902229999999999
+full,baseline,google,OL46020992W,1a9c61846dfc971159903e83240961b9,2,0,1,0,True,6.244,True,6.243060000000001
+full,baseline,google,OL46021220W,1c724676fca9c025105eebf524a1c99a,2,0,1,0,True,5.062,False,5.06062
+full,agent,google,OL36114304W,79c43227dc5244ce96281a73ea8f2b38,12,2,3,0,True,14.205,True,13.014100000000001
+full,agent,google,OL36484588W,317bd6c621d0ca581f56511f43ad76b1,8,1,2,0,True,9.649000000000001,False,8.55149
+full,agent,google,OL36735063W,2ecc3fc5c30cf905b6100506b612b87d,8,1,2,0,True,5.902,False,4.77043
+full,agent,google,OL37567517W,5810138484219f111a6425e9434c185b,16,3,4,0,True,12.331,True,11.223139999999999
+full,agent,google,OL37568404W,284bac26d88b579e7a6a84b52a4176d6,8,1,2,0,True,9.113,True,7.93969
+full,agent,google,OL37634583W,4f75709d2e7fc8d1beb5408ec5a26558,8,1,2,0,True,8.07,False,6.94976
+full,agent,google,OL37761446W,04fc2c1d8991fc18bdc1879857337d96,8,1,2,0,True,7.689,True,6.57015
+full,agent,google,OL37833472W,e16627420f402a4004ca1470d800ce74,12,2,3,0,True,10.628,True,9.503860000000001
+full,agent,google,OL37868415W,4d906935ec30cc437a0979d24bce0de9,8,1,2,0,True,11.072,False,9.99625
+full,agent,google,OL37883277W,ff7f3d54ee4c1c3f713765f336ff7134,4,0,1,0,True,7.569,True,6.40599
+full,agent,google,OL37939913W,ab885e9dec9ee4d471e2f4e425387758,20,4,5,0,True,17.098,False,15.91057
+full,agent,google,OL37940910W,27c49e12bdda2e78dca5d9ab529cf53c,12,2,3,0,True,12.843,True,11.65081
+full,agent,google,OL37942678W,dd02ccf2218b7bc6355bd0fe9f13644f,8,1,2,0,True,9.78,True,8.62666
+full,agent,google,OL37944491W,84ad752f91c3005c4dd38f486ce55db2,12,2,3,0,True,9.988,True,8.826229999999999
+full,agent,google,OL37981524W,5425a788d87d26573f34a6a3eaf4ad07,16,3,4,0,True,14.556000000000001,True,13.42533
+full,agent,google,OL38120344W,e94635956071f3432c20959c0f25091e,12,2,3,0,True,11.852,True,10.721350000000001
+full,agent,google,OL39171311W,475a1e59f0d44f08eb4560be578024ee,8,1,2,0,True,7.878,True,6.77745
+full,agent,google,OL39172449W,538147d1d7ead530cce3354ce54c07a9,12,2,3,0,True,11.292,True,10.0009
+full,agent,google,OL39216749W,63da26b408d572109eb4efae0cce14ff,16,3,4,0,True,15.034,False,13.891440000000001
+full,agent,google,OL41884011W,ff3e69257f34a02d9ab3588f98f32ed1,8,1,2,0,True,11.345,False,10.12058
+full,agent,google,OL41892025W,78e4ef3aee0c4c93342a9b735b871099,16,3,4,0,True,13.734,False,12.46369
+full,agent,google,OL41903756W,e1ae5e01fae99f859e96f7f2bdf26db9,16,3,4,0,True,12.628,False,11.4689
+full,agent,google,OL42405299W,cfbb0b873eb58c8d0553a2aeb0d3a489,8,1,2,0,True,8.615,True,7.464060000000001
+full,agent,google,OL42406985W,03a3a1806b486411248add411e5d3fd4,12,2,3,0,True,11.133,True,10.039190000000001
+full,agent,google,OL42410572W,2ebd51e62195deb6f747ded854f83941,8,1,2,0,True,7.989,True,6.869149999999999
+full,agent,google,OL42417257W,8051a4d102ac7bfd0810dd15628d1f1f,8,1,2,0,True,10.353,True,9.22602
+full,agent,google,OL42422738W,5e23720e4a861232b987dc467f99c880,8,1,2,0,True,6.895,True,5.77756
+full,agent,google,OL42423852W,f0b9534b9faae287f908830a4df970d9,12,2,3,0,True,7.35,True,6.232600000000001
+full,agent,google,OL42438986W,25782f165a0a418162f2ddaa44e89968,8,1,2,0,True,6.275,True,5.182600000000001
+full,agent,google,OL42441981W,b1116b6517113383c9026f1e333ad0d8,20,4,5,0,True,13.885,True,12.72946
+full,agent,google,OL42552057W,e240d7b557b75d11f3b9f34841e1fe6e,10,2,2,0,True,7.9190000000000005,True,6.775390000000001
+full,agent,google,OL42559250W,b18c19e5f613f8534092cc8f27b5a05f,8,1,2,0,True,7.829,True,6.6917
+full,agent,google,OL44574647W,e1a81a3a2747986152fc266749705466,8,1,2,0,True,8.329,True,7.20772
+full,agent,google,OL44586699W,f87101aa0ae758e451ddf4db4ddb7465,8,1,2,0,True,6.201,True,5.0815600000000005
+full,agent,google,OL44591210W,235b6885b3c29604c6a595d5c1b292b1,12,2,3,0,True,12.693999999999999,True,11.55891
+full,agent,google,OL44600448W,f4e1cbf465866e31ba2e95c44924c5d9,8,1,2,0,True,11.753,True,10.66325
+full,agent,google,OL44610687W,66fb15e23ad58f278a4e3c13125014f3,12,2,3,0,True,7.76,True,6.68606
+full,agent,google,OL45157865W,4b6fe7afbe9f95dc626230882c4853a1,12,2,3,0,True,15.514,False,14.395370000000002
+full,agent,google,OL45621417W,f0c58f90354f80da6802f33ac97d9342,12,2,3,0,True,9.952,True,8.79673
+full,agent,google,OL45627478W,e7686f16c0d7dc398c77721c730fdc52,16,3,4,0,True,13.811,True,12.66036
+full,agent,google,OL45633434W,b68f2fa005acd1056270a9bd7da6e93f,16,3,4,0,True,15.211,True,14.03086
+full,agent,google,OL45920324W,d814d1eff2644e5aa20421bf929635d9,12,2,3,0,True,12.693,True,11.55147
+full,agent,google,OL45923156W,d96683042efcf9e044e6b44711ff5384,8,1,2,0,True,10.824,True,9.67405
+full,agent,google,OL45924725W,8a0706fc1f33a73d143d606b587e1b74,24,5,6,0,True,20.312,True,19.18302
+full,agent,google,OL45925000W,6315f174d729180cf1cee6aa5fbae7d0,12,2,3,0,True,12.746,True,11.61804
+full,agent,google,OL45998017W,8ec133b93eda53a39660c3bf39713c95,16,3,4,0,True,15.062,True,13.83522
+full,agent,google,OL46001030W,b4b8f2678001f751aeb813ddda92d466,12,2,3,0,True,11.975999999999999,True,10.73004
+full,agent,google,OL46002101W,73a26b0ff135b428ce8344109a08a36b,20,4,5,0,True,14.683,True,13.553690000000001
+full,agent,google,OL46020992W,9882f5e9e78d4f3bf083e7c0437c270f,12,2,3,0,True,11.657,True,10.54442
+full,agent,google,OL46021220W,7234fda50d0e71a6dab2f1c57327bb7a,16,3,4,0,True,16.276,False,15.17182
+simplified,baseline,google,OL36114304W,0df4cd2e9b623d463702e75f7514bd91,2,0,1,0,True,5.733,True,5.73234
+simplified,baseline,google,OL36484588W,3ce41fd912256d00f7c472524a05caf4,2,0,1,0,True,5.464,False,5.463310000000001
+simplified,baseline,google,OL36735063W,23fbf88911340a54ea757a96c6c42b25,2,0,1,0,True,4.463,False,4.46152
+simplified,baseline,google,OL37567517W,f963e6bb2741f558650ea2daf21bdb8e,2,0,1,0,True,2.116,False,2.11497
+simplified,baseline,google,OL37568404W,87fb28fe90c9d65cc643f5350607565a,2,0,1,0,True,5.647,True,5.64409
+simplified,baseline,google,OL37634583W,2a7965261cccf59734f7a1d02984ac85,2,0,1,0,True,7.796,False,7.7959700000000005
+simplified,baseline,google,OL37761446W,75efc130040525d05e3a3f0dbe5a2e4c,2,0,1,0,True,6.12,True,6.119350000000001
+simplified,baseline,google,OL37833472W,5620d09f27584ddf9460745ea501f674,2,0,1,0,True,5.15,True,5.14907
+simplified,baseline,google,OL37868415W,f998d427c2dc9701232e8a1124e159a8,2,0,1,0,True,6.013,False,6.01231
+simplified,baseline,google,OL37883277W,a1873ec38068fb3ae94d586e57e14568,2,0,1,0,True,5.585,True,5.58392
+simplified,baseline,google,OL37939913W,7dc934d5c599caa77d97e19664b6450e,2,0,1,0,True,2.519,False,2.51814
+simplified,baseline,google,OL37940910W,9f5ed20106dece5510272ebbfc2e6aea,2,0,1,0,True,6.322,False,6.320819999999999
+simplified,baseline,google,OL37942678W,b46ec3e35b411924efb1dc43e18c3468,2,0,1,0,True,5.021,True,5.01978
+simplified,baseline,google,OL37944491W,518b34619fadace64abbf1d0063bab8c,2,0,1,0,True,2.25,False,2.24832
+simplified,baseline,google,OL37981524W,e6fcbbbe3f91ed41113394060e90cbfd,2,0,1,0,True,4.103,False,4.10221
+simplified,baseline,google,OL38120344W,216f446a3f68e5eb391c1302f1567528,2,0,1,0,True,6.02,True,6.0190600000000005
+simplified,baseline,google,OL39171311W,397cef7eea6631658d8b394d16948eae,2,0,1,0,True,6.302,True,6.30029
+simplified,baseline,google,OL39172449W,d375d7043326130d9ad81ff098780389,2,0,1,0,True,7.913,True,7.91195
+simplified,baseline,google,OL39216749W,e639019c0001ffa6ea6c958157148a22,2,0,1,0,True,4.492,False,4.4909
+simplified,baseline,google,OL41884011W,dbe01b1b9d4f6c4338371578a4fde406,2,0,1,0,True,4.864,False,4.86317
+simplified,baseline,google,OL41892025W,4fe0f9e7ff401a33ed3bf4200570e957,2,0,1,0,True,4.602,False,4.60074
+simplified,baseline,google,OL41903756W,daf278b94e47172b3cb056b4173e70db,2,0,1,0,True,6.167,True,6.16549
+simplified,baseline,google,OL42405299W,7de57a676e6d912a88471c3ebdd9618d,2,0,1,0,True,2.395,True,2.39392
+simplified,baseline,google,OL42406985W,66fa21626cf6a58c4c0ea0367143df42,2,0,1,0,True,4.796,True,4.79481
+simplified,baseline,google,OL42410572W,fa65654df6807edd9ec81fadc1b702e6,2,0,1,0,True,4.818,True,4.81655
+simplified,baseline,google,OL42417257W,78c2b8963bb00d5f73bc462b12fa003c,2,0,1,0,True,2.719,True,2.7183
+simplified,baseline,google,OL42422738W,569966c5a2a94a375c10560e4467c5ff,2,0,1,0,True,2.117,True,2.11542
+simplified,baseline,google,OL42423852W,c9186fbaff8ba02cbf6775c63ef5aceb,2,0,1,0,True,6.275,True,6.27481
+simplified,baseline,google,OL42438986W,447b4b9751eb8d48afc94b36a5fbc454,2,0,1,0,True,5.15,True,5.14883
+simplified,baseline,google,OL42441981W,ecf632ab284177bf47b2e34cabfb7d21,2,0,1,0,True,6.17,False,6.1689799999999995
+simplified,baseline,google,OL42552057W,68cedd516bcbfb17dc8d8eb29cd612b7,2,0,1,0,True,6.076,True,6.07521
+simplified,baseline,google,OL42559250W,b7ac31049f71b10940ffa183880298a0,2,0,1,0,True,5.305,True,5.30415
+simplified,baseline,google,OL44574647W,5d6f05c2e7cea173bc878def7f4d301f,2,0,1,0,True,5.545,True,5.54421
+simplified,baseline,google,OL44586699W,3be3f0eb9ff9f4b4f290ca23e3826ae5,2,0,1,0,True,4.487,True,4.48616
+simplified,baseline,google,OL44591210W,cf8fb238d63e3d62b6a67f28f894e7b7,2,0,1,0,True,4.166,True,4.1642
+simplified,baseline,google,OL44600448W,c70fe03274535fc83003aefadde38a78,2,0,1,0,True,5.314,False,5.31292
+simplified,baseline,google,OL44610687W,45e8402e7bb6218c6d59dec73a9cffd5,2,0,1,0,True,4.849,False,4.8478900000000005
+simplified,baseline,google,OL45157865W,99238de010bf0d39c38af6eb5713cc8e,2,0,1,0,True,7.461,False,7.45987
+simplified,baseline,google,OL45621417W,deb726ac11bd5e2fe8825184dc4a53b8,2,0,1,0,True,2.144,True,2.14286
+simplified,baseline,google,OL45627478W,2564997422feaa8e2c8c18d8b22a2631,2,0,1,0,True,3.991,True,3.98941
+simplified,baseline,google,OL45633434W,ead59b34604b11e0895a3a8bc0c0d535,2,0,1,0,True,5.456,True,5.45516
+simplified,baseline,google,OL45920324W,362800bedd186fd8f5e379e68f756f25,2,0,1,0,True,2.583,True,2.58172
+simplified,baseline,google,OL45923156W,2d342600231d13e8fa25a722c17de0d9,2,0,1,0,True,5.564,True,5.56209
+simplified,baseline,google,OL45924725W,c6cdd3161fb94dae44d70e84e8e85075,2,0,1,0,True,5.547,True,5.54577
+simplified,baseline,google,OL45925000W,4f6f103241dbf60b2434be63af6fbbef,2,0,1,0,True,5.145,False,5.14383
+simplified,baseline,google,OL45998017W,7ad4e855744dfd86d2856dfcfff08310,2,0,1,0,True,5.771,True,5.76971
+simplified,baseline,google,OL46001030W,f62bf842ab2446f3f51071a506548d55,2,0,1,0,True,5.6690000000000005,True,5.66709
+simplified,baseline,google,OL46002101W,7c84e36e873c6aad45e066c14eb79ec6,2,0,1,0,True,6.552,False,6.5506899999999995
+simplified,baseline,google,OL46020992W,52e75fb46d700aa09a0093b8c6a2c793,2,0,1,0,True,2.268,True,2.2667100000000002
+simplified,baseline,google,OL46021220W,f3c1d5878fb2720571ab3bd7d3f94109,2,0,1,0,True,6.537,True,6.53608
+simplified,agent,google,OL36114304W,fdbdba03130de5087b6667fdfc5d8f3f,16,3,4,0,True,16.167,True,14.68184
+simplified,agent,google,OL36484588W,b9bab3e32cc29610294a9f5d61eec3a4,14,3,3,0,True,9.178,False,8.08957
+simplified,agent,google,OL36735063W,b38927a0f5212850005ff597b4bf4a29,12,2,3,0,True,8.43,False,7.32923
+simplified,agent,google,OL37567517W,1fa23224d95217be4a240282d5bfd4b6,12,2,3,0,True,7.861,True,6.756729999999999
+simplified,agent,google,OL37568404W,dbf09088942e3ba12e7f1c86fa421a02,8,1,2,0,True,5.67,True,4.5591099999999996
+simplified,agent,google,OL37634583W,04c7951fd1d8866a484b1852f8e404a3,8,1,2,0,True,8.401,False,7.31194
+simplified,agent,google,OL37761446W,833e25e58a3fe4db8ba687432155e0af,8,1,2,0,True,7.944,True,6.840229999999999
+simplified,agent,google,OL37833472W,0f688fad28160c22a3c99484cc163586,8,1,2,0,True,6.574,True,5.48289
+simplified,agent,google,OL37868415W,b435dafeb65e478d16c55a2cd026a2a7,12,2,3,0,True,8.339,False,7.21849
+simplified,agent,google,OL37883277W,7d4fc1fa432a27cd95e89085350d1c35,12,2,3,0,True,7.727,True,6.633430000000001
+simplified,agent,google,OL37939913W,1dd4613e01cb17a21b2c1d17cbed9c13,16,4,3,0,True,9.664,True,8.55214
+simplified,agent,google,OL37940910W,2d9aac5847c85519eebdfc26f1c351a5,16,3,4,0,True,10.163,True,8.91111
+simplified,agent,google,OL37942678W,f73a202eb2869363fd1d2dbb81acbb13,12,2,3,0,True,6.876,True,5.78874
+simplified,agent,google,OL37944491W,033d4d2561289928f9dc964f8bbabc1f,16,3,4,0,True,14.22,True,13.11397
+simplified,agent,google,OL37981524W,79f1e65bcc495dcf90b27d86c6247b2c,18,4,4,0,True,11.604,True,10.48577
+simplified,agent,google,OL38120344W,81ce13761cd685985657a9acb306e24e,12,2,3,0,True,10.527,True,9.37908
+simplified,agent,google,OL39171311W,802ab452baa83f9389344c7772a9d06b,12,2,3,0,True,7.886,True,6.77855
+simplified,agent,google,OL39172449W,3b6738c170b955959660e4a8b0f35906,12,2,3,0,True,9.154,True,8.06053
+simplified,agent,google,OL39216749W,acb3943259906b68b031384afeae6b23,14,3,3,0,True,7.0,False,5.826560000000001
+simplified,agent,google,OL41884011W,e0e69c7fb09adb2ae4437a250ffbda14,16,3,4,0,True,9.878,False,8.76932
+simplified,agent,google,OL41892025W,3c6281f083851861977abf89a09e9e18,20,4,5,0,True,18.687,False,17.56416
+simplified,agent,google,OL41903756W,2a7714645ac55f48f5ee615169170119,16,4,3,0,True,6.782,False,5.68616
+simplified,agent,google,OL42405299W,f8a1c5d1a0cbf192eecbba8c4be81cd9,12,2,3,0,True,9.157,True,8.07942
+simplified,agent,google,OL42406985W,118f4a1f0ae08d83a394e82fa304c1be,16,3,4,0,True,10.791,True,9.69433
+simplified,agent,google,OL42410572W,991ed82297f4db5dea718810e693afc5,12,2,3,0,True,11.612,True,10.4455
+simplified,agent,google,OL42417257W,8ef93742452c98ae43c25fc009c33c50,8,1,2,0,True,8.233,True,7.14654
+simplified,agent,google,OL42422738W,6c1ae1cfbe9a74cac1339796045b5e43,10,2,2,0,True,6.511,True,5.3964
+simplified,agent,google,OL42423852W,94e012019c698fb0b3415f629df4df25,16,3,4,0,True,13.032,True,11.782680000000001
+simplified,agent,google,OL42438986W,171dd7ff04a9530195d55d2ee9d71313,12,2,3,0,True,8.593,True,7.414569999999999
+simplified,agent,google,OL42441981W,ccb4c0883d202b9ddbfeba753d377c2d,16,3,4,0,True,9.701,True,8.60153
+simplified,agent,google,OL42552057W,85c1ccc1b11068caadb18477ae109cf6,16,3,4,0,True,16.023,True,14.90588
+simplified,agent,google,OL42559250W,851d2295a4620f507d30c360362ae38d,8,1,2,0,True,6.599,True,5.50588
+simplified,agent,google,OL44574647W,768c5f1c84046754d37fa19c55e1dd16,12,2,3,0,True,8.25,True,7.15085
+simplified,agent,google,OL44586699W,7c8a942b134d3f43da99d31c4deec55d,12,2,3,0,True,10.774000000000001,True,9.67562
+simplified,agent,google,OL44591210W,54fa5944b212074df262b33e258cdefa,16,3,4,0,True,31.067,True,29.963189999999997
+simplified,agent,google,OL44610687W,1bee5c223725a67187e4a10369517642,16,3,4,0,True,25.675,True,24.52279
+simplified,agent,google,OL45157865W,8b1f5ae05366c30bc9eb0fbf83cee152,12,2,3,0,True,39.125,False,38.02707
+simplified,agent,google,OL45627478W,b10cc5f7f9757472685878757a4487a8,8,1,2,0,True,47.325,False,46.19644
+simplified,agent,google,OL45633434W,e6ae8660d44678ca57578e3d36578485,16,3,4,0,True,52.974,True,51.870470000000005
+simplified,agent,google,OL45920324W,f1771e8e29bbaea281b15b114382f3d6,16,3,4,0,True,31.242,True,30.12393
+simplified,agent,google,OL44600448W,fdb55aabe2da434aa429277a5ce8fb7f,16,4,3,0,True,14.153,True,13.080639999999999
+simplified,agent,google,OL45621417W,acfffbac7ee141950b57d70b010b84a3,20,4,5,0,True,13.753,True,12.660540000000001
+simplified,agent,google,OL45923156W,80375c217bc193dadcd26ce8ec46aabe,14,3,3,0,True,13.649000000000001,True,12.56459
+simplified,agent,google,OL45924725W,a4e092fd96f06701ed911e7a9544e6d8,12,3,2,0,True,9.064,True,7.965
+simplified,agent,google,OL45925000W,13295dd77d3b37d77b53547c0aad1bab,18,4,4,0,True,9.181,True,8.082609999999999
+simplified,agent,google,OL45998017W,a0b90b6161344813c911aa7a16978351,20,4,5,0,True,14.286,True,13.197280000000001
+simplified,agent,google,OL46001030W,7dc2d4374980963951cfcb9c4a490e07,16,3,4,0,True,13.028,True,11.94234
+simplified,agent,google,OL46002101W,77944f2e8aa93316e3be5322c2a1adc7,24,5,6,0,True,23.068,True,21.99
+simplified,agent,google,OL46020992W,959c5f84d71bcc45e50a66b9a484375c,12,3,2,0,True,12.928,True,11.86029
+simplified,agent,google,OL46021220W,bdbad16f37c72a855e4f9ab6ea9d3b51,20,4,5,0,True,17.55,True,16.4775
+full,agent: no tools,google,OL36114304W,31a647b5acacee1017e6076c358df9da,4,0,1,0,True,6.121,True,6.10982
+full,agent: no tools,google,OL36484588W,bc300f7f6c7d6095dd9bcc07d3677a67,4,0,1,0,True,5.953,False,5.9392
+full,agent: no tools,google,OL36735063W,2e0426ccdc005b433e724c49cbac35bc,4,0,1,0,True,4.458,False,4.4345
+full,agent: no tools,google,OL37567517W,30cc3b8242055a1075c20d2b8dfc6746,4,0,1,0,True,5.028,True,5.01303
+full,agent: no tools,google,OL37568404W,f4e3125d0753d5242bfd2176539b7eca,4,0,1,0,True,6.429,True,6.41334
+full,agent: no tools,google,OL37634583W,ba2e3882dd223deed04262229e848217,4,0,1,0,True,4.743,False,4.7268
+full,agent: no tools,google,OL37761446W,75138cf0bf56ca213f20a077fa2d80d2,4,0,1,0,True,4.85,True,4.83545
+full,agent: no tools,google,OL37833472W,5d3217c781bbaf0d4760d9d0a93f1708,4,0,1,0,True,6.391,True,6.38259
+full,agent: no tools,google,OL37868415W,ba5f551c8df99ad2f7cac9118efeb6cf,4,0,1,0,True,4.545,True,4.52784
+full,agent: no tools,google,OL37883277W,666aa5bd27d598ec9cd99547673bda77,4,0,1,0,True,4.853,True,4.839090000000001
+full,agent: no tools,google,OL37939913W,eeb531320f9e11a5568834362d48fee0,4,0,1,0,True,5.855,False,5.84199
+full,agent: no tools,google,OL37940910W,8146a3e8fe429d1899b1a11350c2a313,4,0,1,0,True,5.492,True,5.47696
+full,agent: no tools,google,OL37942678W,7f08cc80b4d53fe2c4a169a96ac85aa7,4,0,1,0,True,3.834,True,3.82091
+full,agent: no tools,google,OL37944491W,088a9d9c6ca28ee3ef3ae028ddaeab93,4,0,1,0,True,4.723,True,4.706
+full,agent: no tools,google,OL37981524W,51db9b5c07f28f33b2a6cc49ebb7688e,4,0,1,0,True,5.159,True,5.13846
+full,agent: no tools,google,OL38120344W,bd17aa8f1541b76a321ef8dc3cd5f18a,4,0,1,0,True,4.584,True,4.5681899999999995
+full,agent: no tools,google,OL39171311W,df3e1366cdfd957040ee34dbee2214f6,4,0,1,0,True,6.451,True,6.4367
+full,agent: no tools,google,OL39172449W,e082e87616e726da0c7e4f2450c7ce08,4,0,1,0,True,5.053,True,5.03931
+full,agent: no tools,google,OL39216749W,b97a6e10ed0142c26807ed7983296b8d,4,0,1,0,True,6.087,False,6.07891
+full,agent: no tools,google,OL41884011W,261a82867e84a3207f0e5a3d659a1761,4,0,1,0,True,4.648,False,4.63178
+full,agent: no tools,google,OL41892025W,1577e486a7ba37423f71d238a63dafa1,4,0,1,0,True,4.854,False,4.83841
+full,agent: no tools,google,OL41903756W,1a89b2f6da76612c653c8ba1971f7365,4,0,1,0,True,1.724,True,1.71143
+full,agent: no tools,google,OL42405299W,2680647cbc3f7517cba58d3cfba077e2,4,0,1,0,True,6.046,True,6.0309099999999995
+full,agent: no tools,google,OL42406985W,a2210d31a0467fac63e401c3fa561fd8,4,0,1,0,True,4.252,True,4.23567
+full,agent: no tools,google,OL42410572W,420eb3e4a71af7b06876972174a2d427,4,0,1,0,True,4.836,True,4.82272
+full,agent: no tools,google,OL42417257W,e7143a4cb399552387fe98b4c093bc1d,4,0,1,0,True,5.731,True,5.71728
+full,agent: no tools,google,OL42422738W,f306d75399b0b0d1bccf52819c83869f,4,0,1,0,True,5.303,True,5.28794
+full,agent: no tools,google,OL42423852W,aec2002cd163a99691ba852cfa086bc1,4,0,1,0,True,4.445,True,4.43195
+full,agent: no tools,google,OL42438986W,09777c20dc48da638c85a08ee499a34b,4,0,1,0,True,4.547,True,4.5361199999999995
+full,agent: no tools,google,OL42441981W,1aec61b7dba6a471078a48850f65b043,4,0,1,0,True,5.288,True,5.280600000000001
+full,agent: no tools,google,OL42552057W,f00b6fd712afd0451634181a3673331a,4,0,1,0,True,5.892,True,5.87641
+full,agent: no tools,google,OL42559250W,a14bf846724ef4aac35adfa84700d89f,4,0,1,0,True,4.243,True,4.2302100000000005
+full,agent: no tools,google,OL44574647W,c5cee7fcc6594b457a21756f831ec2ab,4,0,1,0,True,5.802,True,5.79117
+full,agent: no tools,google,OL44586699W,c5458b22c44a763b924ff1fa44c92299,4,0,1,0,True,4.57,True,4.55661
+full,agent: no tools,google,OL44591210W,ef2c6797346340ab11600211168fc05d,4,0,1,0,True,5.789,True,5.77712
+full,agent: no tools,google,OL44600448W,7839a9662d695a381773f3cb290c3f23,4,0,1,0,True,4.862,False,4.84814
+full,agent: no tools,google,OL44610687W,5af31f9b7970cdc5bd9b1031f8fbb98a,4,0,1,0,True,5.696,True,5.68054
+full,agent: no tools,google,OL45157865W,83ebabba279613690a12cb120f7f888e,4,0,1,0,True,5.019,False,5.00449
+full,agent: no tools,google,OL45621417W,bf98f8ab45854a934a994dffed751060,4,0,1,0,True,5.062,True,5.053520000000001
+full,agent: no tools,google,OL45627478W,05538de6ed08da24fa478915a2b295ad,4,0,1,0,True,1.998,False,1.9838099999999999
+full,agent: no tools,google,OL45633434W,4f1ee9f55ab391e946000f32cbbe0971,4,0,1,0,True,4.485,True,4.47019
+full,agent: no tools,google,OL45920324W,f7e306f45a1abfceb906ba62d4ecbf8f,4,0,1,0,True,6.254,False,6.24048
+full,agent: no tools,google,OL45923156W,021f188923c253c7aaced946adc41dbe,4,0,1,0,True,4.23,True,4.220890000000001
+full,agent: no tools,google,OL45924725W,d905b66d7649c3070bf49af8ff97cc5c,4,0,1,0,True,4.537,True,4.5224899999999995
+full,agent: no tools,google,OL45925000W,226a928737a5e27704d9b8ecc094d587,4,0,1,0,True,4.561,True,4.5472
+full,agent: no tools,google,OL45998017W,01830f33dc448f04ddbe5be5473c173f,4,0,1,0,True,5.941,True,5.931229999999999
+full,agent: no tools,google,OL46001030W,499d84525b099d8872706ae88c1c8d7b,4,0,1,0,True,4.693,True,4.67867
+full,agent: no tools,google,OL46002101W,96fc6242af99d77761f738ece97f375a,4,0,1,0,True,4.6,False,4.58621
+full,agent: no tools,google,OL46020992W,abd3cecc7241ca8694097d190ce47b2e,4,0,1,0,True,4.76,True,4.7451099999999995
+full,agent: no tools,google,OL46021220W,80d4a56c4dc0c7b586825214120856d3,4,0,1,0,True,5.405,False,5.39001
+full,agent: web,google,OL36114304W,712c1d83ef92f29e08a5a3859af843b1,8,1,2,0,True,12.539,True,11.45151
+full,agent: web,google,OL36484588W,b1c17e5acc25234b87be834eca897987,8,1,2,0,True,8.931000000000001,False,7.84314
+full,agent: web,google,OL36735063W,139d187f6456283e1881dcc2c400fe01,12,2,3,0,True,10.201,False,9.12671
+full,agent: web,google,OL37567517W,4b7219c92419e923b729ab02c35725e8,8,1,2,0,True,6.446,True,5.35307
+full,agent: web,google,OL37568404W,dae5b1798aab590d2ed0a5412338ab69,12,2,3,0,True,12.358,True,11.26894
+full,agent: web,google,OL37634583W,7af6390b0c0cf4dc64151977ae92f6db,4,0,1,0,True,7.717,False,6.64527
+full,agent: web,google,OL37761446W,b86dea865301c7439ee942de7ff58010,8,1,2,0,True,10.181,True,9.09276
+full,agent: web,google,OL37833472W,bc667704d0225cd72318628f793f1639,8,1,2,0,True,7.5809999999999995,True,6.49788
+full,agent: web,google,OL37868415W,172bccd399a03787f8e81a2e3bf7bbed,8,1,2,0,True,9.828,False,8.73867
+full,agent: web,google,OL37883277W,c33ad92680b5848eb50a2218a4d088a9,8,1,2,0,True,10.561,True,9.46534
+full,agent: web,google,OL37939913W,47cb4c39ebbed4b318d3d5c83c62d5f5,12,2,3,0,True,11.16,True,10.09843
+full,agent: web,google,OL37940910W,dc231e252c1f41644330ae82edb8c9be,12,2,3,0,True,10.805,True,9.72655
+full,agent: web,google,OL37942678W,1f99afa83a2075d9fea397c096dd0a4b,8,1,2,0,True,8.958,True,7.863569999999999
+full,agent: web,google,OL37944491W,feca6e852a568e3f8e1e026161c373e3,8,1,2,0,True,9.208,True,8.09348
+full,agent: web,google,OL37981524W,a96717d36f813f37da713c1b54ed048d,8,1,2,0,True,9.302,True,8.21581
+full,agent: web,google,OL38120344W,a6f49e136eaa070f148a2f102385ca02,8,1,2,0,True,6.995,True,5.904229999999999
+full,agent: web,google,OL39171311W,b26ea162dc2eeb984dfe70d407a50afa,8,1,2,0,True,11.216,True,10.11351
+full,agent: web,google,OL39172449W,655b6c2d3e5b0a365868d891cf9154cf,8,1,2,0,True,7.605,True,6.52183
+full,agent: web,google,OL39216749W,faadf0081e82db6c81e73e9c329335a1,12,2,3,0,True,11.909,False,10.83598
+full,agent: web,google,OL41884011W,57fc9c727795c4801c2b876d20ffb334,12,2,3,0,True,9.683,False,8.59336
+full,agent: web,google,OL41892025W,db58e5b2771f98d16aead62ced063b62,16,3,4,0,True,12.94,False,11.8639
+full,agent: web,google,OL41903756W,01ba2d3535cd9a6b34bf1dae46c60a06,12,2,3,0,True,10.36,False,9.28744
+full,agent: web,google,OL42405299W,c0577a64b88b8ff4e88a2889da2c2528,8,1,2,0,True,8.45,True,7.35457
+full,agent: web,google,OL42406985W,fb38772af6b41abfd41ce7e48cf1ea63,8,1,2,0,True,8.543,True,7.47042
+full,agent: web,google,OL42410572W,b0d83d3dd274a651bee45b23815c217e,8,1,2,0,True,8.444,True,7.34924
+full,agent: web,google,OL42417257W,8e0dac0404274b9f0e87f5e5af2c6a30,8,1,2,0,True,9.254,True,8.16873
+full,agent: web,google,OL42422738W,96e8d93ac637f99b9403e27245f6241b,8,1,2,0,True,9.76,True,8.684809999999999
+full,agent: web,google,OL42423852W,8fdd6ff7964292a9a57763d40e908865,8,1,2,0,True,7.328,True,6.241779999999999
+full,agent: web,google,OL42438986W,1c02db35cc7a96407fcbc78060f3279c,12,2,3,0,True,9.31,True,8.17104
+full,agent: web,google,OL42441981W,db0b34e8ec8f15a649fb61e697dfa2e8,8,1,2,0,True,7.349,True,6.27587
+full,agent: web,google,OL42552057W,68acb5b6d8bfbde7e3a76db735efcc97,8,1,2,0,True,8.131,True,7.0485
+full,agent: web,google,OL42559250W,f78bc37e7fe41f0ad32c58348dad9d34,8,1,2,0,True,9.034,True,7.94934
+full,agent: web,google,OL44574647W,d5b8a5825720e16138dea7869685aa3a,8,1,2,0,True,10.344,True,9.264100000000001
+full,agent: web,google,OL44586699W,c52f06f1e0d3ce9c3c82e7750d34bfe2,8,1,2,0,True,7.891,True,6.8065299999999995
+full,agent: web,google,OL44591210W,f0d14de013436fdacf0d1bce6ba62ad9,8,1,2,0,True,8.325,True,7.23886
+full,agent: web,google,OL44600448W,aab03cd17e40b6979a40a755353de2ba,8,1,2,0,True,7.85,True,6.76292
+full,agent: web,google,OL44610687W,812b316a1978914b9b03d73fd48b2cfb,8,1,2,0,True,8.923,True,7.824409999999999
+full,agent: web,google,OL45157865W,a2702ddcb783f19fdd38560cc646f395,8,1,2,0,True,8.604,False,7.51465
+full,agent: web,google,OL45621417W,b55fc4fa5c9b29eeaed2c3e81654789b,12,2,3,0,True,7.5600000000000005,True,6.468439999999999
+full,agent: web,google,OL45627478W,a92c7978841783b78ddb7bf294da7531,8,1,2,0,True,6.619,True,5.53121
+full,agent: web,google,OL45633434W,e98050d2af2887bd2d8dfcf251767ffc,8,1,2,0,True,10.672,True,9.58985
+full,agent: web,google,OL45920324W,45e92b626408e7004dd514bf5af1979f,8,1,2,0,True,9.878,True,8.78336
+full,agent: web,google,OL45923156W,d3b19be61b38ce92d7f486fbf5f38bfe,8,1,2,0,True,10.163,False,9.067219999999999
+full,agent: web,google,OL45924725W,b06ef08e75e9d1242b76b7e5e9b7577b,16,3,4,0,True,11.486,True,10.39622
+full,agent: web,google,OL45925000W,8afe5038fcb312b85d9b5e4dca39f508,12,2,3,0,True,7.616,True,6.53644
+full,agent: web,google,OL45998017W,9ba32f094b2eaa4bfee93405e35718f5,12,2,3,0,True,13.074,False,11.991790000000002
+full,agent: web,google,OL46001030W,9b05457513e63492681f4b0a9ade63e9,8,1,2,0,True,5.154,True,4.0718499999999995
+full,agent: web,google,OL46002101W,9bb7f4f5b79a7325f1b8477f02023198,12,2,3,0,True,9.163,True,8.07353
+full,agent: web,google,OL46020992W,61cc124d6b839e2bc1a2a614f8805701,8,1,2,0,True,6.068,True,4.98354
+full,agent: web,google,OL46021220W,37a7ba3e8512ad731aab1aebc7d6a18c,12,2,3,0,True,14.689,True,13.600530000000001
+full,agent: web + Open Library,google,OL36114304W,e12a2a2d65f4a93dd27f03b96cb01550,8,1,2,0,True,9.734,True,8.63716
+full,agent: web + Open Library,google,OL36484588W,ab67e501152802a1350389bc46797691,12,2,3,0,True,7.72,False,6.608149999999999
+full,agent: web + Open Library,google,OL36735063W,4ee193bff4504dcaabc370c625aa798b,14,3,3,0,True,9.139,False,8.04967
+full,agent: web + Open Library,google,OL37567517W,7ee8f9857a3f7861a868388a6a52aa2c,8,1,2,0,True,7.116,True,6.01336
+full,agent: web + Open Library,google,OL37568404W,c27b5e11a1a0562b1961624f1c3645da,8,1,2,0,True,8.431,True,7.33812
+full,agent: web + Open Library,google,OL37634583W,bff6efa3565dd26be9ba3e4919ab9a18,16,3,4,0,True,12.948,False,11.86276
+full,agent: web + Open Library,google,OL37761446W,7b9ebc075de8a314318d0ec47ee842d8,16,3,4,0,True,14.084,True,12.991959999999999
+full,agent: web + Open Library,google,OL37833472W,8d050be077eaa5e0269f82937a7e03c2,8,1,2,0,True,7.298,True,6.19472
+full,agent: web + Open Library,google,OL37868415W,dee91d82349b35b16ed047fdb7bdde2c,8,1,2,0,True,8.604,False,7.50867
+full,agent: web + Open Library,google,OL37883277W,453a3d0e217ae475c371e7ac512cddc5,16,3,4,0,True,12.085,True,11.00919
+full,agent: web + Open Library,google,OL37939913W,068d735c6550a671080319cafba75e9b,16,3,4,0,True,16.198,False,15.10542
+full,agent: web + Open Library,google,OL37940910W,8900a4402dbf8ab9a0b72e2ecf3c1900,12,2,3,0,True,10.892,True,9.81319
+full,agent: web + Open Library,google,OL37942678W,3653b03ef9f80b9b38868b04dadffa0d,12,2,3,0,True,9.59,True,8.50054
+full,agent: web + Open Library,google,OL37944491W,612df1a42014eff50b52155ac511cb4a,16,3,4,0,True,12.24,True,11.15396
+full,agent: web + Open Library,google,OL37981524W,7ca7ca41d1bd0f2acbe2204931a40da4,8,1,2,0,True,8.904,True,7.815180000000001
+full,agent: web + Open Library,google,OL38120344W,873b7bf0b13d191f787f1496f084e01a,8,1,2,0,True,5.584,True,4.49961
+full,agent: web + Open Library,google,OL39171311W,aad7eb91a8ba2e4194ab7e4c4ddf5d91,8,1,2,0,True,8.733,True,7.649970000000001
+full,agent: web + Open Library,google,OL39172449W,31f5a2614cb26bef108f403c43b9e270,8,1,2,0,True,8.275,True,7.19525
+full,agent: web + Open Library,google,OL39216749W,20f1b21b4112bbf501655e00dd6358c4,16,3,4,0,True,9.831,False,8.73944
+full,agent: web + Open Library,google,OL41884011W,fe8c3f7e745cbed4178d29e3c1a52ffe,16,3,4,0,True,9.755,False,8.66132
+full,agent: web + Open Library,google,OL41892025W,f62fee9c2298a08715bc0115b526aa60,16,3,4,0,True,7.32,False,6.2466800000000005
+full,agent: web + Open Library,google,OL41903756W,8f28926085bbff2b1d3f53a4d197c134,16,3,4,0,True,12.731,False,11.61967
+full,agent: web + Open Library,google,OL42405299W,b8427c5363cfc6497e4ee7a8bb68e80e,8,1,2,0,True,11.412,True,10.334850000000001
+full,agent: web + Open Library,google,OL42406985W,6bff084f173c7b598b20192b18d5104b,8,1,2,0,True,15.313,True,14.201319999999999
+full,agent: web + Open Library,google,OL42410572W,2dd8efe70b322466cf49b59ab49e9938,4,0,1,0,True,6.164,True,5.0894200000000005
+full,agent: web + Open Library,google,OL42417257W,23ac68efde7cc8b71a01be70e2c13311,8,1,2,0,True,10.401,True,9.29416
+full,agent: web + Open Library,google,OL42422738W,316e1edb42b840c7e67bc2e891f87eb0,12,2,3,0,True,10.274000000000001,True,9.191790000000001
+full,agent: web + Open Library,google,OL42423852W,f1d8bfebe2123f7b5286423b0a749737,8,1,2,0,True,8.956,True,7.85585
+full,agent: web + Open Library,google,OL42438986W,7cba80af64eb53d64365123608e0d9ae,12,2,3,0,True,9.442,True,8.36583
+full,agent: web + Open Library,google,OL42441981W,8167b23b669dba9a8510c6019806a713,16,3,4,0,True,14.673,True,13.57222
+full,agent: web + Open Library,google,OL42552057W,1a664fd239215c73cf121de2790cc30e,8,1,2,0,True,6.92,True,5.8153999999999995
+full,agent: web + Open Library,google,OL42559250W,3d3c1f3d86ebf40d883826bdf86a33be,12,2,3,0,True,8.637,True,7.544989999999999
+full,agent: web + Open Library,google,OL44574647W,b74ee3183e111c0cf17f249912efcd09,8,1,2,0,True,10.475,True,9.3868
+full,agent: web + Open Library,google,OL44586699W,7d940f4bf935ff45becc514cee56ed51,8,1,2,0,True,7.83,True,6.73792
+full,agent: web + Open Library,google,OL44591210W,7b596ef2b11fb10e5635df232adbb5fe,12,2,3,0,True,9.66,True,8.567590000000001
+full,agent: web + Open Library,google,OL44600448W,81e7772b90f096e76def61ea2ba7835a,16,3,4,0,True,18.378,False,17.28887
+full,agent: web + Open Library,google,OL44610687W,f232f71eba0b603f6f3cd8dacb832056,12,2,3,0,True,6.514,True,5.4251700000000005
+full,agent: web + Open Library,google,OL45157865W,ded698ea0f48d25244603ae3c6fe2f97,12,2,3,0,True,11.07,False,9.955879999999999
+full,agent: web + Open Library,google,OL45621417W,9cc298ac4b82c60fcb5108858bfb79a9,16,3,4,0,True,9.305,True,8.216709999999999
+full,agent: web + Open Library,google,OL45627478W,099157874fe39f1bc22137202edd0e99,12,2,3,0,True,9.522,True,8.44971
+full,agent: web + Open Library,google,OL45633434W,9c0d14fb1341ab178f538c4a8c9b415d,8,1,2,0,True,10.898,False,9.80043
+full,agent: web + Open Library,google,OL45920324W,147a1cbd94868fe4d9b58b71156aad01,8,1,2,0,True,11.301,True,10.21049
+full,agent: web + Open Library,google,OL45923156W,e9ce45b54c318fefde9fa3c5289b5921,12,2,3,0,True,11.204,False,10.12849
+full,agent: web + Open Library,google,OL45924725W,bbbb78acf6badec906b3d0dc29aba778,20,4,5,0,True,12.432,True,11.34352
+full,agent: web + Open Library,google,OL45925000W,e534aee0b31c829c49e6dede6ef9fbc1,8,1,2,0,True,6.334,True,5.251180000000001
+full,agent: web + Open Library,google,OL45998017W,3b55c5aeb7f801f1aed62a8d570f4201,12,2,3,0,True,9.411,True,8.32101
+full,agent: web + Open Library,google,OL46001030W,6637003f266f816e452459478cac6e5b,8,1,2,0,True,5.254,True,4.17073
+full,agent: web + Open Library,google,OL46002101W,54bf1f0a05f1c0ca664edfb4a909b1b7,16,3,4,0,True,11.511,True,10.41911
+full,agent: web + Open Library,google,OL46020992W,d0b8728e91efc089d0a14e2e3c153bae,8,1,2,0,True,6.727,True,5.620850000000001
+full,agent: web + Open Library,google,OL46021220W,c7023daeca781839328e6e7a34d9d3e7,12,2,3,0,True,10.888,True,9.787270000000001
+full,agent: web + bookstores,google,OL36114304W,8f7dcc24cdffaa78b57abd75272f73ad,8,1,2,0,True,8.331,True,7.24359
+full,agent: web + bookstores,google,OL36484588W,33ee373759f344a4b9ddbed1cc363ef7,14,3,3,0,True,13.934,False,12.82135
+full,agent: web + bookstores,google,OL36735063W,6b3646e3ee76ed809cd99fb6e7a4bfdd,12,2,3,0,True,7.962,False,6.8677
+full,agent: web + bookstores,google,OL37567517W,1d52458aaabdfc9e981a3c3213c93ebb,12,2,3,0,True,10.53,True,9.439530000000001
+full,agent: web + bookstores,google,OL37568404W,863c5373581704ec252ac3e2f71b77d9,8,1,2,0,True,9.911,True,8.83948
+full,agent: web + bookstores,google,OL37634583W,89bcad4522c1c0fdbd5ce69431247c9d,8,1,2,0,True,10.368,False,9.264389999999999
+full,agent: web + bookstores,google,OL37761446W,6497552d332776ecd4d8e28293676668,8,1,2,0,True,8.376,True,7.285819999999999
+full,agent: web + bookstores,google,OL37833472W,56c555d816f3706a297d950107bdfa3c,8,1,2,0,True,8.747,True,7.65492
+full,agent: web + bookstores,google,OL37868415W,207817832a28bb951648226d0ac589b4,8,1,2,0,True,10.698,False,9.615950000000002
+full,agent: web + bookstores,google,OL37883277W,211ce768cf4bc17e023d6de9b6e66df9,8,1,2,0,True,7.2780000000000005,True,6.1980900000000005
+full,agent: web + bookstores,google,OL37939913W,f07248ea67fec628d67f83e8a3d9d951,12,2,3,0,True,10.895,False,9.818190000000001
+full,agent: web + bookstores,google,OL37940910W,928f8932acc5c1035052e8598ba824eb,12,2,3,0,True,12.533,True,11.44667
+full,agent: web + bookstores,google,OL37942678W,2ab09e9045b46c6947f8a20848ea4b21,8,1,2,0,True,8.358,True,7.269310000000001
+full,agent: web + bookstores,google,OL37944491W,79bc869d0245622e3d5c225d2f571557,12,2,3,0,True,9.748,True,8.66474
+full,agent: web + bookstores,google,OL37981524W,e27d2e3dfc2906551e31f27b58a5f1e6,12,2,3,0,True,11.682,True,10.58098
+full,agent: web + bookstores,google,OL38120344W,b6c02fea9f013531e0ec146e8ff84dc2,8,1,2,0,True,8.294,True,7.22137
+full,agent: web + bookstores,google,OL39171311W,cabedc46f62e12fadfd60c011d8ac18d,8,1,2,0,True,12.402,True,11.31714
+full,agent: web + bookstores,google,OL39172449W,44a99a3ab6f60473a3c07cee3d5d9ff0,8,1,2,0,True,7.713,True,6.63067
+full,agent: web + bookstores,google,OL39216749W,ce977ea2b1e03d17970e7a11cea4c6b2,8,1,2,0,True,6.65,False,5.54243
+full,agent: web + bookstores,google,OL41884011W,95c327b1f66cac5dbb2894dbbc21a1f0,12,2,3,0,True,10.129,False,9.056790000000001
+full,agent: web + bookstores,google,OL41892025W,536e1a8348e4304fd3d5139df5e2ceac,12,2,3,0,True,12.527,False,11.45192
+full,agent: web + bookstores,google,OL41903756W,235a8273dec06269e482ca6f276b6399,16,3,4,0,True,12.163,False,11.078809999999999
+full,agent: web + bookstores,google,OL42405299W,c22155990057ab1d27cd8e180bb2e5a3,8,1,2,0,True,7.584,True,6.40787
+full,agent: web + bookstores,google,OL42406985W,ec1acd0b85deb9994f3f740018980ebe,16,3,4,0,True,13.042,True,11.924760000000001
+full,agent: web + bookstores,google,OL42410572W,30a1eac42ce779a7c664427af77ccbfd,8,1,2,0,True,7.416,True,6.310560000000001
+full,agent: web + bookstores,google,OL42417257W,e79836de4cb028367ba9fb71a7612b01,12,2,3,0,True,8.651,True,7.55696
+full,agent: web + bookstores,google,OL42422738W,907269222a138ee3d6fb18b15900436a,8,1,2,0,True,6.843,True,5.766439999999999
+full,agent: web + bookstores,google,OL42423852W,9858637788cf678387033efff3798237,8,1,2,0,True,8.689,True,7.59321
+full,agent: web + bookstores,google,OL42438986W,56b1b3b00b0ad1be3fb69577eaaa3c12,8,1,2,0,True,5.884,True,4.76985
+full,agent: web + bookstores,google,OL42441981W,f2b0b59e4669f20d4fd41a65da745b03,16,3,4,0,True,17.335,True,16.23828
+full,agent: web + bookstores,google,OL42552057W,250a9852c363b1f58b89f8163d5eb5c0,20,4,5,0,True,14.897,True,13.79533
+full,agent: web + bookstores,google,OL42559250W,1c5d9923b12182474f25e216b25a74b0,8,1,2,0,True,7.838,True,6.734109999999999
+full,agent: web + bookstores,google,OL44574647W,6f75a2e544d70d010cb7309b2ba6c731,8,1,2,0,True,9.439,True,8.36693
+full,agent: web + bookstores,google,OL44586699W,aa27f9dcb6af5b5046b80ae79d8dfd66,12,2,3,0,True,12.131,True,11.02582
+full,agent: web + bookstores,google,OL44591210W,f3fa8aa6bc8451168f3db0bb7495412d,12,2,3,0,True,13.14,True,12.063270000000001
+full,agent: web + bookstores,google,OL44600448W,5e2443c5a2621b302d725e00e8966fd4,12,2,3,0,True,16.644,False,15.54523
+full,agent: web + bookstores,google,OL44610687W,5028bbb41efacf663cd96e831130a041,12,2,3,0,True,11.201,True,10.11209
+full,agent: web + bookstores,google,OL45157865W,c9b8f807fafebcdcad0f05587cbbdd47,12,2,3,0,True,14.989,False,13.90676
+full,agent: web + bookstores,google,OL45621417W,02460ebb55d4ccb06ddf518b71ff4286,20,4,5,0,True,17.239,True,16.16899
+full,agent: web + bookstores,google,OL45627478W,6bd0104fad37fa924eb35c915ac7790d,8,1,2,0,True,8.338,True,7.25132
+full,agent: web + bookstores,google,OL45633434W,a593991dfd66d1e1b6447e77c447f6a0,16,3,4,0,True,17.35,True,16.263450000000002
+full,agent: web + bookstores,google,OL45920324W,47bf02953f16ab14c314ea700fdec6cb,8,1,2,0,True,11.811,True,10.710780000000002
+full,agent: web + bookstores,google,OL45923156W,f71af99e0fce599ce1368cd0151766db,8,1,2,0,True,7.92,True,6.84659
+full,agent: web + bookstores,google,OL45924725W,8db89f4aca6514855c98981d626b9098,16,3,4,0,True,12.327,True,11.23778
+full,agent: web + bookstores,google,OL45925000W,66c217c583b4cdfb7302f2a0089f482d,16,3,4,0,True,10.39,True,9.31251
+full,agent: web + bookstores,google,OL45998017W,963da15cb89056efa4c7e2a7cc0d1fb3,12,2,3,0,True,10.184,True,9.071639999999999
+full,agent: web + bookstores,google,OL46001030W,1fc4157375388d0c132022d52e9e7c7d,12,2,3,0,True,8.596,True,7.49419
+full,agent: web + bookstores,google,OL46002101W,cc46c9c5fc3afd79ccff431a727ad7c1,12,2,3,0,True,11.752,True,10.65615
+full,agent: web + bookstores,google,OL46020992W,2c2e437b757ebe09dc5fc84bc26e902a,8,1,2,0,True,9.767,True,8.68152
+full,agent: web + bookstores,google,OL46021220W,154c4b89f8aace5b113b30e74ab549de,12,2,3,0,True,9.91,False,8.81116
+simplified,agent: no tools,google,OL36114304W,6f2bff1aed0358d709505fa5a2654144,4,0,1,0,True,4.965,True,4.93217
+simplified,agent: no tools,google,OL36484588W,14815f1e509825dc4498e119a062e36d,4,0,1,0,True,4.314,False,4.30453
+simplified,agent: no tools,google,OL36735063W,757a64befae8fcd534b4324adc1ae74e,4,0,1,0,True,3.607,False,3.5929699999999998
+simplified,agent: no tools,google,OL37567517W,1f13d4fead20215d8ed29f6ff68ece87,4,0,1,0,True,1.562,True,1.55166
+simplified,agent: no tools,google,OL37568404W,c017c9d069478eb7e14ec8a9b059997d,4,0,1,0,True,5.661,True,5.65253
+simplified,agent: no tools,google,OL37634583W,10e311caf98c95ced8e2d9de7508b418,4,0,1,0,True,5.62,True,5.6107700000000005
+simplified,agent: no tools,google,OL37761446W,c17ab40278c190ca946b54e1a8a13678,4,0,1,0,True,4.225,True,4.21061
+simplified,agent: no tools,google,OL37833472W,725e6c020c535d6447ca11df3ab688a1,4,0,1,0,True,5.393,True,5.38361
+simplified,agent: no tools,google,OL37868415W,edc774fe64387bd8deac36825a1d3df8,4,0,1,0,True,6.359,False,6.344930000000001
+simplified,agent: no tools,google,OL37883277W,091d734d3eb467c7ed3ee314cb00c261,4,0,1,0,True,4.11,True,4.09641
+simplified,agent: no tools,google,OL37939913W,99031630334e0bafa1c30e195f2c9694,4,0,1,0,True,4.377,False,4.361
+simplified,agent: no tools,google,OL37940910W,bcaa31b6727b0fdc6c59f158014b6b1f,4,0,1,0,True,5.182,False,5.173439999999999
+simplified,agent: no tools,google,OL37942678W,6a80e3203751b37d7eb4633339b0c6be,4,0,1,0,True,4.73,True,4.71573
+simplified,agent: no tools,google,OL37944491W,20d13603f7a55e63a82a4314a5618733,4,0,1,0,True,3.5220000000000002,True,3.50756
+simplified,agent: no tools,google,OL37981524W,6bafe8f7a482213d58c5d53a5bbfe44b,4,0,1,0,True,6.309,False,6.29485
+simplified,agent: no tools,google,OL38120344W,4a5fa6666fc7b24daa0fae47fb7116ee,4,0,1,0,True,5.547,True,5.5336099999999995
+simplified,agent: no tools,google,OL39171311W,2104720cb64c3938555b0a9765b71208,4,0,1,0,True,4.9399999999999995,True,4.924600000000001
+simplified,agent: no tools,google,OL39172449W,9eb28fc0bdd355c1120003060e0ff46f,4,0,1,0,True,4.971,True,4.95747
+simplified,agent: no tools,google,OL39216749W,8ad927c3ca1e9be6dd096861ef3c2169,4,0,1,0,True,1.776,False,1.76162
+simplified,agent: no tools,google,OL41884011W,dcbab9e0f799eedf4fd202920e65ebce,4,0,1,0,True,1.784,False,1.77057
+simplified,agent: no tools,google,OL41892025W,68b11914770785188822bdb7c5d367be,4,0,1,0,True,3.831,False,3.82162
+simplified,agent: no tools,google,OL41903756W,a9a6e69d528ca00d0e4e64e3ed84621d,4,0,1,0,True,4.1370000000000005,False,4.127770000000001
+simplified,agent: no tools,google,OL42405299W,675cfa45f35ed90004379e672b07923d,4,0,1,0,True,5.673,False,5.656569999999999
+simplified,agent: no tools,google,OL42406985W,53bf30badf7d646beb9be0c3bcb6d558,4,0,1,0,True,5.465,False,5.4505799999999995
+simplified,agent: no tools,google,OL42410572W,01e67691a6aa4a7fbad41844c3ec91dd,4,0,1,0,True,1.803,True,1.79393
+simplified,agent: no tools,google,OL42417257W,086c80974e23b842b9948169c72a373c,4,0,1,0,True,1.5550000000000002,True,1.5411400000000002
+simplified,agent: no tools,google,OL42422738W,c5fd981d6678257e8fcc9a8ea83156cb,4,0,1,0,True,1.576,True,1.56172
+simplified,agent: no tools,google,OL42423852W,cc684574574b447c219acf1b4e3ffab7,4,0,1,0,True,1.966,True,1.95162
+simplified,agent: no tools,google,OL42438986W,78400d0c43c90d44571cf87d4465242d,4,0,1,0,True,4.158,True,4.14157
+simplified,agent: no tools,google,OL42441981W,89856cc5253bd006dbd204ffef33faaa,4,0,1,0,True,5.159,True,5.1446000000000005
+simplified,agent: no tools,google,OL42552057W,832bb25d7248c6dcc7badc74f8bd1484,4,0,1,0,True,4.627,True,4.6133299999999995
+simplified,agent: no tools,google,OL42559250W,770ce7dfe992154d50c9954205da9a66,4,0,1,0,True,5.459,True,5.44966
+simplified,agent: no tools,google,OL44574647W,2822081d1e3ef5735d60f24e3abcbff2,4,0,1,0,True,6.495,False,6.481319999999999
+simplified,agent: no tools,google,OL44586699W,7079c94c469e366dc72c9afc6e0f54bd,4,0,1,0,True,4.983,True,4.97355
+simplified,agent: no tools,google,OL44591210W,ca67ba2892a574c6857368141920c68c,4,0,1,0,True,3.965,True,3.95255
+simplified,agent: no tools,google,OL44600448W,64aa1d8d4aa463d68bb18c4a9f28a047,4,0,1,0,True,4.921,False,4.913729999999999
+simplified,agent: no tools,google,OL44610687W,b1c5a4496fcd1cfcb6e3db7fa17d9949,4,0,1,0,True,4.249,True,4.23479
+simplified,agent: no tools,google,OL45157865W,3d23caeeed0938e54e1ee0177773a90b,4,0,1,0,True,5.157,True,5.143680000000001
+simplified,agent: no tools,google,OL45621417W,e881792152b35ea6b3220f2529776ad1,4,0,1,0,True,3.831,True,3.81716
+simplified,agent: no tools,google,OL45627478W,385b3b55bb5ed03a66f883d1363dbc79,4,0,1,0,True,4.032,True,4.0184
+simplified,agent: no tools,google,OL45633434W,3932e68ec1582e6ce8ef728adf427378,4,0,1,0,True,5.657,True,5.6415500000000005
+simplified,agent: no tools,google,OL45920324W,6524ce8ddb1a8a346126fb06771d20f1,4,0,1,0,True,8.659,True,8.64699
+simplified,agent: no tools,google,OL45923156W,c638c95964f2135a0fea4ac738ad2291,4,0,1,0,True,6.3870000000000005,False,6.37324
+simplified,agent: no tools,google,OL45924725W,451e50925c5c38af13cdef088eb1e446,4,0,1,0,True,3.93,True,3.9154299999999997
+simplified,agent: no tools,google,OL45925000W,f58efc1d75433d74e65ffcce2e9fb64e,4,0,1,0,True,4.241,True,4.22898
+simplified,agent: no tools,google,OL45998017W,0ce6309867a9389e515a63a92e445d59,4,0,1,0,True,6.392,True,6.37743
+simplified,agent: no tools,google,OL46001030W,f3c754abc08f23aee10148ed41b5fa96,4,0,1,0,True,4.304,True,4.28857
+simplified,agent: no tools,google,OL46002101W,c5821ab292b5c1ef1e8f4563b1ce7d77,4,0,1,0,True,5.294,False,5.28106
+simplified,agent: no tools,google,OL46020992W,670f6b143a76072be49257dfa0119953,4,0,1,0,True,4.614,True,4.59984
+simplified,agent: no tools,google,OL46021220W,050f6eca41b3340d9bc2ffc817032de8,4,0,1,0,True,6.221,True,6.2069600000000005
+simplified,agent: web,google,OL36114304W,a2e6d5bc511af415467d177574859d38,8,1,2,0,True,8.024,True,6.932939999999999
+simplified,agent: web,google,OL36484588W,9f6f8a0090d52ffc9f174ac717ebdf96,12,2,3,0,True,11.606,False,9.36927
+simplified,agent: web,google,OL36735063W,f3f57a5b57e8fe5bfce4ec7482f7ee9d,12,2,3,0,True,10.168,False,9.050469999999999
+simplified,agent: web,google,OL37567517W,cf82fd25e10fd9dbe98be4e18057f7e8,8,1,2,0,True,7.049,True,5.94248
+simplified,agent: web,google,OL37568404W,e6c30cc5d18ed8d349a3855ef71e7593,8,1,2,0,True,6.113,True,5.02537
+simplified,agent: web,google,OL37634583W,35fc1ae202a923073e0e21c2c43c774b,8,1,2,0,True,8.368,False,7.28887
+simplified,agent: web,google,OL37761446W,efd8bbb3d4d14783ba6fbf5f9a34750f,8,1,2,0,True,7.521,True,6.428109999999999
+simplified,agent: web,google,OL37833472W,bf7f3fba514afb4dfe0d4e292cf6e321,8,1,2,0,True,7.176,True,6.03958
+simplified,agent: web,google,OL37868415W,e2e73aeede2e86eccc5df5b2060803b3,20,4,5,0,True,21.175,False,20.077689999999997
+simplified,agent: web,google,OL37883277W,480171f8b74eaaf427e1c12913237995,8,1,2,0,True,8.021,True,6.945810000000001
+simplified,agent: web,google,OL37939913W,1d414b2ae3efdd373e9e953a444cddf8,28,6,7,0,True,21.496,True,20.34672
+simplified,agent: web,google,OL37940910W,a30a78e3bda008fb9252699bb9781817,16,3,4,0,True,12.268,True,11.16675
+simplified,agent: web,google,OL37942678W,d4ccaf5780a09aa62838bef432ea3bc6,8,1,2,0,True,6.963,True,5.83174
+simplified,agent: web,google,OL37944491W,1a4bd4255b8cc3a16a7bd30359122b1a,20,4,5,0,True,14.181,True,13.0903
+simplified,agent: web,google,OL37981524W,13b1f1db25147b9c36941a64bf0b8e29,12,2,3,0,True,11.555,True,10.4135
+simplified,agent: web,google,OL38120344W,c11bfa3ac7cffae8fe8c9300ad9a3cdd,8,1,2,0,True,7.735,True,6.63283
+simplified,agent: web,google,OL39171311W,1c9928bf206a2b9c9445039769d082e5,8,1,2,0,True,6.063,True,4.96983
+simplified,agent: web,google,OL39172449W,3c311a309dbfb40d2f9cb30683d26731,8,1,2,0,True,7.856,True,6.72867
+simplified,agent: web,google,OL39216749W,34a091b6697e2d11757dbf980eebbedd,16,3,4,0,True,11.475999999999999,False,10.38035
+simplified,agent: web,google,OL41884011W,b6bc662e4f720a1bffb2f7fabb48af3f,8,1,2,0,True,7.11,False,6.02733
+simplified,agent: web,google,OL41892025W,2e38fcfe5fcbb2a09e16584ad1e169b2,28,6,7,0,True,18.897,False,17.791259999999998
+simplified,agent: web,google,OL41903756W,d670761a7507cbd3482b0df0eaf7fb7f,16,3,4,0,True,11.075,False,9.98974
+simplified,agent: web,google,OL42405299W,b26a5e8fd7fe3b6dcea52c5cd7a5754a,12,2,3,0,True,11.321,True,10.20206
+simplified,agent: web,google,OL42406985W,be467d00e878c5ee570b172972074b96,12,2,3,0,True,9.99,True,8.86261
+simplified,agent: web,google,OL42410572W,f9fabc35b8020178cc5e48f2aa0097ca,8,1,2,0,True,5.71,True,4.62563
+simplified,agent: web,google,OL42417257W,2104b061b99d2a1fdc6afdf2762e0533,8,1,2,0,True,7.305,True,6.21157
+simplified,agent: web,google,OL42422738W,61172f19150cb1341458f0fe152fad32,12,2,3,0,True,9.261,True,8.16015
+simplified,agent: web,google,OL42423852W,d1a94db4677e22db05617dd419f0511c,16,3,4,0,True,12.043,True,10.94185
+simplified,agent: web,google,OL42438986W,d820cf71fb1822abbc21ee3eced9561c,8,1,2,0,True,7.215,True,6.09358
+simplified,agent: web,google,OL42441981W,7f2cc73497d46eebf2bc624ae3a88454,16,3,4,0,True,13.647,True,12.551260000000001
+simplified,agent: web,google,OL42552057W,bc43b692cd29431e11789729bc5159f1,8,1,2,0,True,8.223,True,7.15025
+simplified,agent: web,google,OL42559250W,a37366642b10f8c19010265e641aaeb6,8,1,2,0,True,7.416,True,6.34454
+simplified,agent: web,google,OL44574647W,6ca02f8bdbb6713c77d520b78f2ab796,8,1,2,0,True,7.726,True,6.653239999999999
+simplified,agent: web,google,OL44586699W,b0fbd38efe4ada7aaa07a8c75cba2129,8,1,2,0,True,7.213,True,6.0412799999999995
+simplified,agent: web,google,OL44591210W,195ce27e52694953ae71c9cab2d4d633,8,1,2,0,True,6.504,True,5.43939
+simplified,agent: web,google,OL44600448W,710496ac5059865bf41bd858098b2906,20,4,5,0,True,18.153,True,17.05177
+simplified,agent: web,google,OL44610687W,9da07e2e3122026c5b6aaaff17b993b9,12,2,3,0,True,8.92,True,7.84629
+simplified,agent: web,google,OL45157865W,6e0f389d387aca1649bdbd212eee5c36,8,1,2,0,True,8.76,False,7.675470000000001
+simplified,agent: web,google,OL45621417W,e9bef867499a091aaa47a55228767e11,16,3,4,0,True,10.302,True,9.198649999999999
+simplified,agent: web,google,OL45627478W,092d5f0548aed65a0c5bfdc6237c60c8,12,2,3,0,True,9.484,True,8.414629999999999
+simplified,agent: web,google,OL45633434W,a0c3a7986924ef48b810d8aebbfcf82e,8,1,2,0,True,7.483,True,6.3899
+simplified,agent: web,google,OL45920324W,4c5c33bcd1c9355a50c21ca6d2a35159,12,2,3,0,True,10.486,True,9.41929
+simplified,agent: web,google,OL45923156W,a580497e59f3526ac198a1a8e5f35cad,12,2,3,0,True,11.724,True,10.59197
+simplified,agent: web,google,OL45924725W,d5042ff6536368a6c29498087f5cabaf,12,2,3,0,True,9.968,True,8.88951
+simplified,agent: web,google,OL45925000W,4a36177201200dc22eada217bce9dd76,20,4,5,0,True,13.758,True,12.670969999999999
+simplified,agent: web,google,OL45998017W,18214644dfa2c5a5ceac0f892b580434,12,2,3,0,True,11.515,True,10.43024
+simplified,agent: web,google,OL46001030W,af6978a99eacaa902966100d6e0311b0,8,1,2,0,True,7.39,True,6.28981
+simplified,agent: web,google,OL46002101W,92fde64c40acae9771034c46bf7f5aec,16,3,4,0,True,13.881,True,12.788549999999999
+simplified,agent: web,google,OL46020992W,bb638c3e883ebc80b36ae23e24878b39,12,2,3,0,True,12.032,True,10.93599
+simplified,agent: web,google,OL46021220W,12589ff329c494ef5f0b6dc7e5d51d53,8,1,2,0,True,10.172,False,9.06609
+simplified,agent: web + Open Library,google,OL36114304W,93703a46e339c192cdb848f41d28bc60,12,2,3,0,True,9.292,True,8.1695
+simplified,agent: web + Open Library,google,OL36484588W,5aec8448079da835b7643dcc08c1e0a3,12,2,3,0,True,8.842,False,7.73142
+simplified,agent: web + Open Library,google,OL36735063W,fbdace4fbdeeec029c89c8e6a9107c56,16,3,4,0,True,10.067,False,8.95458
+simplified,agent: web + Open Library,google,OL37567517W,a5bf179afb29a013dc82c83602c6d146,8,1,2,0,True,6.279,True,5.21527
+simplified,agent: web + Open Library,google,OL37568404W,8488ef34d807af7ae7f98b4b14f5498e,12,2,3,0,True,6.803,True,5.71124
+simplified,agent: web + Open Library,google,OL37634583W,da7732c4b600cce476837c512d462094,12,2,3,0,True,11.612,False,10.52819
+simplified,agent: web + Open Library,google,OL37761446W,e5ddfc80f209f4a09ce88fbf3a8405cb,12,2,3,0,True,8.641,True,7.552149999999999
+simplified,agent: web + Open Library,google,OL37833472W,e32aee98d13b9dcb5dacc0b9edb1fb63,12,2,3,0,True,6.605,True,5.53299
+simplified,agent: web + Open Library,google,OL37868415W,233a133c820c4cd767c2be23784e023c,12,2,3,0,True,12.423,False,11.295219999999999
+simplified,agent: web + Open Library,google,OL37883277W,57b06061e676ecc99358f1a131099c31,12,2,3,0,True,6.697,True,5.60844
+simplified,agent: web + Open Library,google,OL37939913W,dcec1bc82873c0c14432bb5e46929a87,28,6,7,0,True,20.945,True,19.855790000000002
+simplified,agent: web + Open Library,google,OL37940910W,0346c7a00a1f6ea93dbc6faa74b9ce9e,20,4,5,0,True,9.458,True,8.364040000000001
+simplified,agent: web + Open Library,google,OL37942678W,2c2a1ba08fa13838bbe03c63abbef2d8,12,2,3,0,True,6.19,True,5.09312
+simplified,agent: web + Open Library,google,OL37944491W,b51ac37ac70dcb696d5c796cf82c0d21,12,2,3,0,True,21.214,True,20.132990000000003
+simplified,agent: web + Open Library,google,OL37981524W,da9e686fbb52a881f999957907c3dcf0,20,4,5,0,True,15.512,True,14.42348
+simplified,agent: web + Open Library,google,OL38120344W,74accc9ff3fbdcf8e2769d4e47c3c87d,8,1,2,0,True,5.768,True,4.70015
+simplified,agent: web + Open Library,google,OL39171311W,fad62b74d26666a8c426e5b00e1e7036,8,1,2,0,True,10.019,True,8.919450000000001
+simplified,agent: web + Open Library,google,OL39172449W,1c4005622f91d252742563f66eabd9f3,12,2,3,0,True,9.635,True,8.54992
+simplified,agent: web + Open Library,google,OL39216749W,3884f2a2c7be575e229e2802c4a7f46c,20,4,5,0,True,16.517,False,15.440940000000001
+simplified,agent: web + Open Library,google,OL41884011W,675a356fb283132398a9913237db2ddd,16,3,4,0,True,9.861,False,8.74901
+simplified,agent: web + Open Library,google,OL41892025W,c57cf9ede8d38cdac5cf3b993a0902c6,20,4,5,0,True,10.602,False,9.52342
+simplified,agent: web + Open Library,google,OL41903756W,496f9c1774ffe7a0a87ff23e8a1d172d,16,3,4,0,True,17.438,False,16.35976
+simplified,agent: web + Open Library,google,OL42405299W,bd04be1b4011f9288cc7ca18fa613b2d,12,2,3,0,True,10.428,True,9.293239999999999
+simplified,agent: web + Open Library,google,OL42406985W,74caa166e251a76ab55cbe382e870982,16,3,4,0,True,12.702,True,11.62402
+simplified,agent: web + Open Library,google,OL42410572W,6c1b45cf497f21919fba29f225db0354,8,1,2,0,True,6.281,True,5.196359999999999
+simplified,agent: web + Open Library,google,OL42417257W,3f0adfcd6a800a287f8d4928f5f91207,12,2,3,0,True,7.309,True,6.21326
+simplified,agent: web + Open Library,google,OL42422738W,0f7baf4f0fc1d2b733cf13e78fb58009,12,2,3,0,True,10.008,True,8.91816
+simplified,agent: web + Open Library,google,OL42423852W,c83e99e64c956bae3564e473ac656a0e,12,2,3,0,True,7.274,True,6.19175
+simplified,agent: web + Open Library,google,OL42438986W,ee85016467043f24fbe3512bf67f8a38,12,2,3,0,True,6.078,True,4.998189999999999
+simplified,agent: web + Open Library,google,OL42441981W,fc93f84b06afa36e0b578d6c5aed4376,12,2,3,0,True,10.984,True,9.90491
+simplified,agent: web + Open Library,google,OL42552057W,c090043565a5e6394008abe195099030,16,3,4,0,True,10.822,True,9.72922
+simplified,agent: web + Open Library,google,OL42559250W,2fc7ac69c980803da2f2611d231aa9bd,8,1,2,0,True,12.118,True,11.01754
+simplified,agent: web + Open Library,google,OL44574647W,b10d904ad089af1dc983d576ae12c9b4,12,2,3,0,True,7.643,True,6.54791
+simplified,agent: web + Open Library,google,OL44586699W,d85fe9ce1e5bb3e69e850ea2abcda401,12,2,3,0,True,8.668,True,7.560149999999999
+simplified,agent: web + Open Library,google,OL44591210W,d53338d259f46c950aa5a00e2e9a2020,12,2,3,0,True,7.158,True,6.0717799999999995
+simplified,agent: web + Open Library,google,OL44600448W,3375a40e683f3f8be2d7904bf07d743e,16,3,4,0,True,13.731,True,12.635959999999999
+simplified,agent: web + Open Library,google,OL44610687W,bb2ef406e2a558dc41b8874ab1e8657b,16,3,4,0,True,12.353,False,11.28386
+simplified,agent: web + Open Library,google,OL45157865W,31b0020f8ccf66a306b0e3b22d643730,16,3,4,0,True,13.698,False,12.61989
+simplified,agent: web + Open Library,google,OL45621417W,69260cf94a2af49a2b3e9677760bb85a,16,3,4,0,True,7.4719999999999995,True,6.396859999999999
+simplified,agent: web + Open Library,google,OL45627478W,242dff2a867c7cb751f3e99bd92f756b,12,2,3,0,True,11.32,True,10.23545
+simplified,agent: web + Open Library,google,OL45633434W,931ec7bb74df089d41f4c99edafc46e2,16,3,4,0,True,10.474,True,9.40691
+simplified,agent: web + Open Library,google,OL45920324W,d56dbe94700a26e1c0dad11580c9935d,12,2,3,0,True,11.115,True,10.00656
+simplified,agent: web + Open Library,google,OL45923156W,64df445b1cf4dbf82c1053fe416eb392,12,2,3,0,True,8.745,True,7.6500699999999995
+simplified,agent: web + Open Library,google,OL45924725W,23165130ed1478fc6f95311859e3aade,20,4,5,0,True,11.293,True,10.19515
+simplified,agent: web + Open Library,google,OL45925000W,3c9ca1af436d01a2d5db5ae26ee79bd9,20,4,5,0,True,11.527,True,10.45615
+simplified,agent: web + Open Library,google,OL45998017W,8c7607d6eda3c3624900cd07e8ac02b5,12,2,3,0,True,14.665,False,13.59023
+simplified,agent: web + Open Library,google,OL46001030W,92a79c86eda92eeb56f3c200ee3d949c,12,2,3,0,True,11.52,True,10.44557
+simplified,agent: web + Open Library,google,OL46002101W,77ab9aa27f2161e630fef0eca1840edd,20,4,5,0,True,12.776,True,11.68846
+simplified,agent: web + Open Library,google,OL46020992W,ac3c479d7a698766b9ee59a8132da460,12,2,3,0,True,8.604,True,7.52797
+simplified,agent: web + Open Library,google,OL46021220W,1ce959ed51301e3b4c1cbd56d337db86,16,3,4,0,True,12.134,False,11.023629999999999
+simplified,agent: web + bookstores,google,OL36114304W,18ca94debc61b1dc3dbe7079c0b5e1e0,8,1,2,0,True,9.514,True,8.36155
+simplified,agent: web + bookstores,google,OL36484588W,2355a8d42c1a828594f520c2c839ca8f,12,2,3,0,True,8.199,False,6.974729999999999
+simplified,agent: web + bookstores,google,OL36735063W,6f5bf51f2423e4ee2065237d19b3b2b4,28,6,7,0,True,25.196,False,23.97855
+simplified,agent: web + bookstores,google,OL37567517W,be833bb00ab3573850e6ab4bfba3189a,8,1,2,0,True,10.495,True,9.390889999999999
+simplified,agent: web + bookstores,google,OL37568404W,01dcc5295920a41c18bc183f71af6b99,8,1,2,0,True,5.68,True,4.54738
+simplified,agent: web + bookstores,google,OL37634583W,01fb37ed560685a13e2b737940299eb5,16,3,4,0,True,16.638,False,15.50809
+simplified,agent: web + bookstores,google,OL37761446W,0352a230d179ed70a158268ad96361fa,8,1,2,0,True,7.497,True,6.24423
+simplified,agent: web + bookstores,google,OL37833472W,b6c3bb13923294d784b81440a552f202,16,3,4,0,True,20.565,True,19.451490000000003
+simplified,agent: web + bookstores,google,OL37868415W,461d34f14328f0b9e05563938d749586,12,2,3,0,True,13.609,False,12.47554
+simplified,agent: web + bookstores,google,OL37883277W,04ed500401a0b44f5320fb4ac546ef66,8,1,2,0,True,6.335,True,5.18846
+simplified,agent: web + bookstores,google,OL37939913W,0ebf3ab2a2ead28013ff5d28bcd48c1e,16,3,4,0,True,22.993,True,21.88857
+simplified,agent: web + bookstores,google,OL37940910W,a50ef024b1f1215d64d8ffa72ffe1872,16,3,4,0,True,12.684,True,11.568520000000001
+simplified,agent: web + bookstores,google,OL37942678W,621c0ee8f1191dd53d0a6e1c2b01023d,8,1,2,0,True,6.688,True,5.56466
+simplified,agent: web + bookstores,google,OL37944491W,5c27aab6c08d74b77770b02c8e001544,12,2,3,0,True,14.073,True,12.94011
+simplified,agent: web + bookstores,google,OL37981524W,4e0aa79b742e9dcf7b1e343cf078c064,8,1,2,0,True,5.816,True,4.7355
+simplified,agent: web + bookstores,google,OL38120344W,8cbd094888ae972894226dcebd6767ab,8,1,2,0,True,8.492,True,7.40172
+simplified,agent: web + bookstores,google,OL39171311W,eb740ea96b674c56947a9ec94de2a362,8,1,2,0,True,11.814,True,10.73135
+simplified,agent: web + bookstores,google,OL39172449W,00511a6c4e57c511d986884dc041a552,8,1,2,0,True,8.433,True,7.35593
+simplified,agent: web + bookstores,google,OL39216749W,df6f6fb21d4153813009521284b5235b,8,1,2,0,True,8.34,False,7.193020000000001
+simplified,agent: web + bookstores,google,OL41884011W,365628ef16cd3f66ea990bfd9a7eca0e,8,1,2,0,True,6.923,False,5.78916
+simplified,agent: web + bookstores,google,OL41892025W,6d5f73c831806b1e5a7685816efc7dc9,14,3,3,0,True,17.682,False,16.54825
+simplified,agent: web + bookstores,google,OL41903756W,02d23865102c1011b9c6c21983bde978,20,4,5,0,True,19.249,False,18.09354
+simplified,agent: web + bookstores,google,OL42405299W,da13c51a2f826b624af1c78ebeadfcee,8,1,2,0,True,5.267,True,4.13904
+simplified,agent: web + bookstores,google,OL42406985W,73f26ea9ffe013d8a2587308c27f2585,16,3,4,0,True,11.622,True,10.45384
+simplified,agent: web + bookstores,google,OL42410572W,c3a7b8226fe911cdc10ceaa68c840cf3,8,1,2,0,True,9.344,True,8.24626
+simplified,agent: web + bookstores,google,OL42417257W,ae39ab37bbbbc63f92146deb971d24a4,12,2,3,0,True,10.074,True,8.964799999999999
+simplified,agent: web + bookstores,google,OL42422738W,31671aa49ae470d403d9c3b560f3a61c,12,2,3,0,True,9.875,True,8.7277
+simplified,agent: web + bookstores,google,OL42423852W,5633e5948c315a04daa0e883b4752543,12,2,3,0,True,5.7780000000000005,True,4.65503
+simplified,agent: web + bookstores,google,OL42438986W,782e12cb5cd008487db5cc2f7b42e998,8,1,2,0,True,3.527,True,2.37085
+simplified,agent: web + bookstores,google,OL42441981W,14a28afe827d8c4685ccf4f01869e8be,16,3,4,0,True,12.187,True,10.97987
+simplified,agent: web + bookstores,google,OL42552057W,f4e3f2ed690a27ca5c41b739b9ed3b82,8,1,2,0,True,8.331,True,7.16942
+simplified,agent: web + bookstores,google,OL42559250W,c343435c71d6b6f8fcf9a71d6dbcd48c,8,1,2,0,True,12.049,True,10.92645
+simplified,agent: web + bookstores,google,OL44574647W,7ca508228d25400f2e82ed90705a3ab8,8,1,2,0,True,4.68,True,3.58804
+simplified,agent: web + bookstores,google,OL44586699W,5b35b3599f4d6f5081c67923c8c54aca,8,1,2,0,True,9.384,True,8.22925
+simplified,agent: web + bookstores,google,OL44591210W,e35a4fc6ba37247ac537077a0f76a14f,8,1,2,0,True,10.95,True,9.849290000000002
+simplified,agent: web + bookstores,google,OL44600448W,300728249028258ab43b2500dca3e7af,16,3,4,0,True,10.767,True,9.65741
+simplified,agent: web + bookstores,google,OL45157865W,4dba512d194628ae7075fce0dec42860,12,2,3,0,True,24.125,False,22.945330000000002
+simplified,agent: web + bookstores,google,OL45627478W,b30732d56a1b3f34b7b3eea72532c831,16,3,4,0,True,42.446,True,41.35101
+simplified,agent: web + bookstores,google,OL45621417W,366abd38d881992b2cb61d7d2eea2e41,18,4,4,0,True,12.681000000000001,True,11.601299999999998
+simplified,agent: web + bookstores,google,OL45633434W,a2f180766e2df85f0847457948a3a8c7,12,2,3,0,True,9.903,True,8.75216
+simplified,agent: web + bookstores,google,OL45920324W,e484fb4ced6b386168c9f3156e7e0a17,12,2,3,0,True,12.38,True,11.256110000000001
+simplified,agent: web + bookstores,google,OL45923156W,daf48a3dcfca988d8463c2c131b5d650,12,2,3,0,True,7.411,True,6.2771099999999995
+simplified,agent: web + bookstores,google,OL45924725W,8f4b664fd4b2a9b439e5689af1cfba06,16,3,4,0,True,11.975,True,10.84432
+simplified,agent: web + bookstores,google,OL45925000W,0b62b3a80562c6a96555d006c61e0f48,20,4,5,0,True,15.155,True,14.03265
+simplified,agent: web + bookstores,google,OL45998017W,cd5c6f588675e7ac904b487e7fcba345,20,4,5,0,True,18.041,False,16.86318
+simplified,agent: web + bookstores,google,OL46001030W,98c58b95377752dd26b65239c67ed86b,12,2,3,0,True,11.488,True,10.35722
+simplified,agent: web + bookstores,google,OL46002101W,faef9c981c46dc0e2ff8da324969b6b1,16,3,4,0,True,13.683,True,12.569510000000001
+simplified,agent: web + bookstores,google,OL46020992W,e20de314790144fcac94d8da6c8c2010,16,3,4,0,True,14.208,True,13.05044
+simplified,agent: web + bookstores,google,OL46021220W,8438e720944ecd2e6d5e9ae8c54020e0,12,2,3,0,True,11.661,False,10.56924
+simplified,agent: web + bookstores,google,OL44610687W,4aa6fbb88d8f1ee1d8d7910c575f0476,8,2,2,0,False,,True,38.68085
