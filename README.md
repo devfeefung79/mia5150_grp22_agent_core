@@ -179,7 +179,7 @@ API server. The experiment runner defaults to Anthropic and Claude Haiku 5.5; se
    python scripts/run_experiment.py --system agent
    ```
 
-   To compare the dev set from `small_sets` and `simplified_data_sets`, run:
+   To compare the dev set from `full_data_sets` and `simplified_data_sets`, run:
 
    ```bash
    bash scripts/run_experiments.sh
