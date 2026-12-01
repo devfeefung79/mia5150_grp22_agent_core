@@ -1,0 +1,45 @@
+input_set,system,provider,type,name,observation_count
+full,agent,google,CHAIN,LangGraph,50
+full,agent,google,CHAIN,model,146
+full,agent,google,CHAIN,tools,97
+full,agent,google,GENERATION,ChatGoogleGenerativeAI,146
+full,agent,google,SPAN,verify-book-agent,50
+full,agent,google,TOOL,search_bookstores,25
+full,agent,google,TOOL,search_open_library,30
+full,agent,google,TOOL,search_web,42
+full,agent: no tools,google,CHAIN,LangGraph,50
+full,agent: no tools,google,CHAIN,model,50
+full,agent: no tools,google,GENERATION,ChatGoogleGenerativeAI,50
+full,agent: no tools,google,SPAN,verify-book-agent,50
+full,agent: web,google,CHAIN,LangGraph,50
+full,agent: web,google,CHAIN,model,116
+full,agent: web,google,CHAIN,tools,66
+full,agent: web,google,GENERATION,ChatGoogleGenerativeAI,116
+full,agent: web,google,SPAN,verify-book-agent,50
+full,agent: web,google,TOOL,search_web,66
+full,agent: web + Open Library,google,CHAIN,LangGraph,50
+full,agent: web + Open Library,google,CHAIN,model,142
+full,agent: web + Open Library,google,CHAIN,tools,93
+full,agent: web + Open Library,google,GENERATION,ChatGoogleGenerativeAI,142
+full,agent: web + Open Library,google,SPAN,verify-book-agent,50
+full,agent: web + Open Library,google,TOOL,search_open_library,28
+full,agent: web + Open Library,google,TOOL,search_web,65
+full,agent: web + bookstores,google,CHAIN,LangGraph,50
+full,agent: web + bookstores,google,CHAIN,model,137
+full,agent: web + bookstores,google,CHAIN,tools,88
+full,agent: web + bookstores,google,GENERATION,ChatGoogleGenerativeAI,137
+full,agent: web + bookstores,google,SPAN,verify-book-agent,50
+full,agent: web + bookstores,google,TOOL,search_bookstores,34
+full,agent: web + bookstores,google,TOOL,search_web,54
+full,baseline,google,GENERATION,generate-classification,50
+full,baseline,google,SPAN,classify-book,50
+simplified,agent,google,CHAIN,LangGraph,50
+simplified,agent,google,CHAIN,model,166
+simplified,agent,google,CHAIN,tools,132
+simplified,agent,google,GENERATION,ChatGoogleGenerativeAI,166
+simplified,agent,google,SPAN,verify-book-agent,50
+simplified,agent,google,TOOL,search_bookstores,27
+simplified,agent,google,TOOL,search_open_library,42
+simplified,agent,google,TOOL,search_web,63
+simplified,baseline,google,GENERATION,generate-classification,50
+simplified,baseline,google,SPAN,classify-book,50

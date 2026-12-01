@@ -1,0 +1,9 @@
+arm,tool,calls_per_book
+agent: web,search_web,1.32
+agent: web + Open Library,search_web,1.3
+agent: web + Open Library,search_open_library,0.56
+agent: web + bookstores,search_web,1.08
+agent: web + bookstores,search_bookstores,0.68
+agent: all three tools,search_web,0.84
+agent: all three tools,search_open_library,0.6
+agent: all three tools,search_bookstores,0.5
