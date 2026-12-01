@@ -8,7 +8,7 @@ mkdir -p "$run_dir"
 
 for data_set in small_set simplified_set; do
 	if [[ "$data_set" == "small_set" ]]; then
-		input_file="$project_dir/data/small_sets/dev_set.jsonl"
+		input_file="$project_dir/data/full_data_sets/dev_set.jsonl"
 	else
 		input_file="$project_dir/data/simplified_data_sets/dev_set.jsonl"
 	fi
