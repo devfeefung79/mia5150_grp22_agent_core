@@ -1,1 +1,17 @@
-arm,tool,calls_per_book
+input_set,arm,tool,calls_per_book
+full,agent: all three tools,search_web,0.92
+full,agent: all three tools,search_bookstores,0.8
+full,agent: all three tools,search_open_library,0.68
+full,agent: web,search_web,1.56
+full,agent: web + Open Library,search_web,1.36
+full,agent: web + Open Library,search_open_library,0.56
+full,agent: web + bookstores,search_web,1.2
+full,agent: web + bookstores,search_bookstores,0.76
+simplified,agent: all three tools,search_web,1.24
+simplified,agent: all three tools,search_open_library,0.92
+simplified,agent: all three tools,search_bookstores,0.6
+simplified,agent: web,search_web,1.76
+simplified,agent: web + Open Library,search_web,1.64
+simplified,agent: web + Open Library,search_open_library,0.88
+simplified,agent: web + bookstores,search_web,1.64
+simplified,agent: web + bookstores,search_bookstores,0.68

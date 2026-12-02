@@ -1,0 +1,33 @@
+Experiment: agent
+Provider: google
+Ground-truth records: 25
+Completed responses: 25
+Valid matched predictions: 25
+Ground-truth records without predictions: 0
+Predictions without ground truth: 0
+Invalid matched completions: 0
+
+Per-class metrics:
+  Class 0: precision=0.8571, recall=0.9231, F1-score=0.8889
+  Class 1: precision=0.8000, recall=1.0000, F1-score=0.8889
+  Class 2: precision=1.0000, recall=0.2500, F1-score=0.4000
+Accuracy: 0.8400
+Macro-F1: 0.7259
+
+Confusion matrix (rows=actual, columns=predicted):
+            0      1      2
+     0     12      1      0
+     1      0      8      0
+     2      2      1      1
+
+Usage and timing across completed responses:
+  input_tokens: no values
+  output_tokens: no values
+  total_tokens: no values
+  thoughts_tokens: no values
+  time_to_first_output_ms: no values
+  time_to_completion_ms: total=206612, average=8264.48 (n=25)
+  mcp_startup_ms: total=42407.9, average=1696.32 (n=25)
+  llm_calls: total=64, average=2.56 (n=25)
+  tool_calls: total=39, average=1.56 (n=25)
+  budget_exhausted: 0

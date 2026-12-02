@@ -1,3 +1,13 @@
 input_set,system,provider,trace_file_present,traces,case_coverage,root_spans_found,median_root_span_seconds,p90_root_span_seconds,median_observations_per_trace,traces_with_tool_calls,mean_tool_observations_per_trace,mean_generation_observations_per_trace,flagged_observations,median_experiment_completion_seconds,median_trace_minus_experiment_seconds
 full,baseline,google,True,25,1.0,25,6.586,8.322200000000002,2.0,0,0.0,1.0,0,6.58539,0.0011599999999996058
+full,agent,google,True,25,1.0,25,11.124,15.4822,12.0,25,2.4,3.4,0,9.45632,1.5630900000000008
 simplified,baseline,google,True,25,1.0,25,4.942,5.928,2.0,0,0.0,1.0,0,4.94059,0.0013600000000000279
+simplified,agent,google,True,25,1.0,25,10.235,16.1342,16.0,25,2.76,3.6,0,8.69579,1.5392099999999989
+full,agent: no tools,google,True,25,1.0,25,5.611,6.4886,4.0,0,0.0,1.0,0,5.588,0.014640000000000875
+full,agent: web,google,True,25,1.0,25,9.854,13.714,8.0,25,1.56,2.56,0,7.85963,2.1332499999999994
+full,agent: web + Open Library,google,True,25,1.0,25,10.906,13.944000000000003,12.0,25,1.92,2.92,0,8.79116,2.1917799999999996
+full,agent: web + bookstores,google,True,25,1.0,25,11.24,13.367400000000002,12.0,25,1.96,2.96,0,10.131780000000001,1.0973700000000015
+simplified,agent: no tools,google,True,25,1.0,25,4.885,5.8898,4.0,0,0.0,1.0,0,4.86674,0.019840000000000302
+simplified,agent: web,google,True,25,1.0,25,9.404,14.607800000000001,12.0,25,1.76,2.76,0,7.7236199999999995,1.7663800000000016
+simplified,agent: web + Open Library,google,True,25,1.0,25,10.468,14.9798,12.0,25,2.52,3.52,0,8.133560000000001,2.2932299999999994
+simplified,agent: web + bookstores,google,True,25,1.0,25,8.748,15.939600000000004,12.0,25,2.32,3.24,0,7.64506,1.0982999999999992
