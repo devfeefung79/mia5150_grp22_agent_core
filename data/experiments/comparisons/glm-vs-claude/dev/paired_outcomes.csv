@@ -1,0 +1,7 @@
+input_set,system,glm_only_correct,claude_only_correct,both_correct,both_incorrect_or_invalid
+full,agent_all,8,41,16,10
+full,agent_web,19,13,1,42
+full,baseline,40,12,13,10
+simplified,agent_all,12,21,25,17
+simplified,agent_web,23,10,2,40
+simplified,baseline,40,3,15,17
