@@ -264,11 +264,18 @@ def run_experiment(
 	trace_output_file: Path | None = None,
 	opencode_model: str | None = None,
 	iteration: int = 1,
+	iteration_index: int | None = None,
 ) -> tuple[int, int]:
 	if system not in ENDPOINTS:
 		raise ValueError(f'Unsupported system {system!r}; choose baseline or agent')
 	if isinstance(iteration, bool) or not isinstance(iteration, int) or iteration < 1:
 		raise ValueError('Iteration must be a positive integer')
+	if iteration_index is not None and (
+		isinstance(iteration_index, bool)
+		or not isinstance(iteration_index, int)
+		or iteration_index < 1
+	):
+		raise ValueError('Iteration index must be a positive integer')
 	if system == 'agent' and provider not in {'google', 'openai', 'anthropic', 'opencode'}:
 		raise ValueError(
 			'The LangChain agent supports only the google, openai, anthropic, and opencode providers'
@@ -308,12 +315,17 @@ def run_experiment(
 	response_count = 0
 	failed_count = 0
 	missing_trace_ids: list[str] = []
+	iteration_numbers = (
+		(iteration_index,)
+		if iteration_index is not None
+		else range(1, iteration + 1)
+	)
 
 	with output_file.open('a', encoding='utf-8', newline='\n') as output:
-		for iteration_index in range(1, iteration + 1):
+		for current_iteration in iteration_numbers:
 			pending_rows = (
 				[row for row in rows if row['work_id'] not in completed_ids]
-				if iteration_index == 1
+				if current_iteration == 1
 				else rows
 			)
 			experiment_run_id = uuid4().hex
@@ -331,7 +343,7 @@ def run_experiment(
 					'X-Experiment-Run-ID': experiment_run_id,
 					'X-Experiment-Work-ID': row['work_id'],
 					'X-Experiment-System': system,
-					'X-Experiment-Iteration': str(iteration_index),
+					'X-Experiment-Iteration': str(current_iteration),
 				}
 				try:
 					response = requests.post(
@@ -370,7 +382,7 @@ def run_experiment(
 					'valid': not budget_exhausted,
 					'provider': provider,
 					'experiment_run_id': experiment_run_id,
-					'iteration': iteration_index,
+					'iteration': current_iteration,
 					'response': payload,
 				}
 				if trace_id:
@@ -387,7 +399,7 @@ def run_experiment(
 					missing_trace_ids.append(row['work_id'])
 				response_count += 1
 				print(
-					f'Completed {row["work_id"]}: label={label}, iteration={iteration_index}'
+					f'Completed {row["work_id"]}: label={label}, iteration={current_iteration}'
 				)
 
 	print(f'Wrote {response_count} responses to {output_file}')
@@ -437,11 +449,17 @@ def main(default_system: str = 'baseline') -> None:
 		choices=OPENCODE_MODELS,
 		help='OpenCode model ID to send with each request; only valid with --provider opencode.',
 	)
-	parser.add_argument(
+	iteration_arguments = parser.add_mutually_exclusive_group()
+	iteration_arguments.add_argument(
 		'--iteration',
 		type=int,
 		default=1,
-		help='Experiment iteration number (default: 1).',
+		help='Run iterations 1 through this number (default: 1).',
+	)
+	iteration_arguments.add_argument(
+		'--iteration-index',
+		type=int,
+		help='Run exactly this 1-based iteration; useful for retrying one recorded attempt.',
 	)
 	parser.add_argument(
 		'--timeout',
@@ -474,6 +492,7 @@ def main(default_system: str = 'baseline') -> None:
 		args.trace_output,
 		args.opencode_model,
 		args.iteration,
+		args.iteration_index,
 	)
 
 
