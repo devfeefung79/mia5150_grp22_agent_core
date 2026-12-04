@@ -1,3 +1,13 @@
 input_set,system,provider,cases,valid_cases,valid_rate,accuracy,macro_f1,median_completion_seconds,median_input_tokens,median_output_tokens,median_total_tokens,median_tool_calls,budget_exhausted_cases,failed_searches
 full,baseline,google,25,25,1.0,0.68,0.6045454545454545,6.58539,1798.0,386.0,3779.0,,0,0
+full,agent,google,25,25,1.0,0.8,0.5743589743589744,9.45632,11814.0,2096.0,14068.0,2.0,0,0
 simplified,baseline,google,25,25,1.0,0.64,0.578743961352657,4.94059,1381.0,361.0,3042.0,,0,0
+simplified,agent,google,25,25,1.0,0.76,0.5783475783475783,8.69579,10749.0,1555.0,12367.0,3.0,0,0
+full,agent: no tools,google,25,25,1.0,0.8,0.7709401709401709,5.588,1790.0,2007.0,3791.0,0.0,0,0
+full,agent: web,google,25,25,1.0,0.84,0.725925925925926,7.85963,7480.0,2177.0,9793.0,1.0,0,0
+full,agent: web + Open Library,google,25,25,1.0,0.8,0.5994397759103641,8.79116,9469.0,2276.0,11270.0,2.0,0,0
+full,agent: web + bookstores,google,25,25,1.0,0.8,0.5743589743589744,10.131780000000001,10609.0,1871.0,13355.0,2.0,0,0
+simplified,agent: no tools,google,25,25,1.0,0.76,0.6888888888888888,4.86674,1374.0,1658.0,3095.0,0.0,0,0
+simplified,agent: web,google,25,25,1.0,0.84,0.7211328976034858,7.7236199999999995,8426.0,1538.0,9964.0,2.0,0,0
+simplified,agent: web + Open Library,google,25,25,1.0,0.8,0.582010582010582,8.133560000000001,9344.0,1695.0,11225.0,2.0,0,0
+simplified,agent: web + bookstores,google,25,25,1.0,0.8,0.5769980506822613,7.64506,8940.0,1651.0,10956.0,2.0,0,0
