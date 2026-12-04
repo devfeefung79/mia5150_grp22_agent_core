@@ -370,6 +370,22 @@ contain a `provider` field are reported as `unknown`.
   left out of the classification scores. To retry it, pass its `--work-id` and exact
   `--iteration-index` to `run_experiment.py`, writing to a new output file. `--iteration-index N`
   runs only iteration N; `--iteration N` still runs iterations 1 through N.
+- **Clean and merge retries** without changing the source files. The cleaner keeps only rows
+  marked `valid: true` with a usable, consistent class label, and merges results by
+  `(work_id, iteration)`. A valid retry replaces the matching original; invalid retries do not
+  erase a valid original. Supply retries in precedence order, with the newest retry last:
+
+  ```powershell
+  python scripts\clean_experiment_results.py `
+      --input data\experiments\glm\test\full\agent_web.jsonl `
+      --retry data\experiments\glm\test\full\agent_web_retry_20261203_164014_924112_68e1e994.jsonl `
+      --output data\experiments\glm\test\full\agent_web_cleaned.jsonl
+  ```
+
+  Repeat `--retry` to include multiple retry files. If `--output` is omitted, the cleaner writes
+  `<input-name>_cleaned.jsonl` beside the original. It reports rows filtered and replaced;
+  malformed JSON, invalid identities, and duplicate identities within one source file raise
+  errors rather than being silently discarded. Use the cleaned file for analysis/evaluation.
 - **Always pass `--ground-truth`.** It defaults to the test-set labels
   (`data/simplified_data_sets/test_ground_truth.csv`), which do not apply to the dev set.
 

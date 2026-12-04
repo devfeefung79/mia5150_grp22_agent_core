@@ -277,6 +277,43 @@ def test_experiment_runner_cli_passes_iteration(
 	assert captured['args'][10] == 3
 
 
+def test_experiment_runner_cli_passes_exact_iteration_index(
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	monkeypatch.setattr(
+		sys,
+		'argv',
+		['run_experiment.py', '--system', 'baseline', '--iteration-index', '2'],
+	)
+	captured = {}
+	monkeypatch.setattr(
+		run_experiment,
+		'run_experiment',
+		lambda *args: captured.update(args=args),
+	)
+
+	run_experiment.main()
+
+	assert captured['args'][10] == 1
+	assert captured['args'][11] == 2
+
+
+@pytest.mark.parametrize('iteration_index', [0, -1])
+def test_experiment_runner_rejects_non_positive_iteration_index(
+	iteration_index: int,
+) -> None:
+	with pytest.raises(ValueError, match='Iteration index must be a positive integer'):
+		run_experiment.run_experiment(
+			'baseline',
+			Path('unused.jsonl'),
+			Path('unused-output.jsonl'),
+			'http://localhost:8000',
+			'google',
+			30,
+			iteration_index=iteration_index,
+		)
+
+
 def test_experiment_runner_can_select_one_work_id(
 	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -365,6 +402,48 @@ def test_experiment_runner_runs_selected_dataset_multiple_iterations(
 		for line in output_file.read_text(encoding='utf-8').splitlines()
 	]
 	assert [record['iteration'] for record in records] == [1, 2, 3]
+
+
+def test_experiment_runner_runs_exact_iteration_index(
+	tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+	monkeypatch.delenv('LANGFUSE_PUBLIC_KEY', raising=False)
+	monkeypatch.delenv('LANGFUSE_SECRET_KEY', raising=False)
+	input_file = tmp_path / 'test_set.jsonl'
+	input_file.write_text('{"work_id":"OL1","title":"One"}\n', encoding='utf-8')
+	output_file = tmp_path / 'retry.jsonl'
+	request_headers = []
+
+	def post(url, json, headers, timeout):
+		request_headers.append(headers)
+		work_id = json['book_metadata']['work_id']
+		return SimpleNamespace(
+			raise_for_status=lambda: None,
+			headers={},
+			json=lambda: {
+				'book': {'work_id': work_id},
+				'result': {'label': 0},
+				'metrics': {},
+			},
+		)
+
+	monkeypatch.setattr(run_experiment.requests, 'post', post)
+	response_count, failed_count = run_experiment.run_experiment(
+		'baseline',
+		input_file,
+		output_file,
+		'http://localhost:8000',
+		'google',
+		30,
+		delay_seconds=0,
+		iteration_index=2,
+	)
+
+	assert response_count == 1
+	assert failed_count == 0
+	assert [header['X-Experiment-Iteration'] for header in request_headers] == ['2']
+	record = json.loads(output_file.read_text(encoding='utf-8').splitlines()[0])
+	assert record['iteration'] == 2
 
 
 def test_experiment_runner_defaults_to_anthropic_provider(
