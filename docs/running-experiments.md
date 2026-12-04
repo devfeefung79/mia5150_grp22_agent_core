@@ -367,7 +367,9 @@ contain a `provider` field are reported as `unknown`.
 - **Check for missing predictions.** In each report, check `Ground-truth records without
   predictions`. Accuracy and F1 scores leave out those works.
 - **Agent step limit:** if the agent runs out of steps, the result is saved as invalid and
-  left out of the classification scores. Running step 3 again does not retry it.
+  left out of the classification scores. To retry it, pass its `--work-id` and exact
+  `--iteration-index` to `run_experiment.py`, writing to a new output file. `--iteration-index N`
+  runs only iteration N; `--iteration N` still runs iterations 1 through N.
 - **Always pass `--ground-truth`.** It defaults to the test-set labels
   (`data/simplified_data_sets/test_ground_truth.csv`), which do not apply to the dev set.
 
