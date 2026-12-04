@@ -1,0 +1,7 @@
+split,inputset,provider,n_cases,iterations,baseline_valid_rate,agent_valid_rate,fixed,unchanged,broke,mcnemar_exact_p_value,tool_failure_confounded
+test,full,gemini,50,1,1.0,1.0,6,43,1,0.125,True
+test,full,claude,50,1,1.0,1.0,19,26,5,0.006610751152038574,True
+test,full,glm,50,1,1.0,1.0,5,43,2,0.453125,True
+test,simplified,gemini,50,1,1.0,1.0,11,35,4,0.11846923828124999,True
+test,simplified,claude,50,1,1.0,0.96,28,18,4,1.9301194697618484e-05,True
+test,simplified,glm,50,1,1.0,1.0,10,35,5,0.30175781249999994,True
