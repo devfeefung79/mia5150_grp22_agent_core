@@ -1,0 +1,25 @@
+provider,provider_key,input_set,system,iterations_observed,cases_observed,row_count,mean_iteration_accuracy,iteration_accuracy_sd
+Claude Haiku,claude-haiku,full,agent_all,3,25,75,0.76,0.42995914325068707
+Claude Haiku,claude-haiku,full,agent_none,3,25,74,0.3108108108108108,0.46598476298434927
+Claude Haiku,claude-haiku,full,agent_web,3,25,75,0.4266666666666667,0.497923616559737
+Claude Haiku,claude-haiku,full,baseline,3,25,75,0.3333333333333333,0.4745789978762496
+Claude Haiku,claude-haiku,simplified,agent_all,3,25,75,0.88,0.3271498540837624
+Claude Haiku,claude-haiku,simplified,agent_none,3,25,75,0.22666666666666666,0.4214945523463591
+Claude Haiku,claude-haiku,simplified,agent_web,3,25,75,0.7066666666666667,0.4583558553025041
+Claude Haiku,claude-haiku,simplified,baseline,3,25,75,0.24,0.42995914325068707
+GLM,glm,full,agent_all,3,25,75,0.8,0.40269363312841455
+GLM,glm,full,agent_none,3,25,75,0.56,0.49972965664419966
+GLM,glm,full,agent_web,3,25,75,0.8133333333333334,0.39226760492535445
+GLM,glm,full,baseline,3,25,75,0.7066666666666667,0.4583558553025041
+GLM,glm,simplified,agent_all,3,25,75,0.8133333333333334,0.3922676049253544
+GLM,glm,simplified,agent_none,3,25,75,0.37333333333333335,0.48694672923957205
+GLM,glm,simplified,agent_web,3,25,75,0.8,0.4026936331284146
+GLM,glm,simplified,baseline,3,25,75,0.7333333333333333,0.445194562183994
+Gemini,gemini,full,agent_all,3,25,75,0.7866666666666666,0.41241979837307774
+Gemini,gemini,full,agent_none,3,25,75,0.76,0.42995914325068707
+Gemini,gemini,full,agent_web,3,25,75,0.8266666666666667,0.381084275751736
+Gemini,gemini,full,baseline,3,25,75,0.7733333333333333,0.421494552346359
+Gemini,gemini,simplified,agent_all,3,25,75,0.7866666666666666,0.4124197983730777
+Gemini,gemini,simplified,agent_none,3,25,75,0.7333333333333333,0.44519456218399406
+Gemini,gemini,simplified,agent_web,3,25,75,0.8266666666666667,0.3810842757517361
+Gemini,gemini,simplified,baseline,3,25,75,0.76,0.429959143250687

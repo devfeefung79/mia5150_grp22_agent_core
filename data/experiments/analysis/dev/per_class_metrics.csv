@@ -1,0 +1,73 @@
+provider,input_set,system,class,support,precision,recall,f1
+Gemini,full,baseline,Likely legitimate,13,1.0,0.9230769230769231,0.9600000000000001
+Gemini,full,baseline,Likely illegitimate,8,0.7,0.875,0.7777777777777777
+Gemini,full,baseline,Unknown,4,0.6666666666666666,0.5,0.5714285714285715
+Gemini,full,agent_none,Likely legitimate,13,1.0,0.9230769230769231,0.9600000000000001
+Gemini,full,agent_none,Likely illegitimate,8,0.8333333333333334,0.625,0.7142857142857143
+Gemini,full,agent_none,Unknown,4,0.42857142857142855,0.75,0.5454545454545454
+Gemini,full,agent_web,Likely legitimate,13,0.8666666666666667,1.0,0.9285714285714286
+Gemini,full,agent_web,Likely illegitimate,8,0.8,1.0,0.888888888888889
+Gemini,full,agent_web,Unknown,4,0.0,0.0,0.0
+Gemini,full,agent_all,Likely legitimate,13,0.8571428571428571,0.9230769230769231,0.888888888888889
+Gemini,full,agent_all,Likely illegitimate,8,0.7272727272727273,1.0,0.8421052631578948
+Gemini,full,agent_all,Unknown,4,0.0,0.0,0.0
+Gemini,simplified,baseline,Likely legitimate,13,1.0,0.8461538461538461,0.9166666666666666
+Gemini,simplified,baseline,Likely illegitimate,8,0.8571428571428571,0.75,0.7999999999999999
+Gemini,simplified,baseline,Unknown,4,0.42857142857142855,0.75,0.5454545454545454
+Gemini,simplified,agent_none,Likely legitimate,13,1.0,0.8461538461538461,0.9166666666666666
+Gemini,simplified,agent_none,Likely illegitimate,8,0.8333333333333334,0.625,0.7142857142857143
+Gemini,simplified,agent_none,Unknown,4,0.375,0.75,0.5
+Gemini,simplified,agent_web,Likely legitimate,13,0.8666666666666667,1.0,0.9285714285714286
+Gemini,simplified,agent_web,Likely illegitimate,8,0.8,1.0,0.888888888888889
+Gemini,simplified,agent_web,Unknown,4,0.0,0.0,0.0
+Gemini,simplified,agent_all,Likely legitimate,13,0.8571428571428571,0.9230769230769231,0.888888888888889
+Gemini,simplified,agent_all,Likely illegitimate,8,0.7272727272727273,1.0,0.8421052631578948
+Gemini,simplified,agent_all,Unknown,4,0.0,0.0,0.0
+Claude Haiku,full,baseline,Likely legitimate,13,1.0,0.3076923076923077,0.47058823529411764
+Claude Haiku,full,baseline,Likely illegitimate,8,0.0,0.0,0.0
+Claude Haiku,full,baseline,Unknown,4,0.19047619047619047,1.0,0.32
+Claude Haiku,full,agent_none,Likely legitimate,13,1.0,0.23076923076923078,0.375
+Claude Haiku,full,agent_none,Likely illegitimate,8,0.0,0.0,0.0
+Claude Haiku,full,agent_none,Unknown,4,0.18181818181818182,1.0,0.3076923076923077
+Claude Haiku,full,agent_web,Likely legitimate,13,0.9230769230769231,0.9230769230769231,0.9230769230769231
+Claude Haiku,full,agent_web,Likely illegitimate,8,1.0,0.25,0.4
+Claude Haiku,full,agent_web,Unknown,4,0.3,0.75,0.4285714285714285
+Claude Haiku,full,agent_all,Likely legitimate,13,1.0,0.9230769230769231,0.9600000000000001
+Claude Haiku,full,agent_all,Likely illegitimate,8,0.8333333333333334,0.625,0.7142857142857143
+Claude Haiku,full,agent_all,Unknown,4,0.5714285714285714,1.0,0.7272727272727273
+Claude Haiku,simplified,baseline,Likely legitimate,13,1.0,0.15384615384615385,0.2666666666666667
+Claude Haiku,simplified,baseline,Likely illegitimate,8,0.0,0.0,0.0
+Claude Haiku,simplified,baseline,Unknown,4,0.13636363636363635,0.75,0.23076923076923075
+Claude Haiku,simplified,agent_none,Likely legitimate,13,0.0,0.0,0.0
+Claude Haiku,simplified,agent_none,Likely illegitimate,8,0.0,0.0,0.0
+Claude Haiku,simplified,agent_none,Unknown,4,0.16,1.0,0.2758620689655173
+Claude Haiku,simplified,agent_web,Likely legitimate,13,1.0,0.7692307692307693,0.8695652173913044
+Claude Haiku,simplified,agent_web,Likely illegitimate,8,0.8571428571428571,0.75,0.7999999999999999
+Claude Haiku,simplified,agent_web,Unknown,4,0.5,1.0,0.6666666666666666
+Claude Haiku,simplified,agent_all,Likely legitimate,13,1.0,0.9230769230769231,0.9600000000000001
+Claude Haiku,simplified,agent_all,Likely illegitimate,8,0.8888888888888888,1.0,0.9411764705882353
+Claude Haiku,simplified,agent_all,Unknown,4,1.0,1.0,1.0
+GLM,full,baseline,Likely legitimate,13,1.0,0.7692307692307693,0.8695652173913044
+GLM,full,baseline,Likely illegitimate,8,0.6666666666666666,1.0,0.8
+GLM,full,baseline,Unknown,4,0.3333333333333333,0.25,0.28571428571428575
+GLM,full,agent_none,Likely legitimate,13,1.0,0.38461538461538464,0.5555555555555556
+GLM,full,agent_none,Likely illegitimate,8,0.7272727272727273,1.0,0.8421052631578948
+GLM,full,agent_none,Unknown,4,0.2222222222222222,0.5,0.30769230769230765
+GLM,full,agent_web,Likely legitimate,13,0.8571428571428571,0.9230769230769231,0.888888888888889
+GLM,full,agent_web,Likely illegitimate,8,0.7272727272727273,1.0,0.8421052631578948
+GLM,full,agent_web,Unknown,4,0.0,0.0,0.0
+GLM,full,agent_all,Likely legitimate,13,0.8,0.9230769230769231,0.8571428571428571
+GLM,full,agent_all,Likely illegitimate,8,0.7777777777777778,0.875,0.823529411764706
+GLM,full,agent_all,Unknown,4,0.0,0.0,0.0
+GLM,simplified,baseline,Likely legitimate,13,1.0,0.8461538461538461,0.9166666666666666
+GLM,simplified,baseline,Likely illegitimate,8,0.8333333333333334,0.625,0.7142857142857143
+GLM,simplified,baseline,Unknown,4,0.5,1.0,0.6666666666666666
+GLM,simplified,agent_none,Likely legitimate,13,1.0,0.38461538461538464,0.5555555555555556
+GLM,simplified,agent_none,Likely illegitimate,8,0.5,0.25,0.3333333333333333
+GLM,simplified,agent_none,Unknown,4,0.1875,0.75,0.3
+GLM,simplified,agent_web,Likely legitimate,13,0.8,0.9230769230769231,0.8571428571428571
+GLM,simplified,agent_web,Likely illegitimate,8,0.8,1.0,0.888888888888889
+GLM,simplified,agent_web,Unknown,4,0.0,0.0,0.0
+GLM,simplified,agent_all,Likely legitimate,13,0.8,0.9230769230769231,0.8571428571428571
+GLM,simplified,agent_all,Likely illegitimate,8,0.8,1.0,0.888888888888889
+GLM,simplified,agent_all,Unknown,4,0.0,0.0,0.0

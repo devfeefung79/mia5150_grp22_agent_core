@@ -1,0 +1,25 @@
+provider,provider_key,input_set,system,n_cases,accuracy,macro_f1,valid_rate,median_tokens,median_seconds,mean_tool_calls,system_label,input_label
+Claude Haiku,claude-haiku,full,agent_all,25,0.84,0.8005194805194806,0.96,45680.0,,5.973333333333334,Agent: all tools,Full
+Claude Haiku,claude-haiku,full,agent_none,25,0.28,0.22756410256410256,1.0,5065.333333333333,,0.0,Agent: no tools,Full
+Claude Haiku,claude-haiku,full,agent_web,25,0.68,0.5838827838827839,0.6266666666666666,110052.0,,6.64,Agent: web,Full
+Claude Haiku,claude-haiku,full,baseline,25,0.32,0.26352941176470585,1.0,,,0.0,Baseline,Full
+Claude Haiku,claude-haiku,simplified,agent_all,25,0.96,0.9670588235294119,1.0,31208.0,,5.1066666666666665,Agent: all tools,Simplified
+Claude Haiku,claude-haiku,simplified,agent_none,25,0.16,0.09195402298850575,1.0,4497.666666666667,,0.0,Agent: no tools,Simplified
+Claude Haiku,claude-haiku,simplified,agent_web,25,0.8,0.778743961352657,1.0,25416.333333333332,,4.1866666666666665,Agent: web,Simplified
+Claude Haiku,claude-haiku,simplified,baseline,25,0.2,0.1658119658119658,1.0,,,0.0,Baseline,Simplified
+GLM,glm,full,agent_all,25,0.76,0.5602240896358542,0.9866666666666666,16142.0,,3.453333333333333,Agent: all tools,Full
+GLM,glm,full,agent_none,25,0.6,0.5684510421352527,1.0,3000.3333333333335,,0.0,Agent: no tools,Full
+GLM,glm,full,agent_web,25,0.8,0.5769980506822612,0.9866666666666666,15804.333333333334,,3.186666666666666,Agent: web,Full
+GLM,glm,full,baseline,25,0.76,0.65175983436853,1.0,2099.3333333333335,,0.0,Baseline,Full
+GLM,glm,simplified,agent_all,25,0.8,0.582010582010582,1.0,18193.666666666668,,3.56,Agent: all tools,Simplified
+GLM,glm,simplified,agent_none,25,0.4,0.3962962962962963,1.0,2642.3333333333335,,0.0,Agent: no tools,Simplified
+GLM,glm,simplified,agent_web,25,0.8,0.582010582010582,1.0,20451.0,,3.52,Agent: web,Simplified
+GLM,glm,simplified,baseline,25,0.8,0.7658730158730158,1.0,1782.3333333333333,,0.0,Baseline,Simplified
+Gemini,gemini,full,agent_all,25,0.8,0.5769980506822612,1.0,12663.0,,2.08,Agent: all tools,Full
+Gemini,gemini,full,agent_none,25,0.8,0.73991341991342,1.0,3669.6666666666665,,0.0,Agent: no tools,Full
+Gemini,gemini,full,agent_web,25,0.84,0.6058201058201058,1.0,9859.333333333334,,1.2933333333333334,Agent: web,Full
+Gemini,gemini,full,baseline,25,0.84,0.7697354497354496,1.0,3699.0,,0.0,Baseline,Full
+Gemini,gemini,simplified,agent_all,25,0.8,0.5769980506822612,1.0,12951.0,,2.746666666666667,Agent: all tools,Simplified
+Gemini,gemini,simplified,agent_none,25,0.76,0.7103174603174603,1.0,3081.6666666666665,,0.0,Agent: no tools,Simplified
+Gemini,gemini,simplified,agent_web,25,0.84,0.6058201058201058,1.0,11806.333333333334,,1.9066666666666665,Agent: web,Simplified
+Gemini,gemini,simplified,baseline,25,0.8,0.7540404040404041,1.0,3124.3333333333335,,0.0,Baseline,Simplified

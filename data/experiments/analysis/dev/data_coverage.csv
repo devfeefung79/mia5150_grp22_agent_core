@@ -1,0 +1,25 @@
+provider,input_set,system,rows,cases,iterations,min_iteration,max_iteration,valid_rate,expected_rows,coverage
+Claude Haiku,full,agent_all,75,25,3,1,3,0.96,75,1.0
+Claude Haiku,full,agent_none,74,25,3,1,3,1.0,75,0.9866666666666667
+Claude Haiku,full,agent_web,75,25,3,1,3,0.6266666666666667,75,1.0
+Claude Haiku,full,baseline,75,25,3,1,3,1.0,75,1.0
+Claude Haiku,simplified,agent_all,75,25,3,1,3,1.0,75,1.0
+Claude Haiku,simplified,agent_none,75,25,3,1,3,1.0,75,1.0
+Claude Haiku,simplified,agent_web,75,25,3,1,3,1.0,75,1.0
+Claude Haiku,simplified,baseline,75,25,3,1,3,1.0,75,1.0
+GLM,full,agent_all,75,25,3,1,3,0.9866666666666667,75,1.0
+GLM,full,agent_none,75,25,3,1,3,1.0,75,1.0
+GLM,full,agent_web,75,25,3,1,3,0.9866666666666667,75,1.0
+GLM,full,baseline,75,25,3,1,3,1.0,75,1.0
+GLM,simplified,agent_all,75,25,3,1,3,1.0,75,1.0
+GLM,simplified,agent_none,75,25,3,1,3,1.0,75,1.0
+GLM,simplified,agent_web,75,25,3,1,3,1.0,75,1.0
+GLM,simplified,baseline,75,25,3,1,3,1.0,75,1.0
+Gemini,full,agent_all,75,25,3,1,3,1.0,75,1.0
+Gemini,full,agent_none,75,25,3,1,3,1.0,75,1.0
+Gemini,full,agent_web,75,25,3,1,3,1.0,75,1.0
+Gemini,full,baseline,75,25,3,1,3,1.0,75,1.0
+Gemini,simplified,agent_all,75,25,3,1,3,1.0,75,1.0
+Gemini,simplified,agent_none,75,25,3,1,3,1.0,75,1.0
+Gemini,simplified,agent_web,75,25,3,1,3,1.0,75,1.0
+Gemini,simplified,baseline,75,25,3,1,3,1.0,75,1.0
